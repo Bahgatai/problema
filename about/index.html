@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Problema.ai — what this build is</title>
+<meta name="description" content="What the first live build of Problema.ai contains, what it does not contain yet, and how its data is labelled.">
+<link rel="canonical" href="https://problema.xn--hhbaf.vip/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Problema">
+<meta property="og:title" content="About Problema.ai — what this build is">
+<meta property="og:description" content="What the first live build of Problema.ai contains, what it does not contain yet, and how its data is labelled.">
+<meta property="og:url" content="https://problema.xn--hhbaf.vip/about/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Problema — newly indexed problems" href="/feed.xml">
+<link rel="alternate" type="application/json" title="Problema dataset" href="/api/v1/problems.json">
+
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
+<nav class="main"><a href="/problems/">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/about/" aria-current="page">About</a>
+</nav>
+<a class="btn sm" href="/submit/">Submit a problem</a>
+</div></header>
+<main><div class="wrap" style="max-width:820px">
+<div class="section-head" style="padding-top:34px"><div><h1 style="font-size:32px">About this build</h1>
+<p>Problema.ai is meant to be a structured, searchable index of unsolved problems and open challenges, written to be read by people and by AI agents. This is its first live version, and it is deliberately honest about its own state.</p></div></div>
+
+<section class="tight" id="data"><div class="panel">
+<h4>Data status</h4>
+<div class="kv"><span>Indexed records</span><span>29</span></div>
+<div class="kv"><span>Labelled as example data</span><span>29</span></div>
+<div class="kv"><span>Published native submissions</span><span>0</span></div>
+<div class="kv"><span>Verified records</span><span>0</span></div>
+<div class="kv"><span>Snapshot built</span><span>2026-12-15</span></div>
+<p style="margin:14px 0 0;font-size:13px">Every record in this snapshot is <strong>illustrative example content</strong>, written for this build and labelled <span class="chip example">example</span> wherever it appears. No statistic, prize, budget, deadline or source URL has been invented: where a value is unknown the field is empty and the record shows it.</p>
+</div></section>
+
+<section class="tight"><h2>What is built</h2>
+<ul>
+<li>The problem record: one schema, every field the platform is designed around, including scope, visibility, source and verification.</li>
+<li>Universal scope: personal, household, workplace, team, department, small business, enterprise, community, city, national, global and scientific records are all valid and all structured the same way.</li>
+<li>Visibility levels in the data model: every record carries private, shared or public. The public API only ever returns public records; private records have no public page, no feed entry and no sitemap line.</li>
+<li>The index: search, combined filters, sorting, grid and list views, shareable URLs.</li>
+<li>Permanent problem pages with source, status, verification and related problems.</li>
+<li>Structured problem submission, stored in a real database, landing in a review queue.</li>
+<li>A public read API, a JSON dataset, per-record JSON, OpenAPI, llms.txt, RSS and sitemap.</li>
+<li>Technical SEO: canonical URLs, unique titles and descriptions, structured data that matches page content.</li>
+</ul>
+<h2 style="margin-top:26px">What is not built yet</h2>
+<ul>
+<li>Accounts, so private and shared records have an owner: without sign-in there is no safe place to put a private problem yet, and none is published.</li>
+<li>My Problems (one-sentence capture, priorities, notes, attachments, recurring-problem detection) and company workspaces.</li>
+<li>External source ingestion (the crawlers and connectors that would index real challenges).</li>
+<li>AI classification, deduplication and the knowledge graph.</li>
+<li>Accounts, contributor profiles, the leaderboard, comments and collaboration.</li>
+<li>The AI solve workspace and model selection.</li>
+<li>Solution submission and the verification workflow.</li>
+<li>The admin and moderation interface, and the SEO analytics dashboard.</li>
+<li>An MCP server and authenticated agent write access.</li>
+</ul>
+<p>Each of these is visible in the product where it belongs and marked <span class="soon">soon</span> rather than being faked.</p>
+
+<h2 id="roadmap" style="margin-top:26px">Roadmap</h2>
+<table><thead><tr><th>Stage</th><th>Content</th><th>State</th></tr></thead><tbody>
+<tr><td>1</td><td>Core platform: homepage, explorer, problem pages, submission, SEO foundation</td><td><span class="chip status-open">built</span></td></tr>
+<tr><td>2</td><td>Data intelligence: source registry, ingestion, classification, deduplication</td><td><span class="chip soon">soon</span></td></tr>
+<tr><td>3</td><td>AI solving framework and verification workflow</td><td><span class="chip soon">soon</span></td></tr>
+<tr><td>4</td><td>Agent ecosystem: MCP server, authenticated writes, webhooks</td><td><span class="chip soon">soon</span></td></tr>
+<tr><td>5</td><td>Global scale: multilingual, enterprise, analytics</td><td><span class="chip soon">soon</span></td></tr>
+</tbody></table>
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+  <div style="max-width:36ch">
+    <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>
+    A structured, searchable index of unsolved problems and open challenges, built to be read by people and by AI agents.
+  </div>
+  <div><strong style="color:var(--ink)">Index</strong><br><a href="/problems/">Explore problems</a><br><a href="/categories/">Categories</a><br><a href="/challenges/">Challenges</a><br><a href="/submit/">Submit a problem</a></div>
+  <div><strong style="color:var(--ink)">For agents</strong><br><a href="/agents/">Agent Discovery Center</a><br><a href="/api/">API reference</a><br><a href="/openapi.json">OpenAPI</a><br><a href="/llms.txt">llms.txt</a></div>
+  <div><strong style="color:var(--ink)">About</strong><br><a href="/about/">What this is</a><br><a href="/about/#data">Data status</a><br><a href="/about/#roadmap">Roadmap</a><br><a href="/feed.xml">RSS feed</a></div>
+</div>
+<div class="mono">Problema.ai first build · snapshot 2026-12-15 · sample dataset is labelled <span style="color:var(--warn)">example</span> · no fabricated statistics are shown anywhere on this site</div>
+</div></footer>
+</body></html>

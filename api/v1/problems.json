@@ -1,0 +1,2635 @@
+{
+  "generated_at": "2026-12-15",
+  "count": 29,
+  "notice": "All records in this snapshot are illustrative example content (example=true). No prize, deadline, budget or source URL is invented.",
+  "records": [
+    {
+      "id": "P-0001",
+      "slug": "long-duration-grid-energy-storage",
+      "title": "Long-duration grid energy storage that pays for itself",
+      "short": "Store electricity for days rather than hours, at a cost that does not grow with duration.",
+      "statement": [
+        "Most electricity storage deployed today is sized for hours, not days. A grid that runs on variable wind and solar needs storage that can carry energy across several consecutive cloudy or windless days, and it needs that storage to be cheap enough that the cost of the stored energy stays roughly flat as the duration grows.",
+        "The technical problem is not inventing a battery. It is making a system whose marginal cost per additional hour of storage is small: cheap active material, low-cost containment, tolerance for slow charge and discharge, and predictable degradation over many thousands of cycles."
+      ],
+      "category": "energy",
+      "category_name": "Energy",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Power and utilities",
+      "discipline": "Electrochemistry",
+      "keywords": [
+        "long-duration storage",
+        "grid flexibility",
+        "iron-air",
+        "flow batteries",
+        "thermal storage"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Grid operators, utilities and regions with high renewable penetration",
+      "impact": "Determines whether a renewable-heavy grid can meet demand without large amounts of idle fossil capacity.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Cost of most chemistries scales with energy capacity, not power capacity.",
+        "Round-trip efficiency losses compound as storage duration increases.",
+        "Cycle life and calendar life of cheap materials are poorly characterised at grid scale."
+      ],
+      "constraints": [
+        "Must be sited safely near populated areas.",
+        "Must tolerate infrequent, slow cycling.",
+        "Must not depend on scarce or geographically limited materials."
+      ],
+      "previous_attempts": [
+        "Pumped hydro: mature and cheap, but limited by geography and permitting.",
+        "Lithium-ion stacking: works, but cost rises almost linearly with duration.",
+        "Flow batteries: decouple power from energy, but electrolyte cost and maintenance remain high.",
+        "Thermal and gravity storage pilots: promising, few long independent operating records."
+      ],
+      "why_unsolved": "No chemistry yet combines low material cost, long life and low maintenance in a system that banks, insurers and grid operators will accept at scale.",
+      "research": [
+        "Iron-air and zinc-halide systems",
+        "Aqueous organic flow chemistries",
+        "Subsurface thermal storage",
+        "Second-life and repurposed cells"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Electrolyser stack design",
+        "Grid frequency response software"
+      ],
+      "skills": [
+        "Electrochemistry",
+        "Materials scale-up",
+        "Power systems modelling",
+        "Manufacturing cost engineering"
+      ],
+      "resources": [
+        "Wet-lab access",
+        "Cycling test benches",
+        "A grid operator partner for field trials"
+      ],
+      "expected_outcome": "A storage system whose cost per unit of delivered energy stays flat as duration increases, with published multi-year cycling and degradation data.",
+      "acceptance_criteria": "Independent cycling data over at least several thousand cycles, a cost model open to review, and a field demonstration that a grid operator accepts.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0018",
+        "P-0008"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/long-duration-grid-energy-storage/"
+    },
+    {
+      "id": "P-0002",
+      "slug": "pfas-destruction-and-remediation",
+      "title": "Destroying PFAS instead of moving it around",
+      "short": "Per- and polyfluoroalkyl substances resist nearly every treatment we have; containment is not a solution.",
+      "statement": [
+        "PFAS compounds are used because the carbon-fluorine bond is extraordinarily strong, and that same strength is why they persist in soil and water. Conventional treatment concentrates them into spent media, sludge or air streams: the contamination is relocated, not destroyed.",
+        "A practical solution has to break the carbon-fluorine bond in real matrices (landfill leachate, contaminated groundwater, firefighting-foam sites) at a cost and energy intensity that a municipal utility can carry, without creating new hazardous by-products."
+      ],
+      "category": "water",
+      "category_name": "Water",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Water utilities and environmental remediation",
+      "discipline": "Environmental chemistry",
+      "keywords": [
+        "PFAS",
+        "C-F bond",
+        "leachate",
+        "soil remediation",
+        "destruction technology"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Communities near manufacturing sites, fire-training grounds and airports",
+      "impact": "Decides whether contaminated sites can ever be closed rather than monitored indefinitely.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "The carbon-fluorine bond is one of the strongest in organic chemistry.",
+        "Contamination occurs at low concentration in large volumes of water and soil.",
+        "Partial breakdown can produce shorter-chain PFAS that are also regulated."
+      ],
+      "constraints": [
+        "Must handle dilute concentrations in large volumes.",
+        "Must not create volatile fluorinated by-products.",
+        "Must be operable by existing utility staff."
+      ],
+      "previous_attempts": [
+        "Granular activated carbon and ion exchange: transfer, not destruction.",
+        "High-temperature incineration: energy intensive and contested on by-products.",
+        "Supercritical water oxidation: effective in pilots, expensive and hard to run continuously.",
+        "Plasma and electrochemical treatment: promising on concentrated waste streams."
+      ],
+      "why_unsolved": "Destruction works on concentrated streams; the hard case is dilute, high-volume water where the energy cost per unit of removed contaminant is prohibitive.",
+      "research": [
+        "Electrochemical oxidation",
+        "Sonochemical and plasma treatment",
+        "Hydrothermal alkaline treatment",
+        "Fluorine recovery"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Advanced oxidation processes",
+        "Membrane concentration"
+      ],
+      "skills": [
+        "Environmental chemistry",
+        "Process engineering",
+        "Analytical chemistry",
+        "Pilot plant operation"
+      ],
+      "resources": [
+        "Analytical lab with PFAS-grade protocols",
+        "Contaminated site access",
+        "Pilot skid"
+      ],
+      "expected_outcome": "A destruction train that reaches non-detect for regulated PFAS in a real water matrix with a published mass balance, including by-products.",
+      "acceptance_criteria": "Third-party analytical verification, a full mass balance, and operating cost per cubic metre published openly.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0006"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/pfas-destruction-and-remediation/"
+    },
+    {
+      "id": "P-0003",
+      "slug": "new-antibiotic-classes-against-resistant-pathogens",
+      "title": "New antibiotic classes against resistant pathogens",
+      "short": "Resistance outruns our drug pipeline; most new approvals are variations on old scaffolds.",
+      "statement": [
+        "Bacterial resistance to existing antibiotics keeps eroding the treatments clinicians rely on, while genuinely new chemical classes reaching patients remain rare. Most candidates in development are derivatives of familiar scaffolds, so cross-resistance appears quickly.",
+        "The problem spans discovery (finding molecules that hit validated but unexploited targets), penetration (getting them into Gram-negative cells), and economics (a drug that must be used sparingly needs a business model that does not depend on volume)."
+      ],
+      "category": "healthcare",
+      "category_name": "Healthcare",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Pharmaceuticals",
+      "discipline": "Microbiology",
+      "keywords": [
+        "antimicrobial resistance",
+        "Gram-negative",
+        "novel scaffolds",
+        "drug discovery",
+        "target validation"
+      ],
+      "type": "research-question",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Patients with resistant infections, hospitals, and health systems",
+      "impact": "Determines whether common surgery and cancer treatment stay safe from untreatable infection.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Gram-negative outer membranes exclude most small molecules.",
+        "Discovery costs are high while expected revenue is deliberately limited.",
+        "Resistance emerges quickly when a new class is used widely."
+      ],
+      "constraints": [
+        "Must penetrate Gram-negative bacteria without broad toxicity.",
+        "Must survive existing resistance mechanisms long enough to be useful.",
+        "Needs a commercial model that does not reward overuse."
+      ],
+      "previous_attempts": [
+        "Screening natural products for new scaffolds.",
+        "Targeting novel bacterial pathways such as lipoprotein transport.",
+        "Bacteriophage therapy: promising, hard to regulate as a product.",
+        "Antimicrobial peptides: effective in vitro, unstable and toxic in vivo."
+      ],
+      "why_unsolved": "The chemistry of getting a new molecule through a Gram-negative envelope without harming human cells remains the central unsolved step, and the funding model discourages long discovery programmes.",
+      "research": [
+        "New bacterial target families",
+        "Siderophore-linked delivery",
+        "Machine-learning-guided scaffold search",
+        "Phage and lysin therapeutics"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "WGS-based resistance surveillance",
+        "Rapid diagnostics"
+      ],
+      "skills": [
+        "Medicinal chemistry",
+        "Microbiology",
+        "Pharmacokinetics",
+        "Clinical trial design"
+      ],
+      "resources": [
+        "BSL-2/3 lab",
+        "Compound libraries",
+        "Clinical partner"
+      ],
+      "expected_outcome": "A validated new class with in vivo efficacy against a priority resistant pathogen and a documented resistance liability assessment.",
+      "acceptance_criteria": "Reproducible in vitro and animal data, a resistance study, and independent replication.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0004"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/new-antibiotic-classes-against-resistant-pathogens/"
+    },
+    {
+      "id": "P-0004",
+      "slug": "early-detection-of-pancreatic-cancer",
+      "title": "Detecting pancreatic cancer while it is still operable",
+      "short": "Most cases are found after the tumour has spread, when survival is poor and options are few.",
+      "statement": [
+        "Pancreatic cancer is typically silent until it obstructs something or spreads. Screening the whole population is not feasible, and the imaging and biomarker tools available are either too expensive, too insensitive, or too non-specific for general use.",
+        "A solution needs to identify a high-risk group that can be defined from ordinary clinical data, then apply a test cheap and reliable enough to be repeated over years without generating a cascade of unnecessary surgery."
+      ],
+      "category": "healthcare",
+      "category_name": "Healthcare",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Healthcare",
+      "discipline": "Oncology",
+      "keywords": [
+        "early detection",
+        "biomarkers",
+        "risk stratification",
+        "imaging",
+        "screening"
+      ],
+      "type": "research-question",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Adults at elevated risk, and health systems paying for late-stage care",
+      "impact": "Shifts the question from managing advanced disease to finding disease while surgery can still help.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Anatomical position produces no early symptoms.",
+        "Existing blood biomarkers lack specificity for early-stage disease.",
+        "Low prevalence makes any general screening test produce many false positives."
+      ],
+      "constraints": [
+        "Must have very high specificity to avoid harm from unnecessary procedures.",
+        "Must be affordable for repeated use.",
+        "Must fit into existing clinical workflows."
+      ],
+      "previous_attempts": [
+        "CA19-9 testing: useful for monitoring, weak for early detection.",
+        "Imaging of high-risk cohorts: expensive and operator dependent.",
+        "Multi-omic and liquid-biopsy approaches: strong research signal, unproven at population scale."
+      ],
+      "why_unsolved": "No test yet combines the specificity required at low prevalence with the cost required for repeated screening in a defined risk group.",
+      "research": [
+        "Liquid biopsy and cell-free DNA",
+        "Multi-omic risk models",
+        "AI-assisted imaging triage",
+        "Risk-stratified surveillance cohorts"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Electronic health record phenotyping"
+      ],
+      "skills": [
+        "Clinical epidemiology",
+        "Biostatistics",
+        "Radiology",
+        "Assay development"
+      ],
+      "resources": [
+        "Prospective cohort access",
+        "Biobank samples",
+        "Regulatory pathway expertise"
+      ],
+      "expected_outcome": "A screening strategy with a defined risk group and a published sensitivity and specificity that a health system could adopt without excessive false positives.",
+      "acceptance_criteria": "Prospective validation in an independent cohort, a harm assessment, and a cost-effectiveness analysis.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0003"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/early-detection-of-pancreatic-cancer/"
+    },
+    {
+      "id": "P-0005",
+      "slug": "crops-that-hold-yield-under-heat-and-salinity",
+      "title": "Staple crops that hold yield under heat and salinity together",
+      "short": "Fields are getting hotter and saltier at the same time, and most breeding targets one stress at a time.",
+      "statement": [
+        "Irrigated land accumulates salt as water evaporates, and heat waves arrive on the same fields. Breeding programmes usually optimise for one stress in controlled conditions, then release varieties whose advantage disappears in a real field where drought, salinity, heat and pathogens overlap.",
+        "The problem is both biological and methodological: identifying traits that hold under combined stress, and building trial designs that measure them without confounding environment with genotype."
+      ],
+      "category": "agriculture",
+      "category_name": "Agriculture",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Agriculture",
+      "discipline": "Plant science",
+      "keywords": [
+        "salinity tolerance",
+        "heat stress",
+        "combined stress",
+        "phenotyping",
+        "breeding"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Arid and semi-arid regions",
+      "affected": "Smallholder and commercial farms on irrigated land",
+      "impact": "Determines whether irrigated farmland stays productive as water quality declines.",
+      "complexity": "medium",
+      "difficulty": "high",
+      "root_causes": [
+        "Trait responses to combined stress are not additive.",
+        "Field phenotyping is slow and expensive.",
+        "Yield stability is harder to select for than peak yield."
+      ],
+      "constraints": [
+        "Varieties must be acceptable to farmers and markets.",
+        "Trial results must hold across soil types and seasons.",
+        "Seed systems must be able to multiply and distribute the result."
+      ],
+      "previous_attempts": [
+        "Marker-assisted selection for single-stress tolerance.",
+        "Mutation breeding and landrace screening.",
+        "Transgenic approaches with strong lab results and weak field translation.",
+        "Soil amendments and drainage to manage salinity directly."
+      ],
+      "why_unsolved": "Combined stress produces interactions that single-stress selection cannot predict, and multi-season multi-site trials are expensive to run at the scale needed.",
+      "research": [
+        "High-throughput field phenotyping",
+        "Root-architecture traits",
+        "Genomic prediction across environments",
+        "Microbiome-assisted tolerance"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Remote sensing for stress detection"
+      ],
+      "skills": [
+        "Plant breeding",
+        "Statistics",
+        "Agronomy",
+        "Remote sensing"
+      ],
+      "resources": [
+        "Multi-site trial network",
+        "Saline field sites",
+        "Genotyping capacity"
+      ],
+      "expected_outcome": "A variety or trait package whose yield advantage holds across at least three environments under combined heat and salinity stress.",
+      "acceptance_criteria": "Multi-season, multi-site trial data published with the trial protocol and statistical model.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0006"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/crops-that-hold-yield-under-heat-and-salinity/"
+    },
+    {
+      "id": "P-0006",
+      "slug": "low-energy-desalination-without-brine-damage",
+      "title": "Desalination that does not trade water for brine",
+      "short": "Desalting water produces a concentrated waste stream that coastal and inland sites cannot keep discharging.",
+      "statement": [
+        "Desalination supplies drinking water to growing coastal populations, but every cubic metre of fresh water leaves behind a brine stream that is denser, saltier and often warmer than the receiving water. Inland plants have no sea to discharge into at all.",
+        "A real solution reduces the energy per cubic metre while also dealing with the concentrate: recovering salts and minerals, reducing volume, or designing discharge that demonstrably does not damage the receiving ecosystem."
+      ],
+      "category": "water",
+      "category_name": "Water",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Water utilities",
+      "discipline": "Process engineering",
+      "keywords": [
+        "desalination",
+        "brine",
+        "reverse osmosis",
+        "energy recovery",
+        "zero liquid discharge"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Coastal and arid regions",
+      "affected": "Cities and farms dependent on desalinated supply",
+      "impact": "Sets the environmental cost of securing water supply for water-scarce regions.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Osmotic pressure rises steeply as concentration increases.",
+        "Brine disposal costs are externalised in many jurisdictions.",
+        "Mineral recovery from mixed brine is thermodynamically expensive."
+      ],
+      "constraints": [
+        "Must meet drinking-water standards reliably.",
+        "Must be operable with intermittent renewable power.",
+        "Must avoid membrane fouling at high recovery rates."
+      ],
+      "previous_attempts": [
+        "Energy-recovery devices on reverse osmosis trains.",
+        "Forward osmosis and membrane distillation pilots.",
+        "Brine concentration with crystallisers.",
+        "Discharge diffuser design to improve mixing."
+      ],
+      "why_unsolved": "High-recovery operation pushes membranes and energy demand to their limits, and the economics of mineral recovery from dilute mixed brine rarely close.",
+      "research": [
+        "Membrane distillation",
+        "Capacitive deionisation",
+        "Selective salt recovery",
+        "Renewable-powered intermittent operation"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Electrodialysis",
+        "Solar thermal collectors"
+      ],
+      "skills": [
+        "Membrane science",
+        "Process design",
+        "Marine biology",
+        "Cost modelling"
+      ],
+      "resources": [
+        "Pilot plant",
+        "Coastal test site",
+        "Marine monitoring"
+      ],
+      "expected_outcome": "A desalination configuration that raises recovery substantially while keeping energy per cubic metre flat and producing a managed, monitored concentrate stream.",
+      "acceptance_criteria": "Long-duration pilot data, an independent environmental assessment of discharge, and a published cost model.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0002",
+        "P-0005"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/low-energy-desalination-without-brine-damage/"
+    },
+    {
+      "id": "P-0007",
+      "slug": "durable-carbon-removal-with-verifiable-measurement",
+      "title": "Durable carbon removal with measurement you can audit",
+      "short": "Removal that lasts centuries is rare; proving how much was removed and for how long is rarer still.",
+      "statement": [
+        "Carbon removal claims are limited less by ambition than by verification. Storage durability, additionality and the measurement of what actually left the atmosphere are all contested, and the same tonne is sometimes counted by more than one party.",
+        "The problem is to build removal pathways where both the physical storage and the accounting survive independent scrutiny over decades, including a credible answer to what happens if the storage fails."
+      ],
+      "category": "environment",
+      "category_name": "Environment",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Climate and energy",
+      "discipline": "Earth science",
+      "keywords": [
+        "carbon removal",
+        "MRV",
+        "durability",
+        "additionality",
+        "geological storage"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Buyers of removal credits, regulators and the climate itself",
+      "impact": "Determines whether carbon markets can be trusted as a real removal instrument.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Atmospheric removal is hard to attribute to a specific project.",
+        "Storage durability is difficult to monitor over long timescales.",
+        "Accounting rules vary between registries and jurisdictions."
+      ],
+      "constraints": [
+        "Measurement must be reproducible by a third party.",
+        "Liability for reversal must sit somewhere real.",
+        "Cost per tonne must fall enough to matter at scale."
+      ],
+      "previous_attempts": [
+        "Afforestation and soil-carbon programmes with contested permanence.",
+        "Biochar with variable stability.",
+        "Direct air capture pilots with high energy demand.",
+        "Mineralisation and enhanced weathering field trials."
+      ],
+      "why_unsolved": "The physics of some pathways is sound; the unsolved part is durable, auditable measurement and a liability structure that survives the lifetime of the storage.",
+      "research": [
+        "Open measurement protocols",
+        "Isotopic and tracer verification",
+        "Mineralisation monitoring",
+        "Reversal insurance models"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Remote methane detection",
+        "Geological monitoring networks"
+      ],
+      "skills": [
+        "Geochemistry",
+        "Measurement science",
+        "Remote sensing",
+        "Policy design"
+      ],
+      "resources": [
+        "Field site",
+        "Instrumented monitoring",
+        "Independent auditor"
+      ],
+      "expected_outcome": "A removal pathway with an open measurement protocol that a third party can reproduce, plus a funded reversal liability.",
+      "acceptance_criteria": "Independent audit, published protocol and data, and a documented durability claim with its uncertainty.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0008"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/durable-carbon-removal-with-verifiable-measurement/"
+    },
+    {
+      "id": "P-0008",
+      "slug": "cement-without-process-emissions",
+      "title": "Cement without the process emissions",
+      "short": "Most cement emissions come from the chemistry of making clinker, not from the fuel used to heat it.",
+      "statement": [
+        "Cement production emits carbon twice: once from burning fuel to heat a kiln, and once from the calcination of limestone itself. Electrifying kilns addresses only the first. The second is intrinsic to the chemistry of ordinary Portland clinker.",
+        "Solutions range from replacing clinker with supplementary materials, to alternative binders, to capturing the process carbon dioxide at the kiln. Each faces a constraint: availability at the volume construction needs, performance in structural concrete, and acceptance by standards that were written around Portland cement."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Construction materials",
+      "discipline": "Materials chemistry",
+      "keywords": [
+        "clinker",
+        "calcination",
+        "supplementary cementitious materials",
+        "alternative binders",
+        "CCS"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Construction industry and everyone who lives in built structures",
+      "impact": "One of the largest single industrial sources of emissions, with no drop-in substitute at current volumes.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Calcination releases carbon dioxide as a product of the reaction itself.",
+        "Clinker is cheap because limestone is abundant and kilns are already built.",
+        "Structural codes assume the behaviour of Portland cement."
+      ],
+      "constraints": [
+        "Must meet structural and durability standards.",
+        "Must be producible in existing plants where possible.",
+        "Must not depend on materials that are themselves scarce."
+      ],
+      "previous_attempts": [
+        "Blended cements with slag and fly ash, limited by supply.",
+        "Calcined clay systems, promising and geography dependent.",
+        "Carbon capture at the kiln, capital intensive.",
+        "Alternative chemistries such as magnesium-based binders."
+      ],
+      "why_unsolved": "Materials that work in the lab often fail on cost, scale or standards, and the industry's conservative qualification process takes years per formulation.",
+      "research": [
+        "Calcined clay and limestone blends",
+        "Carbonatable binders",
+        "Kiln carbon capture",
+        "Recycled concrete aggregate"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Industrial heat electrification"
+      ],
+      "skills": [
+        "Cement chemistry",
+        "Concrete testing",
+        "Standards work",
+        "Plant engineering"
+      ],
+      "resources": [
+        "Kiln time",
+        "Concrete lab",
+        "Standards committee access"
+      ],
+      "expected_outcome": "A cement or binder that cuts process emissions substantially and passes structural qualification with published durability data.",
+      "acceptance_criteria": "Standardised strength and durability testing, a plant-scale production run, and an independent life-cycle assessment.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0007",
+        "P-0001"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/cement-without-process-emissions/"
+    },
+    {
+      "id": "P-0009",
+      "slug": "ai-systems-that-stay-grounded-over-long-tasks",
+      "title": "AI systems that stay grounded over long tasks",
+      "short": "Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.",
+      "statement": [
+        "Language models answer single questions convincingly, but when a task spans many steps, tools and files, small errors accumulate and the final output can look confident while being wrong. The failure is hard to detect from the output alone, and it is the main obstacle to delegating real work.",
+        "The problem covers verification (can the system check its own claims against sources), state management (does it remember what it already established), and calibration (does it know when it does not know)."
+      ],
+      "category": "software-tech",
+      "category_name": "Software and Technology",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Software and AI",
+      "discipline": "Computer science",
+      "keywords": [
+        "grounding",
+        "long-horizon tasks",
+        "self-verification",
+        "calibration",
+        "tool use"
+      ],
+      "type": "research-question",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Anyone delegating multi-step work to an AI system",
+      "impact": "Determines whether AI systems can be trusted with work whose errors are expensive.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Training objectives reward plausible text, not verified correctness.",
+        "Errors compound across steps without an explicit state model.",
+        "Models lack reliable internal signals for uncertainty."
+      ],
+      "constraints": [
+        "Must work with existing models rather than requiring retraining from scratch.",
+        "Must keep latency and cost acceptable for real work.",
+        "Must expose evidence a human can check."
+      ],
+      "previous_attempts": [
+        "Retrieval-augmented generation: helps factual recall, not multi-step consistency.",
+        "Chain-of-thought prompting: improves reasoning, does not guarantee verification.",
+        "Tool use with external checkers: strong where a checker exists.",
+        "Agent frameworks with explicit planning steps."
+      ],
+      "why_unsolved": "Verification requires an external source of truth, and for most real tasks no cheap complete checker exists; calibration research has not produced a reliable uncertainty signal at the step level.",
+      "research": [
+        "Self-consistency and debate methods",
+        "Formal verification of model outputs",
+        "Process-level reward models",
+        "Explicit belief-state tracking"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Program synthesis",
+        "Automated theorem proving"
+      ],
+      "skills": [
+        "Machine learning",
+        "Evaluation design",
+        "Software engineering",
+        "Epistemics"
+      ],
+      "resources": [
+        "Compute",
+        "Human evaluation budget",
+        "Domain task suites"
+      ],
+      "expected_outcome": "A method that measurably reduces compounding errors on long tasks and reports its own uncertainty in a way a reviewer can act on.",
+      "acceptance_criteria": "Reproducible benchmark results on held-out tasks, plus a demonstrated reduction in silent failures.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0010"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/"
+    },
+    {
+      "id": "P-0010",
+      "slug": "efficient-inference-on-constrained-hardware",
+      "title": "Useful AI inference on constrained hardware",
+      "short": "Running capable models on phones, sensors and microcontrollers without a data-centre connection.",
+      "statement": [
+        "A large share of the world's devices cannot rely on a fast, cheap, always-available connection to a data centre, and many use cases (privacy, latency, offline operation) rule it out entirely. Running capable models locally means fitting computation and memory into a tight power and thermal budget.",
+        "The problem spans model compression, hardware-aware architecture design, memory bandwidth limits, and tooling that lets developers actually deploy and update models on heterogeneous devices."
+      ],
+      "category": "software-tech",
+      "category_name": "Software and Technology",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Consumer electronics and embedded systems",
+      "discipline": "Computer engineering",
+      "keywords": [
+        "edge inference",
+        "quantisation",
+        "model compression",
+        "memory bandwidth",
+        "power budget"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Device makers, and users without reliable connectivity",
+      "impact": "Determines whether AI features reach devices that cannot stream data to a cloud.",
+      "complexity": "high",
+      "difficulty": "medium",
+      "root_causes": [
+        "Memory bandwidth, not raw compute, is often the binding constraint.",
+        "Quantisation degrades accuracy unevenly across tasks.",
+        "Device fragmentation makes optimisation work hard to reuse."
+      ],
+      "constraints": [
+        "Must fit within thermal and battery limits.",
+        "Must run with predictable latency.",
+        "Must support updates without breaking existing behaviour."
+      ],
+      "previous_attempts": [
+        "Post-training quantisation to low-bit formats.",
+        "Distillation into smaller task-specific models.",
+        "Dedicated neural accelerators in mobile silicon.",
+        "Speculative decoding and caching for latency."
+      ],
+      "why_unsolved": "Accuracy at very low precision still drops on reasoning-heavy tasks, and optimisation effort does not transfer cleanly across chips and frameworks.",
+      "research": [
+        "Mixed-precision schemes",
+        "Hardware-aware neural architecture search",
+        "On-device continual learning",
+        "Compiler-level optimisation"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Energy-efficient accelerators"
+      ],
+      "skills": [
+        "Systems engineering",
+        "ML optimisation",
+        "Compiler design",
+        "Hardware characterisation"
+      ],
+      "resources": [
+        "Device farm",
+        "Profiling tools",
+        "Power measurement rig"
+      ],
+      "expected_outcome": "A deployment recipe that runs a capable model within a fixed power budget with published accuracy, latency and memory figures on named hardware.",
+      "acceptance_criteria": "Reproducible benchmarks on at least two device classes, with accuracy and power data.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0009",
+        "P-0017"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/efficient-inference-on-constrained-hardware/"
+    },
+    {
+      "id": "P-0011",
+      "slug": "dexterous-manipulation-in-unstructured-environments",
+      "title": "Robots that can handle objects they have never seen",
+      "short": "Grasping works in structured bins and fails in real rooms where every object is unfamiliar.",
+      "statement": [
+        "Industrial robots repeat a motion on a known part. Households, farms, warehouses and hospitals present an unbounded variety of objects, poses, weights and surfaces, where a policy trained on a fixed set fails on the next new item.",
+        "The hard parts are sensing under occlusion, contact-rich manipulation, and generalising a skill learned on one object to another without a full physical model of either."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Robotics",
+      "discipline": "Mechanical engineering",
+      "keywords": [
+        "dexterous manipulation",
+        "generalisation",
+        "tactile sensing",
+        "grasp planning",
+        "sim-to-real"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Warehousing, agriculture, healthcare and home assistance",
+      "impact": "Sets the boundary of which physical work can be automated outside controlled settings.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Contact physics is hard to simulate accurately at the speed control needs.",
+        "Tactile sensing is far less developed than vision.",
+        "Every new object class needs new data."
+      ],
+      "constraints": [
+        "Must be safe around people.",
+        "Must fail gracefully rather than damage objects.",
+        "Must work with affordable hardware to be economic."
+      ],
+      "previous_attempts": [
+        "Learning from demonstration with vision-only policies.",
+        "Massive simulation with domain randomisation.",
+        "Suction and parallel-jaw grippers specialised per task.",
+        "Teleoperation with human fallback."
+      ],
+      "why_unsolved": "Sim-to-real transfer still breaks on contact-rich tasks, and cheap tactile sensors do not yet give the resolution and durability that dexterous control needs.",
+      "research": [
+        "Tactile sensor arrays",
+        "Diffusion policies for manipulation",
+        "Differentiable physics",
+        "Cross-embodiment learning"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Visual SLAM",
+        "Compliant actuators"
+      ],
+      "skills": [
+        "Robotics",
+        "Control theory",
+        "Machine learning",
+        "Mechanical design"
+      ],
+      "resources": [
+        "Robot arms and hands",
+        "Simulation compute",
+        "A test environment"
+      ],
+      "expected_outcome": "A manipulation policy that generalises to unseen objects in an unstructured setting with a documented success rate and failure modes.",
+      "acceptance_criteria": "Independent evaluation on held-out objects, safety testing around people, and published failure analysis.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0012"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/dexterous-manipulation-in-unstructured-environments/"
+    },
+    {
+      "id": "P-0012",
+      "slug": "affordable-inline-defect-detection-for-small-factories",
+      "title": "Affordable defect detection inside small factories",
+      "short": "Quality inspection that a workshop with two machines can actually buy, install and maintain.",
+      "statement": [
+        "Automated visual inspection exists, but the systems are built for large plants: calibrated lighting, fixed part presentation, integration budgets and specialist staff. A small factory producing the same part in small batches gets none of that and inspects by eye.",
+        "The problem is a system that tolerates variable lighting and part placement, learns from a few dozen labelled defects, and can be set up by the people who already run the line."
+      ],
+      "category": "manufacturing",
+      "category_name": "Manufacturing",
+      "subcategory": null,
+      "scope": "small-business",
+      "visibility": "public",
+      "industry": "Manufacturing",
+      "discipline": "Industrial engineering",
+      "keywords": [
+        "visual inspection",
+        "few-shot learning",
+        "edge deployment",
+        "quality control",
+        "small batch"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global, with particular relevance to industrial clusters in emerging economies",
+      "affected": "Small and medium manufacturers and their customers",
+      "impact": "Defect escape is a direct cost and a safety risk that small suppliers cannot currently control.",
+      "complexity": "medium",
+      "difficulty": "medium",
+      "root_causes": [
+        "Defect datasets from small factories are tiny and imbalanced.",
+        "Camera and lighting setups vary widely.",
+        "Maintenance skills are limited on site."
+      ],
+      "constraints": [
+        "Must cost little to install and run.",
+        "Must be trainable on site with few examples.",
+        "Must explain rejections to an operator."
+      ],
+      "previous_attempts": [
+        "Cloud-based inspection services: latency and data-sharing concerns.",
+        "General anomaly detection models: high false-alarm rates.",
+        "Rule-based machine vision: brittle to lighting changes."
+      ],
+      "why_unsolved": "Few-shot learning is improving, but making a system robust enough to trust on a shop floor with no dedicated engineer remains unsolved in practice.",
+      "research": [
+        "Few-shot anomaly detection",
+        "Self-supervised pretraining on industrial images",
+        "Cheap structured-light capture",
+        "Human-in-the-loop labelling"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Edge inference hardware"
+      ],
+      "skills": [
+        "Computer vision",
+        "Embedded systems",
+        "Industrial engineering",
+        "UX for operators"
+      ],
+      "resources": [
+        "Access to a small factory line",
+        "Labelled defect images",
+        "Edge devices"
+      ],
+      "expected_outcome": "A low-cost inspection unit that reaches useful accuracy with a small labelled set and is operable by existing staff.",
+      "acceptance_criteria": "On-line trial with measured false-accept and false-reject rates over a sustained production period.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0011",
+        "P-0010"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/"
+    },
+    {
+      "id": "P-0013",
+      "slug": "removing-orbital-debris-economically",
+      "title": "Removing orbital debris before it removes the orbit",
+      "short": "Active debris removal is technically demonstrated and commercially unviable: nobody pays to clean up.",
+      "statement": [
+        "Collision fragments in low Earth orbit persist for decades, and each collision raises the probability of the next. Removal is technically possible: a servicing spacecraft can rendezvous, capture and deorbit a target. What does not exist is a paying customer for most objects.",
+        "The problem combines hard engineering (rendezvous with a non-cooperative, tumbling object) with an economic and legal one (who owns the object, who authorises its removal, and who bears the liability if the operation fails)."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Space",
+      "discipline": "Aerospace engineering",
+      "keywords": [
+        "active debris removal",
+        "rendezvous",
+        "space situational awareness",
+        "deorbit",
+        "space law"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Satellite operators, launch providers and future space users",
+      "impact": "Affects whether low Earth orbit stays usable for the next generation of satellites.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "No market mechanism pays for removing a derelict object.",
+        "Ownership and authorisation for removing another party's object are unresolved.",
+        "Non-cooperative targets are hard to capture safely."
+      ],
+      "constraints": [
+        "Must not create new debris during capture.",
+        "Must comply with national authorisation regimes.",
+        "Must be economically sustainable without subsidy."
+      ],
+      "previous_attempts": [
+        "Demonstration missions that removed a dedicated target.",
+        "Drag sails and tethers for self-deorbit.",
+        "Nets, harpoons and robotic arms for capture.",
+        "Debris-tracking improvements to avoid collisions."
+      ],
+      "why_unsolved": "The engineering is close to solved for cooperative targets; the blocker is that removal has no payer and no clear legal authority for most derelict objects.",
+      "research": [
+        "Non-cooperative rendezvous",
+        "Magnetic and electrostatic capture",
+        "In-orbit servicing economics",
+        "Debris removal liability frameworks"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Space situational awareness networks"
+      ],
+      "skills": [
+        "Astrodynamics",
+        "Spacecraft systems",
+        "Space law",
+        "Insurance"
+      ],
+      "resources": [
+        "Mission partner",
+        "Launch opportunity",
+        "Tracking data"
+      ],
+      "expected_outcome": "A removal service that closes economically for at least one customer class, with a documented legal route for authorisation.",
+      "acceptance_criteria": "A flown demonstration, a signed customer, and an authorised legal basis for the removal.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0014"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/removing-orbital-debris-economically/"
+    },
+    {
+      "id": "P-0014",
+      "slug": "oxygen-and-metals-from-lunar-regolith",
+      "title": "Extracting oxygen and metals from lunar regolith at usable rates",
+      "short": "Living off the Moon means processing its dirt, in vacuum, with no spare parts and little power.",
+      "statement": [
+        "Every kilogram launched from Earth is expensive, so a sustained lunar presence depends on making oxygen, water and structural metals locally. Regolith contains oxygen bound in oxides, but extracting it requires high temperature or aggressive chemistry, in vacuum, with equipment that cannot be serviced easily.",
+        "The problem is a process that closes its mass balance (including reagents), tolerates abrasive dust, works with limited solar power through the lunar night, and can be validated on Earth with realistic simulants."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "scientific",
+      "visibility": "public",
+      "industry": "Space resources",
+      "discipline": "Extractive metallurgy",
+      "keywords": [
+        "ISRU",
+        "regolith",
+        "molten oxide electrolysis",
+        "lunar night",
+        "dust tolerance"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Lunar surface",
+      "affected": "Future lunar missions and space agencies",
+      "impact": "Determines whether a lunar base can grow without resupply from Earth.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Oxygen is chemically bound and requires significant energy to release.",
+        "Regolith dust is abrasive and destructive to mechanisms.",
+        "The lunar night removes solar power for long periods."
+      ],
+      "constraints": [
+        "Mass and volume of equipment are tightly limited.",
+        "Reagents must be recycled or produced locally.",
+        "Operation must be autonomous."
+      ],
+      "previous_attempts": [
+        "Hydrogen reduction of ilmenite, limited by hydrogen supply.",
+        "Molten oxide electrolysis at high temperature.",
+        "Carbothermal reduction.",
+        "Terrestrial demonstrations with simulants."
+      ],
+      "why_unsolved": "Demonstrations are short and small-scale; durability over long operation with abrasive dust and repeated thermal cycling is unknown.",
+      "research": [
+        "Molten salt electrolysis",
+        "Solar furnace processing",
+        "Dust-tolerant mechanisms",
+        "Closed-loop reagent recycling"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "In-situ propellant production"
+      ],
+      "skills": [
+        "Metallurgy",
+        "Vacuum systems",
+        "Thermal engineering",
+        "Autonomy"
+      ],
+      "resources": [
+        "Regolith simulant",
+        "Vacuum chamber",
+        "Thermal vacuum testing"
+      ],
+      "expected_outcome": "A process demonstrated end to end on simulant at a scale that projects to useful output, with a closed mass balance.",
+      "acceptance_criteria": "Repeated runs with published mass and energy balances and a durability assessment.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0013"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/oxygen-and-metals-from-lunar-regolith/"
+    },
+    {
+      "id": "P-0015",
+      "slug": "superconductivity-at-practical-temperatures-and-pressure",
+      "title": "Superconductivity at practical temperatures and pressures",
+      "short": "Room-temperature claims keep arriving; reproducible, ambient-pressure superconductors have not.",
+      "statement": [
+        "Superconductors carry current with no resistance, which would transform power transmission, magnets and electronics. The materials known to work require extreme cooling, and the highest-temperature claims have mostly required enormous pressure or have not survived replication.",
+        "The problem is twofold: understanding enough about the mechanism to design materials deliberately rather than by trial, and building measurement practice that makes extraordinary claims independently verifiable."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "scientific",
+      "visibility": "public",
+      "industry": "Physics and materials",
+      "discipline": "Condensed matter physics",
+      "keywords": [
+        "superconductivity",
+        "high pressure",
+        "reproducibility",
+        "hydrides",
+        "cuprates"
+      ],
+      "type": "research-question",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Energy transmission, medical imaging, computing and research",
+      "impact": "A practical superconductor would change the efficiency of whole categories of equipment.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "The pairing mechanism in high-temperature superconductors is still not fully understood.",
+        "High-pressure phases are metastable and hard to characterise.",
+        "Extraordinary claims have often failed replication."
+      ],
+      "constraints": [
+        "Must be stable at ambient or near-ambient pressure.",
+        "Must be manufacturable in useful forms such as wire or tape.",
+        "Must carry useful current in a magnetic field."
+      ],
+      "previous_attempts": [
+        "Cuprate discovery and decades of materials variation.",
+        "Iron-based superconductors.",
+        "High-pressure hydride systems with extreme pressure requirements.",
+        "Several retracted ambient-condition claims."
+      ],
+      "why_unsolved": "Without a predictive theory of high-temperature pairing, discovery remains largely empirical, and metastable materials are difficult to stabilise and verify.",
+      "research": [
+        "Hydride systems",
+        "Machine-learning materials search",
+        "Standardised measurement protocols",
+        "Metastable phase stabilisation"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Cryogenic systems",
+        "Diamond anvil cells"
+      ],
+      "skills": [
+        "Condensed matter physics",
+        "Materials synthesis",
+        "Precision measurement",
+        "Crystallography"
+      ],
+      "resources": [
+        "Low-temperature lab",
+        "High-pressure equipment",
+        "Independent replication partners"
+      ],
+      "expected_outcome": "A material superconducting at a practically useful temperature and pressure, with a measurement package that survives independent replication.",
+      "acceptance_criteria": "Replication in at least two independent laboratories using a published protocol.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0016"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/superconductivity-at-practical-temperatures-and-pressure/"
+    },
+    {
+      "id": "P-0016",
+      "slug": "does-p-equal-np",
+      "title": "Does P equal NP?",
+      "short": "One of the deepest open questions in mathematics, with enormous consequences for computation and cryptography.",
+      "statement": [
+        "P versus NP asks whether every problem whose solution can be checked quickly can also be solved quickly. Most researchers expect the answer is no, but no proof exists in either direction.",
+        "Beyond the mathematics, the question governs what we can assume about the difficulty of computation: much of modern cryptography rests on the belief that certain problems are genuinely hard."
+      ],
+      "category": "science-research",
+      "category_name": "Science and Research",
+      "subcategory": null,
+      "scope": "scientific",
+      "visibility": "public",
+      "industry": "Mathematics and computer science",
+      "discipline": "Complexity theory",
+      "keywords": [
+        "complexity theory",
+        "P vs NP",
+        "lower bounds",
+        "proof complexity",
+        "cryptography"
+      ],
+      "type": "research-question",
+      "status": "unsolved",
+      "geo": "Global",
+      "affected": "Computer science, cryptography and mathematics",
+      "impact": "Resolves a foundational assumption behind computational security and algorithm design.",
+      "complexity": "very high",
+      "difficulty": "very high",
+      "root_causes": [
+        "Proving lower bounds on computation has resisted every known technique.",
+        "Known barriers show why several natural proof strategies cannot work."
+      ],
+      "constraints": [
+        "Any proof must avoid the known relativisation and natural-proof barriers.",
+        "The result must survive the scrutiny of the complexity community."
+      ],
+      "previous_attempts": [
+        "Diagonalisation arguments, blocked by relativisation.",
+        "Circuit lower bounds for restricted models.",
+        "Algebraic and geometric approaches.",
+        "Many announced proofs that failed review."
+      ],
+      "why_unsolved": "The available mathematical tools are not strong enough to separate the classes, and known barriers rule out the obvious routes.",
+      "research": [
+        "Proof complexity",
+        "Circuit complexity",
+        "Geometric complexity theory",
+        "Fine-grained complexity"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Cryptographic hardness assumptions"
+      ],
+      "skills": [
+        "Mathematics",
+        "Complexity theory",
+        "Logic"
+      ],
+      "resources": [
+        "Access to the research literature",
+        "Peer review"
+      ],
+      "expected_outcome": "A proof resolving the question, or a proven barrier result that explains why current techniques cannot.",
+      "acceptance_criteria": "A proof accepted by peer review in the complexity community.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0015",
+        "P-0009"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/does-p-equal-np/"
+    },
+    {
+      "id": "P-0017",
+      "slug": "thermal-management-in-advanced-chip-packaging",
+      "title": "Getting heat out of densely packaged chips",
+      "short": "Stacking chips improves speed and costs; it also traps heat where it cannot escape.",
+      "statement": [
+        "Advanced packaging stacks logic, memory and interposers to shorten connections and improve bandwidth. The same stacking raises power density and puts hot dies next to temperature-sensitive ones, and the interfaces between layers resist heat flow.",
+        "The problem covers materials (thermal interface materials that survive cycling), architecture (where to place hot blocks) and test (measuring temperature inside a package without disturbing it)."
+      ],
+      "category": "semiconductors",
+      "category_name": "semiconductors",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Semiconductors",
+      "discipline": "Thermal engineering",
+      "keywords": [
+        "advanced packaging",
+        "chiplets",
+        "thermal interface materials",
+        "power density",
+        "reliability"
+      ],
+      "type": "technical-challenge",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Chip designers, data centres and device makers",
+      "impact": "Constrains how far performance can be pushed in the most advanced packages.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Heat must cross many interfaces with imperfect contact.",
+        "Stacking reduces the surface area available to spread heat.",
+        "Thermal expansion mismatch causes fatigue over cycles."
+      ],
+      "constraints": [
+        "Must fit within package height and cost budgets.",
+        "Must survive repeated thermal cycling in the field.",
+        "Must be compatible with high-volume manufacturing."
+      ],
+      "previous_attempts": [
+        "Liquid cooling at the package or rack level.",
+        "Soldered and sintered thermal interfaces.",
+        "Microfluidic channels etched into silicon.",
+        "Power management that shifts work away from hot blocks."
+      ],
+      "why_unsolved": "Each approach trades cost, reliability or manufacturability; no solution yet handles the power densities of the most aggressive stacks in volume production.",
+      "research": [
+        "Embedded microfluidics",
+        "Diamond and GaN heat spreaders",
+        "In-package temperature sensing",
+        "Thermal-aware floorplanning"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Heterogeneous integration"
+      ],
+      "skills": [
+        "Thermal engineering",
+        "Materials science",
+        "Packaging processes",
+        "Reliability testing"
+      ],
+      "resources": [
+        "Thermal test bench",
+        "Packaging partner",
+        "Simulation tools"
+      ],
+      "expected_outcome": "A packaging approach that removes heat from a dense stack within reliability limits and can be manufactured at volume.",
+      "acceptance_criteria": "Measured junction temperatures under realistic workloads, cycling reliability data, and a manufacturability assessment.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0010",
+        "P-0018"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/thermal-management-in-advanced-chip-packaging/"
+    },
+    {
+      "id": "P-0018",
+      "slug": "fast-charging-without-battery-degradation",
+      "title": "Fast charging that does not cost battery life",
+      "short": "Charging quickly accelerates the very degradation that makes a battery cheap or expensive to own.",
+      "statement": [
+        "Drivers want short charging stops, and grids want flexible demand. Both push batteries toward higher charge rates, which drive lithium plating, heat and mechanical stress in the electrode, all of which shorten life.",
+        "A solution has to co-design the cell chemistry, the charging protocol and the thermal system, and then prove the combination over a lifetime rather than a single fast-charge demonstration."
+      ],
+      "category": "transportation",
+      "category_name": "Transportation",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Automotive and energy storage",
+      "discipline": "Electrochemistry",
+      "keywords": [
+        "fast charging",
+        "lithium plating",
+        "degradation",
+        "thermal management",
+        "charging protocol"
+      ],
+      "type": "technical-challenge",
+      "status": "in-progress",
+      "geo": "Global",
+      "affected": "Vehicle owners, fleet operators and grid operators",
+      "impact": "Affects the total cost of ownership of electric vehicles and the load fast charging puts on grids.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Fast charging drives lithium plating on the anode.",
+        "Heat generation is uneven inside the cell.",
+        "Charging protocols are tuned for average cells, not individual ones."
+      ],
+      "constraints": [
+        "Must work across temperature ranges and cell ages.",
+        "Must be safe if a charger misbehaves.",
+        "Must not require exotic materials to be affordable."
+      ],
+      "previous_attempts": [
+        "Thermal preconditioning before fast charge.",
+        "Electrolyte and anode modifications.",
+        "Adaptive charging based on cell-level sensing.",
+        "Cell-to-pack designs that improve heat spreading."
+      ],
+      "why_unsolved": "Cell-level sensing inside a pack is limited, and degradation mechanisms interact, so protocols validated on new cells do not transfer reliably to aged ones.",
+      "research": [
+        "Physics-based charging models",
+        "Cell-level sensing",
+        "Anode materials resistant to plating",
+        "Fleet-scale lifetime data"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Battery management systems"
+      ],
+      "skills": [
+        "Electrochemistry",
+        "Control systems",
+        "Thermal engineering",
+        "Data analysis"
+      ],
+      "resources": [
+        "Cell test cyclers",
+        "Thermal chamber",
+        "Fleet data"
+      ],
+      "expected_outcome": "A cell and protocol combination that sustains fast charging over a long cycle life with published degradation curves.",
+      "acceptance_criteria": "Independent lifetime testing with published protocols, temperature data and capacity-fade curves.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0001",
+        "P-0017"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/fast-charging-without-battery-degradation/"
+    },
+    {
+      "id": "P-0019",
+      "slug": "measuring-learning-outcomes-at-scale",
+      "title": "Measuring what students actually learned, at scale",
+      "short": "Grades measure compliance as much as learning; systems have no reliable way to know if teaching worked.",
+      "statement": [
+        "Education systems collect enormous amounts of data about attendance, assignments and test scores, and very little about durable learning. Assessments are infrequent, easy to game, and often measure test technique rather than understanding.",
+        "The problem is measurement design: instruments that are cheap to administer repeatedly, comparable across schools, resistant to coaching, and informative enough for a teacher to change what they do next week."
+      ],
+      "category": "education",
+      "category_name": "Education",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Education",
+      "discipline": "Education research",
+      "keywords": [
+        "assessment",
+        "learning outcomes",
+        "measurement",
+        "psychometrics",
+        "feedback loops"
+      ],
+      "type": "social-problem",
+      "status": "open",
+      "geo": "Global",
+      "affected": "Students, teachers, parents and education ministries",
+      "impact": "Without honest measurement, resources flow to whatever is easiest to count.",
+      "complexity": "medium",
+      "difficulty": "high",
+      "root_causes": [
+        "Frequent high-stakes testing distorts teaching.",
+        "Comparability across contexts is hard to establish.",
+        "Item development is expensive and slow."
+      ],
+      "constraints": [
+        "Must not increase the burden on teachers.",
+        "Must protect student privacy.",
+        "Must be fair across languages and backgrounds."
+      ],
+      "previous_attempts": [
+        "Standardised national assessments: comparable but slow and high-stakes.",
+        "Adaptive computer testing: efficient, still summative.",
+        "Classroom formative assessment: useful, hard to aggregate.",
+        "Learning analytics on platform data: biased to platform users."
+      ],
+      "why_unsolved": "Measurement that is both frequent and trustworthy requires item banks and psychometric capacity that most systems do not have, and the incentives around testing push toward high-stakes use.",
+      "research": [
+        "Item response theory at scale",
+        "Automatic item generation with validation",
+        "Privacy-preserving analytics",
+        "Formative assessment design"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Adaptive testing platforms"
+      ],
+      "skills": [
+        "Psychometrics",
+        "Education research",
+        "Data privacy",
+        "Product design"
+      ],
+      "resources": [
+        "School partnerships",
+        "Item-writing expertise",
+        "Ethics review"
+      ],
+      "expected_outcome": "A measurement approach that produces frequent, comparable, low-stakes signals of learning and shows that teachers act on them.",
+      "acceptance_criteria": "Validity evidence, a fairness analysis across groups, and a field study showing changed teaching practice.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0009"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/measuring-learning-outcomes-at-scale/"
+    },
+    {
+      "id": "P-0020",
+      "slug": "lithium-from-dilute-and-unconventional-brines",
+      "title": "Extracting lithium from dilute and unconventional sources",
+      "short": "Demand is rising faster than conventional brine and hard-rock supply can follow.",
+      "statement": [
+        "Lithium extraction today concentrates on a few brine aquifers and hard-rock deposits. Geothermal brines, oilfield produced water and other dilute streams contain lithium too, but at concentrations where selective recovery competes with every other dissolved ion.",
+        "The problem is selectivity at low concentration with low energy input: a material or process that picks lithium out of a mixture dominated by sodium, magnesium and calcium, and does it repeatedly without fouling."
+      ],
+      "category": "engineering",
+      "category_name": "Engineering",
+      "subcategory": null,
+      "scope": "global",
+      "visibility": "public",
+      "industry": "Mining and chemicals",
+      "discipline": "Separation science",
+      "keywords": [
+        "lithium",
+        "direct extraction",
+        "selective sorption",
+        "brine",
+        "critical minerals"
+      ],
+      "type": "technical-challenge",
+      "status": "in-progress",
+      "geo": "Geothermal and oilfield regions worldwide",
+      "affected": "Battery supply chains and regions with unconventional resources",
+      "impact": "Broadens the supply base for a material central to electrification.",
+      "complexity": "high",
+      "difficulty": "high",
+      "root_causes": [
+        "Lithium is present at low concentration relative to competing ions.",
+        "Selective sorbents degrade over cycles.",
+        "Evaporation-based routes need geography and time."
+      ],
+      "constraints": [
+        "Must not consume excessive fresh water.",
+        "Must handle variable feed composition.",
+        "Must produce a saleable grade of lithium."
+      ],
+      "previous_attempts": [
+        "Evaporative concentration ponds.",
+        "Inorganic sorbents such as layered metal oxides.",
+        "Membrane and electrochemical separation.",
+        "Byproduct recovery from geothermal plants."
+      ],
+      "why_unsolved": "Sorbents lose capacity and selectivity over cycles, and electrochemical approaches consume more energy than the value of the recovered lithium in dilute streams.",
+      "research": [
+        "Cycle-stable selective sorbents",
+        "Electrochemical intercalation",
+        "Membrane selectivity",
+        "Field trials on produced water"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [
+        "Geothermal power plants"
+      ],
+      "skills": [
+        "Separation science",
+        "Materials chemistry",
+        "Process engineering",
+        "Field testing"
+      ],
+      "resources": [
+        "Brine samples",
+        "Pilot skid",
+        "Analytical lab"
+      ],
+      "expected_outcome": "A process that recovers lithium selectively from a dilute real-world stream with published cycle stability and energy use.",
+      "acceptance_criteria": "Continuous pilot operation on real feed with mass balance, cycle data and product purity.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [
+        "P-0001",
+        "P-0006"
+      ],
+      "verification_level": "unverified",
+      "suitable_for_agents": true,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/lithium-from-dilute-and-unconventional-brines/"
+    },
+    {
+      "id": "P-0021",
+      "slug": "remembering-promises-across-chat-email-and-phone",
+      "title": "Remembering what I promised people across chat, email and phone",
+      "short": "Commitments are made in five places and none of them know about the others.",
+      "statement": [
+        "A promise made in a phone call, a deadline agreed in a chat thread and a request buried in an email all become obligations, but they live in separate places. The failure is not forgetting entirely: it is remembering late, or remembering the wrong version.",
+        "The problem is to capture commitments at the moment they are made, in whatever channel, and surface them where the person actually looks, without turning into another inbox to maintain."
+      ],
+      "category": "personal-productivity",
+      "category_name": "Personal Productivity",
+      "subcategory": null,
+      "scope": "personal",
+      "visibility": "public",
+      "industry": "Knowledge work",
+      "discipline": "Information management",
+      "keywords": [
+        "commitments",
+        "task capture",
+        "inbox",
+        "follow-up",
+        "personal knowledge"
+      ],
+      "type": "personal-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Anyone whose work arrives through several channels",
+      "impact": "Small missed commitments cost trust, and trust is expensive to rebuild.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Channels are siloed",
+        "Commitments are implicit in conversation",
+        "Every tracking tool adds its own upkeep"
+      ],
+      "constraints": [
+        "Must not require re-typing what was already said",
+        "Must survive channel switching",
+        "Must be quick enough to use mid-conversation"
+      ],
+      "previous_attempts": [
+        "Manual to-do lists",
+        "Email flags and stars",
+        "Chat search after the fact"
+      ],
+      "why_unsolved": "Capture is easy; deciding what is actually a commitment, and when it is due, is the hard part, and every tool adds maintenance work that people abandon.",
+      "research": [
+        "Commitment extraction from conversation",
+        "Personal information management"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Information retrieval",
+        "UX design",
+        "Language models"
+      ],
+      "resources": [],
+      "expected_outcome": "A capture flow that turns a passing promise into a dated, reviewable item without the person stopping to file it.",
+      "acceptance_criteria": "A measured reduction in missed commitments over a month of real use, with the false-positive rate reported.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/remembering-promises-across-chat-email-and-phone/"
+    },
+    {
+      "id": "P-0022",
+      "slug": "household-chores-and-money-decisions",
+      "title": "Household chores and money decisions keep turning into arguments",
+      "short": "The work of running a home is unevenly visible, and the conversation about it starts from a bad record.",
+      "statement": [
+        "Most households have no shared, factual picture of who does what, what it costs, and what is coming. Discussions about fairness then run on memory and mood, which is exactly the material arguments are made of.",
+        "The problem is a household record that is light enough that people keep it up, honest enough to be trusted in a disagreement, and private by default."
+      ],
+      "category": "family-household",
+      "category_name": "Family and Household",
+      "subcategory": null,
+      "scope": "household",
+      "visibility": "public",
+      "industry": "Consumer",
+      "discipline": "Human behaviour",
+      "keywords": [
+        "household",
+        "fairness",
+        "shared record",
+        "budget",
+        "chores"
+      ],
+      "type": "personal-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Households and families",
+      "impact": "Unspoken imbalance is a recurring source of conflict that a shared record can defuse.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Invisible labour",
+        "No agreed record",
+        "Tools designed for organisations, not families"
+      ],
+      "constraints": [
+        "Private by default",
+        "Low effort to maintain",
+        "Works for people who dislike apps"
+      ],
+      "previous_attempts": [
+        "Paper rotas",
+        "Shared spreadsheets",
+        "Chore apps abandoned after a week"
+      ],
+      "why_unsolved": "Tracking tools feel like surveillance when imposed and like homework when voluntary, and the person doing most of the work usually has least time to maintain them.",
+      "research": [
+        "Household time-use research",
+        "Consentful shared tracking"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Product design",
+        "Behavioural research",
+        "Data privacy"
+      ],
+      "resources": [],
+      "expected_outcome": "A household record that both parties trust and actually keep current, with visible agreement on who does what next.",
+      "acceptance_criteria": "Sustained use by more than one household over several weeks, with an honest report of drop-off.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/household-chores-and-money-decisions/"
+    },
+    {
+      "id": "P-0023",
+      "slug": "quoting-a-job-quickly-without-underpricing",
+      "title": "Quoting a job quickly without underpricing it",
+      "short": "Small firms quote from memory under time pressure, then discover the margin was never there.",
+      "statement": [
+        "A small contractor or workshop is asked for a price on a job today. Real costing means materials, labour hours, machine time, waste, travel, risk and payment terms; most quotes are produced from a gut estimate because a proper one would take longer than the customer will wait.",
+        "The problem is a quoting process that is fast enough to send the same day, built on the firm's own past jobs rather than industry averages, and honest about the uncertainty in each number."
+      ],
+      "category": "business-operations",
+      "category_name": "Business Operations",
+      "subcategory": null,
+      "scope": "small-business",
+      "visibility": "public",
+      "industry": "Trades and small manufacturing",
+      "discipline": "Cost engineering",
+      "keywords": [
+        "quoting",
+        "job costing",
+        "margin",
+        "small business",
+        "estimating"
+      ],
+      "type": "business-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Small contractors, workshops and service firms",
+      "impact": "Underpriced work is the most common way a profitable-looking small firm runs out of cash.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "No structured record of past jobs",
+        "Time pressure at quote time",
+        "Overhead and waste routinely omitted"
+      ],
+      "constraints": [
+        "Must work with the data a small firm actually has",
+        "Must fit in minutes",
+        "Must show the assumptions"
+      ],
+      "previous_attempts": [
+        "Spreadsheet templates",
+        "Rules of thumb per trade",
+        "Accounting software after the fact"
+      ],
+      "why_unsolved": "Past job data is scattered across invoices, notebooks and memory, so there is nothing systematic to estimate from.",
+      "research": [
+        "Activity-based costing for small firms",
+        "Estimating from sparse historical data"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Cost accounting",
+        "Operations research",
+        "UX for non-technical users"
+      ],
+      "resources": [],
+      "expected_outcome": "A quote produced in minutes from the firm's own history, with each cost line and its uncertainty visible before it is sent.",
+      "acceptance_criteria": "Quoted margin compared against realised margin on a run of real jobs.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/quoting-a-job-quickly-without-underpricing/"
+    },
+    {
+      "id": "P-0024",
+      "slug": "shift-handovers-lose-what-the-next-team-needs",
+      "title": "Shift handovers lose the information the next team needs",
+      "short": "The state of the work lives in the head of the person going home.",
+      "statement": [
+        "At the end of a shift, the outgoing team knows what is half-done, what is fragile, what the customer was told and what to watch. That knowledge is transferred verbally, briefly, and is gone by the time it matters.",
+        "The problem is a handover record that is produced as a by-product of the shift rather than an extra report, and that tells the next team what changed rather than repeating the procedure they already know."
+      ],
+      "category": "business-operations",
+      "category_name": "Business Operations",
+      "subcategory": null,
+      "scope": "workplace",
+      "visibility": "public",
+      "industry": "Operations and services",
+      "discipline": "Human factors",
+      "keywords": [
+        "handover",
+        "shift work",
+        "continuity",
+        "operations",
+        "safety"
+      ],
+      "type": "business-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Shift teams in manufacturing, logistics, healthcare and support desks",
+      "impact": "Lost context shows up as repeat work, missed follow-ups and safety incidents.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Handover is a separate task",
+        "No standard for what matters",
+        "Time pressure at shift change"
+      ],
+      "constraints": [
+        "Must take under a couple of minutes",
+        "Must be usable on a shared terminal",
+        "Must not become surveillance of staff"
+      ],
+      "previous_attempts": [
+        "Paper handover books",
+        "Verbal briefing",
+        "Long forms that get filled with placeholders"
+      ],
+      "why_unsolved": "Writing a handover is unpaid admin at the end of a long shift, so it is skipped exactly when it matters most.",
+      "research": [
+        "Structured handover protocols in safety-critical work"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Human factors",
+        "Operations management",
+        "Service design"
+      ],
+      "resources": [],
+      "expected_outcome": "A handover that is produced during the shift and read by the next team without a meeting.",
+      "acceptance_criteria": "Measured reduction in repeat questions and missed follow-ups across shift changes.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/shift-handovers-lose-what-the-next-team-needs/"
+    },
+    {
+      "id": "P-0025",
+      "slug": "knowing-which-channel-actually-brings-customers",
+      "title": "Knowing which channel actually brings customers",
+      "short": "Small businesses pay for several channels and can name none of their returns.",
+      "statement": [
+        "A small business runs a page, a listing, word of mouth and sometimes paid ads. Enquiries arrive mixed together, so the owner cannot say which effort produced a customer, and budgets get set by whoever last called.",
+        "The problem is attribution that works with the messy reality of a small business: phone calls, walk-ins, messages and referrals, without asking customers to fill in forms about how they found you."
+      ],
+      "category": "marketing-sales",
+      "category_name": "Marketing and Sales",
+      "subcategory": null,
+      "scope": "small-business",
+      "visibility": "public",
+      "industry": "Local commerce",
+      "discipline": "Marketing analytics",
+      "keywords": [
+        "attribution",
+        "small business",
+        "marketing spend",
+        "referrals",
+        "enquiries"
+      ],
+      "type": "business-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Small businesses spending on marketing without measurement",
+      "impact": "Money goes to the channel with the best sales pitch rather than the best return.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Enquiries arrive across channels",
+        "No tracking of source at first contact",
+        "Tooling assumes an online funnel"
+      ],
+      "constraints": [
+        "Must not annoy customers with surveys",
+        "Must work for phone and walk-in business",
+        "Must be cheap"
+      ],
+      "previous_attempts": [
+        "Asking customers how they found you",
+        "Discount codes per channel",
+        "Web analytics on a site that is not the funnel"
+      ],
+      "why_unsolved": "Attribution tools assume a website funnel; most small businesses convert in person or on the phone.",
+      "research": [
+        "Offline attribution",
+        "Call tracking"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Marketing analytics",
+        "Data engineering",
+        "Small business operations"
+      ],
+      "resources": [],
+      "expected_outcome": "A per-channel cost per acquired customer the owner trusts enough to move budget on.",
+      "acceptance_criteria": "Attribution verified against a controlled spend change on one channel.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/knowing-which-channel-actually-brings-customers/"
+    },
+    {
+      "id": "P-0026",
+      "slug": "reconciling-supplier-invoices-against-deliveries",
+      "title": "Reconciling supplier invoices against deliveries by hand",
+      "short": "Every month someone matches paper against paper, and errors hide in the gap.",
+      "statement": [
+        "A business orders goods, receives them with a delivery note, and later gets an invoice. Prices change, quantities differ, items are substituted. Matching the three by hand is slow, and the mistakes that survive are usually in the supplier's favour.",
+        "The problem is reconciliation that tolerates messy documents, learns each supplier's habits, and flags the few lines a person genuinely needs to look at."
+      ],
+      "category": "finance-admin",
+      "category_name": "Finance and Administration",
+      "subcategory": null,
+      "scope": "small-business",
+      "visibility": "public",
+      "industry": "Retail and distribution",
+      "discipline": "Accounting operations",
+      "keywords": [
+        "reconciliation",
+        "invoices",
+        "delivery notes",
+        "accounts payable",
+        "documents"
+      ],
+      "type": "business-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Small businesses and bookkeepers",
+      "impact": "Overpayment and lost credit notes accumulate quietly.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Three documents per transaction",
+        "Inconsistent formats",
+        "No time to check line by line"
+      ],
+      "constraints": [
+        "Must handle scans and photos",
+        "Must not post entries without review",
+        "Must keep an audit trail"
+      ],
+      "previous_attempts": [
+        "Manual spreadsheet matching",
+        "Accounting software imports",
+        "Paying whatever the invoice says"
+      ],
+      "why_unsolved": "Documents arrive as photos, PDFs and paper, and each supplier formats them differently.",
+      "research": [
+        "Document understanding",
+        "Three-way match automation"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Accounting",
+        "Document AI",
+        "Process design"
+      ],
+      "resources": [],
+      "expected_outcome": "Most lines matched automatically, with exceptions presented with the evidence needed to decide in seconds.",
+      "acceptance_criteria": "Measured match rate and a review of every exception raised over a full month.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/reconciling-supplier-invoices-against-deliveries/"
+    },
+    {
+      "id": "P-0027",
+      "slug": "reporting-a-broken-streetlight-goes-nowhere",
+      "title": "Reporting a broken streetlight goes nowhere",
+      "short": "The citizen reports it, hears nothing, and reports it again next month.",
+      "statement": [
+        "Public service reporting usually ends at submission. The person who reported a broken light, a blocked drain or a damaged pavement has no way to know whether it was received, assigned, scheduled or fixed, so they stop reporting and the agency loses its cheapest sensor.",
+        "The problem is a visible loop: acknowledgement, an owner, a status the citizen can check, and a closing confirmation, without asking the citizen to create an account or install anything."
+      ],
+      "category": "government-public",
+      "category_name": "Government and Public Services",
+      "subcategory": null,
+      "scope": "community",
+      "visibility": "public",
+      "industry": "Public services",
+      "discipline": "Public administration",
+      "keywords": [
+        "311",
+        "municipal services",
+        "ticketing",
+        "civic tech",
+        "transparency"
+      ],
+      "type": "social-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Residents and municipal maintenance teams",
+      "impact": "Unresponsive reporting erodes trust and delays small repairs that become expensive ones.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Internal systems with no citizen-facing status",
+        "No owner per report",
+        "Reports duplicated across departments"
+      ],
+      "constraints": [
+        "No app install required",
+        "Must work on a cheap phone",
+        "Must not expose reporter identity publicly"
+      ],
+      "previous_attempts": [
+        "Phone hotlines",
+        "Email inboxes",
+        "Municipal apps with low adoption"
+      ],
+      "why_unsolved": "Agencies run internal work orders that were never designed to talk back to the reporter.",
+      "research": [
+        "Civic reporting systems",
+        "Service-level transparency"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Public administration",
+        "Software engineering",
+        "Accessibility"
+      ],
+      "resources": [],
+      "expected_outcome": "A report the citizen can follow to a verified fix, with the agency's backlog visible in aggregate.",
+      "acceptance_criteria": "Closed-loop reporting demonstrated end to end with real repairs and a public status history.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/reporting-a-broken-streetlight-goes-nowhere/"
+    },
+    {
+      "id": "P-0028",
+      "slug": "new-hires-cannot-find-answers-that-already-exist",
+      "title": "New hires cannot find answers that already exist inside the company",
+      "short": "The knowledge is in old tickets, chats and people's heads, and searching it is faster done by asking a colleague.",
+      "statement": [
+        "Every organisation has answered the same questions many times. Those answers sit in closed tickets, chat threads and documents nobody maintains, so a new joiner interrupts a colleague instead of searching, and the interruption becomes the system.",
+        "The problem is retrieval that is good enough to trust: correct, current, attributable to a source, and honest when the answer is not there."
+      ],
+      "category": "education",
+      "category_name": "Education",
+      "subcategory": null,
+      "scope": "enterprise",
+      "visibility": "public",
+      "industry": "Any organisation",
+      "discipline": "Knowledge management",
+      "keywords": [
+        "knowledge base",
+        "onboarding",
+        "retrieval",
+        "internal search",
+        "documentation"
+      ],
+      "type": "business-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "New employees, support teams and the colleagues they interrupt",
+      "impact": "Slow onboarding and repeated answers are a direct drag on a company's capacity.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Knowledge is scattered",
+        "Nobody owns freshness",
+        "Search returns plausible but outdated pages"
+      ],
+      "constraints": [
+        "Must respect access permissions per document",
+        "Must cite its source",
+        "Must admit uncertainty"
+      ],
+      "previous_attempts": [
+        "Wikis",
+        "Chat search",
+        "Onboarding documents"
+      ],
+      "why_unsolved": "Documents go stale faster than they are written, and a wrong confident answer is worse than no answer.",
+      "research": [
+        "Retrieval-augmented generation",
+        "Answer freshness scoring"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Information retrieval",
+        "Knowledge management",
+        "Access control"
+      ],
+      "resources": [],
+      "expected_outcome": "An internal search that answers routine questions with citations and reports its own coverage gaps.",
+      "acceptance_criteria": "Answer accuracy and freshness measured against a reviewed question set, with permissions verified.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/new-hires-cannot-find-answers-that-already-exist/"
+    },
+    {
+      "id": "P-0029",
+      "slug": "changing-a-simple-appointment-means-waiting-on-hold",
+      "title": "Changing a simple appointment means waiting on hold",
+      "short": "A two-minute change costs half an hour of queueing because the only channel is a phone line.",
+      "statement": [
+        "Rescheduling an appointment, confirming a delivery window or fixing a booking detail often requires a phone call, a queue and a person on the other side typing the same thing. The information needed to make the change is already known to both sides.",
+        "The problem is a change flow that is available on the channel the person already uses, that writes back to the operator's system, and that does not create double bookings when two people act at once."
+      ],
+      "category": "everyday-life",
+      "category_name": "Everyday Life",
+      "subcategory": null,
+      "scope": "personal",
+      "visibility": "public",
+      "industry": "Services",
+      "discipline": "Service design",
+      "keywords": [
+        "appointments",
+        "queueing",
+        "self-service",
+        "scheduling",
+        "call centre"
+      ],
+      "type": "personal-problem",
+      "status": "open",
+      "geo": "Local",
+      "affected": "Anyone who needs to change a booking",
+      "impact": "Queues are a cost to the customer and a staffing cost to the provider.",
+      "complexity": "low",
+      "difficulty": "medium",
+      "root_causes": [
+        "Systems of record without a safe write API",
+        "Channel mismatch",
+        "No conflict handling"
+      ],
+      "constraints": [
+        "Must prevent double booking",
+        "Must be accessible without an app",
+        "Must escalate to a human cleanly"
+      ],
+      "previous_attempts": [
+        "Phone-only changes",
+        "Web forms that generate a callback",
+        "Chatbots that cannot write back"
+      ],
+      "why_unsolved": "Front-line systems are often closed to self-service channels, and operators fear double bookings more than queues.",
+      "research": [
+        "Appointment scheduling systems",
+        "Concurrency-safe booking"
+      ],
+      "datasets": [],
+      "papers": [],
+      "patents": [],
+      "related_tech": [],
+      "skills": [
+        "Service design",
+        "Systems integration",
+        "Accessibility"
+      ],
+      "resources": [],
+      "expected_outcome": "A self-service change that lands in the operator's system immediately, with conflicts handled visibly.",
+      "acceptance_criteria": "Measured queue reduction with zero double bookings over a trial period.",
+      "reward": null,
+      "budget": null,
+      "deadline": null,
+      "owner": "Example record",
+      "source_name": "Example dataset",
+      "source_url": null,
+      "source_type": "example",
+      "discovered": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified": null,
+      "license": "Illustrative example content",
+      "related": [],
+      "verification_level": "unverified",
+      "suitable_for_agents": false,
+      "open_for_collab": true,
+      "language": "en",
+      "example": true,
+      "completeness": 73,
+      "url": "https://problema.xn--hhbaf.vip/problems/changing-a-simple-appointment-means-waiting-on-hold/"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "P-0018",
+  "slug": "fast-charging-without-battery-degradation",
+  "title": "Fast charging that does not cost battery life",
+  "short": "Charging quickly accelerates the very degradation that makes a battery cheap or expensive to own.",
+  "statement": [
+    "Drivers want short charging stops, and grids want flexible demand. Both push batteries toward higher charge rates, which drive lithium plating, heat and mechanical stress in the electrode, all of which shorten life.",
+    "A solution has to co-design the cell chemistry, the charging protocol and the thermal system, and then prove the combination over a lifetime rather than a single fast-charge demonstration."
+  ],
+  "category": "transportation",
+  "category_name": "Transportation",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Automotive and energy storage",
+  "discipline": "Electrochemistry",
+  "keywords": [
+    "fast charging",
+    "lithium plating",
+    "degradation",
+    "thermal management",
+    "charging protocol"
+  ],
+  "type": "technical-challenge",
+  "status": "in-progress",
+  "geo": "Global",
+  "affected": "Vehicle owners, fleet operators and grid operators",
+  "impact": "Affects the total cost of ownership of electric vehicles and the load fast charging puts on grids.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Fast charging drives lithium plating on the anode.",
+    "Heat generation is uneven inside the cell.",
+    "Charging protocols are tuned for average cells, not individual ones."
+  ],
+  "constraints": [
+    "Must work across temperature ranges and cell ages.",
+    "Must be safe if a charger misbehaves.",
+    "Must not require exotic materials to be affordable."
+  ],
+  "previous_attempts": [
+    "Thermal preconditioning before fast charge.",
+    "Electrolyte and anode modifications.",
+    "Adaptive charging based on cell-level sensing.",
+    "Cell-to-pack designs that improve heat spreading."
+  ],
+  "why_unsolved": "Cell-level sensing inside a pack is limited, and degradation mechanisms interact, so protocols validated on new cells do not transfer reliably to aged ones.",
+  "research": [
+    "Physics-based charging models",
+    "Cell-level sensing",
+    "Anode materials resistant to plating",
+    "Fleet-scale lifetime data"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Battery management systems"
+  ],
+  "skills": [
+    "Electrochemistry",
+    "Control systems",
+    "Thermal engineering",
+    "Data analysis"
+  ],
+  "resources": [
+    "Cell test cyclers",
+    "Thermal chamber",
+    "Fleet data"
+  ],
+  "expected_outcome": "A cell and protocol combination that sustains fast charging over a long cycle life with published degradation curves.",
+  "acceptance_criteria": "Independent lifetime testing with published protocols, temperature data and capacity-fade curves.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0001",
+    "P-0017"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/fast-charging-without-battery-degradation/"
+}

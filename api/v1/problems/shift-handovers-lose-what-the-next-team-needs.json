@@ -1,0 +1,81 @@
+{
+  "id": "P-0024",
+  "slug": "shift-handovers-lose-what-the-next-team-needs",
+  "title": "Shift handovers lose the information the next team needs",
+  "short": "The state of the work lives in the head of the person going home.",
+  "statement": [
+    "At the end of a shift, the outgoing team knows what is half-done, what is fragile, what the customer was told and what to watch. That knowledge is transferred verbally, briefly, and is gone by the time it matters.",
+    "The problem is a handover record that is produced as a by-product of the shift rather than an extra report, and that tells the next team what changed rather than repeating the procedure they already know."
+  ],
+  "category": "business-operations",
+  "category_name": "Business Operations",
+  "subcategory": null,
+  "scope": "workplace",
+  "visibility": "public",
+  "industry": "Operations and services",
+  "discipline": "Human factors",
+  "keywords": [
+    "handover",
+    "shift work",
+    "continuity",
+    "operations",
+    "safety"
+  ],
+  "type": "business-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Shift teams in manufacturing, logistics, healthcare and support desks",
+  "impact": "Lost context shows up as repeat work, missed follow-ups and safety incidents.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Handover is a separate task",
+    "No standard for what matters",
+    "Time pressure at shift change"
+  ],
+  "constraints": [
+    "Must take under a couple of minutes",
+    "Must be usable on a shared terminal",
+    "Must not become surveillance of staff"
+  ],
+  "previous_attempts": [
+    "Paper handover books",
+    "Verbal briefing",
+    "Long forms that get filled with placeholders"
+  ],
+  "why_unsolved": "Writing a handover is unpaid admin at the end of a long shift, so it is skipped exactly when it matters most.",
+  "research": [
+    "Structured handover protocols in safety-critical work"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Human factors",
+    "Operations management",
+    "Service design"
+  ],
+  "resources": [],
+  "expected_outcome": "A handover that is produced during the shift and read by the next team without a meeting.",
+  "acceptance_criteria": "Measured reduction in repeat questions and missed follow-ups across shift changes.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/shift-handovers-lose-what-the-next-team-needs/"
+}

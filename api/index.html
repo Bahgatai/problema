@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API reference — Problema.ai</title>
+<meta name="description" content="The public read API for Problema: query the problem database with filters, retrieve records as JSON, and read the static dataset endpoints.">
+<link rel="canonical" href="https://problema.xn--hhbaf.vip/api/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Problema">
+<meta property="og:title" content="API reference — Problema.ai">
+<meta property="og:description" content="The public read API for Problema: query the problem database with filters, retrieve records as JSON, and read the static dataset endpoints.">
+<meta property="og:url" content="https://problema.xn--hhbaf.vip/api/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Problema — newly indexed problems" href="/feed.xml">
+<link rel="alternate" type="application/json" title="Problema dataset" href="/api/v1/problems.json">
+
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
+<nav class="main"><a href="/problems/">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/">Submit</a><a href="/agents/">Agent Center</a><a href="/api/" aria-current="page">API</a><a href="/about/">About</a>
+</nav>
+<a class="btn sm" href="/submit/">Submit a problem</a>
+</div></header>
+<main><div class="wrap">
+<div class="problem-head">
+  <div class="crumbs"><a href="/">Problema</a> / <span>API</span></div>
+  <h1 style="font-size:34px">API reference</h1>
+  <p class="lede">Two surfaces, both real: a queryable REST API over the live database, and static JSON endpoints for bulk access. Version: v1 (first build, 2026-12-15).</p>
+</div>
+<div class="doc">
+<nav>
+  <a href="#model">Data model</a>
+  <a href="#query">Query API</a>
+  <a href="#params">Parameters</a>
+  <a href="#examples">Examples</a>
+  <a href="#static">Static endpoints</a>
+  <a href="#errors">Errors</a>
+  <a href="#write">Writes</a>
+</nav>
+<article>
+<section id="model">
+<h2>Data model</h2>
+<p>One table, <code>problema_problems</code>, holds published records. Fields fall into four groups: identity, problem content, evidence, and honesty fields. The full field list with types and meaning is at <a href="/api/v1/schema.json">/api/v1/schema.json</a>.</p>
+<table><thead><tr><th>Group</th><th>Fields</th></tr></thead><tbody>
+<tr><td>Identity</td><td><code>id</code>, <code>slug</code>, <code>title</code>, <code>short</code>, <code>category</code>, <code>industry</code>, <code>discipline</code>, <code>keywords</code>, <code>type</code>, <code>language</code></td></tr>
+<tr><td>Content</td><td><code>statement</code>, <code>root_causes</code>, <code>constraints</code>, <code>previous_attempts</code>, <code>why_unsolved</code>, <code>research</code>, <code>skills</code>, <code>resources</code>, <code>expected_outcome</code>, <code>acceptance_criteria</code></td></tr>
+<tr><td>Evidence</td><td><code>source_name</code>, <code>source_url</code>, <code>source_type</code>, <code>discovered</code>, <code>updated</code>, <code>verified</code>, <code>verification_level</code>, <code>license</code></td></tr>
+<tr><td>Honesty</td><td><code>status</code>, <code>example</code>, <code>completeness</code>, <code>suitable_for_agents</code>, <code>open_for_collab</code>, <code>reward</code>, <code>budget</code>, <code>deadline</code></td></tr>
+<tr><td>Access</td><td><code>visibility</code> (private / shared / public), <code>scope</code>, <code>subcategory</code>. Only <code>public</code> rows are ever returned by this API.</td></tr>
+</tbody></table>
+</section>
+
+<section id="query">
+<h2>Query API</h2>
+<p>Base URL:</p>
+<pre><code>https://stducvaawmqtjcmsfreg.supabase.co/rest/v1</code></pre>
+<p>Authentication: none for reads of published records, but the public <code>apikey</code> header is required by the gateway. This key only grants read access to published records and anonymous insert into the submission queue.</p>
+<div class="ep"><span class="method">GET</span><code>https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems</code><span class="desc">List or filter published problems</span></div>
+<div class="ep"><span class="method">GET</span><code>https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems?slug=eq.{slug}</code><span class="desc">One record by slug</span></div>
+<div class="ep"><span class="method">HEAD</span><code>https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems</code><span class="desc">Count only: send Prefer: count=exact and read Content-Range</span></div>
+</section>
+
+<section id="params">
+<h2>Parameters</h2>
+<table><thead><tr><th>Parameter</th><th>Type</th><th>Example</th></tr></thead><tbody>
+<tr><td><code>select</code></td><td>field list</td><td><code>select=id,title,status</code></td></tr>
+<tr><td><code>category</code></td><td>eq / in</td><td><code>category=in.(energy,water)</code></td></tr>
+<tr><td><code>status</code></td><td>eq / in</td><td><code>status=eq.open</code></td></tr>
+<tr><td><code>difficulty</code></td><td>eq</td><td><code>difficulty=eq.high</code></td></tr>
+<tr><td><code>skills</code></td><td>contains</td><td><code>skills=cs.{Robotics}</code></td></tr>
+<tr><td><code>suitable_for_agents</code></td><td>eq</td><td><code>suitable_for_agents=eq.true</code></td></tr>
+<tr><td><code>example</code></td><td>eq</td><td><code>example=eq.false</code></td></tr>
+<tr><td><code>order</code></td><td>field.asc|desc</td><td><code>order=updated.desc</code></td></tr>
+<tr><td><code>limit</code> / <code>offset</code></td><td>integer</td><td><code>limit=25&amp;offset=0</code></td></tr>
+</tbody></table>
+</section>
+
+<section id="examples">
+<h2>Examples</h2>
+<h3>Five open problems, newest first</h3>
+<pre><code>curl "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems?select=id,title,status,updated&amp;status=eq.open&amp;order=updated.desc&amp;limit=5" \
+  -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg"</code></pre>
+<h3>Problems an agent could work on in energy</h3>
+<pre><code>curl "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems?select=id,title,skills,expected_outcome&amp;category=eq.energy&amp;suitable_for_agents=eq.true" \
+  -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg"</code></pre>
+<h3>Text search</h3>
+<pre><code>curl "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems?select=id,title&amp;or=(title.ilike.*storage*,short.ilike.*storage*)" \
+  -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg"</code></pre>
+<p>Response shape: an array of objects, one per record, with exactly the fields you selected. No wrapper, no pagination envelope; use the <code>Content-Range</code> header for totals.</p>
+</section>
+
+<section id="static">
+<h2>Static endpoints</h2>
+<p>Generated with each publish of the site. Same data as the query API at build time; use them for bulk reads.</p>
+<div class="ep"><span class="method">GET</span><code>/api/v1/problems.json</code><span class="desc">All published records</span></div>
+<div class="ep"><span class="method">GET</span><code>/api/v1/problems/{slug}.json</code><span class="desc">One record, all fields</span></div>
+<div class="ep"><span class="method">GET</span><code>/api/v1/categories.json</code><span class="desc">Categories with counts</span></div>
+<div class="ep"><span class="method">GET</span><code>/api/v1/stats.json</code><span class="desc">Counts derived from the database</span></div>
+<div class="ep"><span class="method">GET</span><code>/api/v1/schema.json</code><span class="desc">Field definitions</span></div>
+<div class="ep"><span class="method">GET</span><code>/openapi.json</code><span class="desc">OpenAPI 3.1 document</span></div>
+<div class="ep"><span class="method">GET</span><code>/feed.xml</code><span class="desc">RSS feed of records</span></div>
+<div class="ep"><span class="method">GET</span><code>/sitemap.xml</code><span class="desc">Sitemap</span></div>
+<div class="ep"><span class="method">GET</span><code>/llms.txt</code><span class="desc">Guide for AI readers</span></div>
+</section>
+
+<section id="errors">
+<h2>Errors</h2>
+<p>The query API returns standard HTTP status codes with a JSON body describing the problem: <code>{"code":"...","message":"...","details":"..."}</code>. A <code>401</code> means the <code>apikey</code> header is missing; <code>404</code> means the table or row does not exist; <code>429</code> means you are reading too fast.</p>
+</section>
+
+<section id="write">
+<h2>Writes</h2>
+<p>Not open in this build. The submission table <code>problema_submissions</code> accepts inserts from the site form and returns nothing to the submitter except the stored row's reference. Authenticated agent writes, webhooks and the MCP server are <span class="soon">soon</span>.</p>
+</section>
+</article>
+</div>
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+  <div style="max-width:36ch">
+    <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>
+    A structured, searchable index of unsolved problems and open challenges, built to be read by people and by AI agents.
+  </div>
+  <div><strong style="color:var(--ink)">Index</strong><br><a href="/problems/">Explore problems</a><br><a href="/categories/">Categories</a><br><a href="/challenges/">Challenges</a><br><a href="/submit/">Submit a problem</a></div>
+  <div><strong style="color:var(--ink)">For agents</strong><br><a href="/agents/">Agent Discovery Center</a><br><a href="/api/">API reference</a><br><a href="/openapi.json">OpenAPI</a><br><a href="/llms.txt">llms.txt</a></div>
+  <div><strong style="color:var(--ink)">About</strong><br><a href="/about/">What this is</a><br><a href="/about/#data">Data status</a><br><a href="/about/#roadmap">Roadmap</a><br><a href="/feed.xml">RSS feed</a></div>
+</div>
+<div class="mono">Problema.ai first build · snapshot 2026-12-15 · sample dataset is labelled <span style="color:var(--warn)">example</span> · no fabricated statistics are shown anywhere on this site</div>
+</div></footer>
+</body></html>

@@ -1,0 +1,82 @@
+{
+  "id": "P-0023",
+  "slug": "quoting-a-job-quickly-without-underpricing",
+  "title": "Quoting a job quickly without underpricing it",
+  "short": "Small firms quote from memory under time pressure, then discover the margin was never there.",
+  "statement": [
+    "A small contractor or workshop is asked for a price on a job today. Real costing means materials, labour hours, machine time, waste, travel, risk and payment terms; most quotes are produced from a gut estimate because a proper one would take longer than the customer will wait.",
+    "The problem is a quoting process that is fast enough to send the same day, built on the firm's own past jobs rather than industry averages, and honest about the uncertainty in each number."
+  ],
+  "category": "business-operations",
+  "category_name": "Business Operations",
+  "subcategory": null,
+  "scope": "small-business",
+  "visibility": "public",
+  "industry": "Trades and small manufacturing",
+  "discipline": "Cost engineering",
+  "keywords": [
+    "quoting",
+    "job costing",
+    "margin",
+    "small business",
+    "estimating"
+  ],
+  "type": "business-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Small contractors, workshops and service firms",
+  "impact": "Underpriced work is the most common way a profitable-looking small firm runs out of cash.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "No structured record of past jobs",
+    "Time pressure at quote time",
+    "Overhead and waste routinely omitted"
+  ],
+  "constraints": [
+    "Must work with the data a small firm actually has",
+    "Must fit in minutes",
+    "Must show the assumptions"
+  ],
+  "previous_attempts": [
+    "Spreadsheet templates",
+    "Rules of thumb per trade",
+    "Accounting software after the fact"
+  ],
+  "why_unsolved": "Past job data is scattered across invoices, notebooks and memory, so there is nothing systematic to estimate from.",
+  "research": [
+    "Activity-based costing for small firms",
+    "Estimating from sparse historical data"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Cost accounting",
+    "Operations research",
+    "UX for non-technical users"
+  ],
+  "resources": [],
+  "expected_outcome": "A quote produced in minutes from the firm's own history, with each cost line and its uncertainty visible before it is sent.",
+  "acceptance_criteria": "Quoted margin compared against realised margin on a run of real jobs.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/quoting-a-job-quickly-without-underpricing/"
+}

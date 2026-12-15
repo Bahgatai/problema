@@ -1,0 +1,95 @@
+{
+  "id": "P-0008",
+  "slug": "cement-without-process-emissions",
+  "title": "Cement without the process emissions",
+  "short": "Most cement emissions come from the chemistry of making clinker, not from the fuel used to heat it.",
+  "statement": [
+    "Cement production emits carbon twice: once from burning fuel to heat a kiln, and once from the calcination of limestone itself. Electrifying kilns addresses only the first. The second is intrinsic to the chemistry of ordinary Portland clinker.",
+    "Solutions range from replacing clinker with supplementary materials, to alternative binders, to capturing the process carbon dioxide at the kiln. Each faces a constraint: availability at the volume construction needs, performance in structural concrete, and acceptance by standards that were written around Portland cement."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Construction materials",
+  "discipline": "Materials chemistry",
+  "keywords": [
+    "clinker",
+    "calcination",
+    "supplementary cementitious materials",
+    "alternative binders",
+    "CCS"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Construction industry and everyone who lives in built structures",
+  "impact": "One of the largest single industrial sources of emissions, with no drop-in substitute at current volumes.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Calcination releases carbon dioxide as a product of the reaction itself.",
+    "Clinker is cheap because limestone is abundant and kilns are already built.",
+    "Structural codes assume the behaviour of Portland cement."
+  ],
+  "constraints": [
+    "Must meet structural and durability standards.",
+    "Must be producible in existing plants where possible.",
+    "Must not depend on materials that are themselves scarce."
+  ],
+  "previous_attempts": [
+    "Blended cements with slag and fly ash, limited by supply.",
+    "Calcined clay systems, promising and geography dependent.",
+    "Carbon capture at the kiln, capital intensive.",
+    "Alternative chemistries such as magnesium-based binders."
+  ],
+  "why_unsolved": "Materials that work in the lab often fail on cost, scale or standards, and the industry's conservative qualification process takes years per formulation.",
+  "research": [
+    "Calcined clay and limestone blends",
+    "Carbonatable binders",
+    "Kiln carbon capture",
+    "Recycled concrete aggregate"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Industrial heat electrification"
+  ],
+  "skills": [
+    "Cement chemistry",
+    "Concrete testing",
+    "Standards work",
+    "Plant engineering"
+  ],
+  "resources": [
+    "Kiln time",
+    "Concrete lab",
+    "Standards committee access"
+  ],
+  "expected_outcome": "A cement or binder that cuts process emissions substantially and passes structural qualification with published durability data.",
+  "acceptance_criteria": "Standardised strength and durability testing, a plant-scale production run, and an independent life-cycle assessment.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0007",
+    "P-0001"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/cement-without-process-emissions/"
+}

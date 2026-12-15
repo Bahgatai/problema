@@ -1,0 +1,82 @@
+{
+  "id": "P-0025",
+  "slug": "knowing-which-channel-actually-brings-customers",
+  "title": "Knowing which channel actually brings customers",
+  "short": "Small businesses pay for several channels and can name none of their returns.",
+  "statement": [
+    "A small business runs a page, a listing, word of mouth and sometimes paid ads. Enquiries arrive mixed together, so the owner cannot say which effort produced a customer, and budgets get set by whoever last called.",
+    "The problem is attribution that works with the messy reality of a small business: phone calls, walk-ins, messages and referrals, without asking customers to fill in forms about how they found you."
+  ],
+  "category": "marketing-sales",
+  "category_name": "Marketing and Sales",
+  "subcategory": null,
+  "scope": "small-business",
+  "visibility": "public",
+  "industry": "Local commerce",
+  "discipline": "Marketing analytics",
+  "keywords": [
+    "attribution",
+    "small business",
+    "marketing spend",
+    "referrals",
+    "enquiries"
+  ],
+  "type": "business-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Small businesses spending on marketing without measurement",
+  "impact": "Money goes to the channel with the best sales pitch rather than the best return.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Enquiries arrive across channels",
+    "No tracking of source at first contact",
+    "Tooling assumes an online funnel"
+  ],
+  "constraints": [
+    "Must not annoy customers with surveys",
+    "Must work for phone and walk-in business",
+    "Must be cheap"
+  ],
+  "previous_attempts": [
+    "Asking customers how they found you",
+    "Discount codes per channel",
+    "Web analytics on a site that is not the funnel"
+  ],
+  "why_unsolved": "Attribution tools assume a website funnel; most small businesses convert in person or on the phone.",
+  "research": [
+    "Offline attribution",
+    "Call tracking"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Marketing analytics",
+    "Data engineering",
+    "Small business operations"
+  ],
+  "resources": [],
+  "expected_outcome": "A per-channel cost per acquired customer the owner trusts enough to move budget on.",
+  "acceptance_criteria": "Attribution verified against a controlled spend change on one channel.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/knowing-which-channel-actually-brings-customers/"
+}

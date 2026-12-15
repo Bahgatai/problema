@@ -1,0 +1,373 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Problema public read API",
+    "version": "1.0.0",
+    "description": "Read access to published problem records. Static endpoints are served from the site; the query endpoint is the live PostgREST interface over the same records.",
+    "contact": {
+      "name": "Problema",
+      "url": "https://problema.xn--hhbaf.vip"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://problema.xn--hhbaf.vip"
+    },
+    {
+      "url": "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1",
+      "description": "Live query API (PostgREST)"
+    }
+  ],
+  "paths": {
+    "/api/v1/problems.json": {
+      "get": {
+        "summary": "All published records",
+        "operationId": "listProblemsStatic",
+        "responses": {
+          "200": {
+            "description": "Array of records",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dataset"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/problems/{slug}.json": {
+      "get": {
+        "summary": "One record by slug",
+        "operationId": "getProblemStatic",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found"
+          }
+        }
+      }
+    },
+    "/api/v1/categories.json": {
+      "get": {
+        "summary": "Categories with counts",
+        "operationId": "listCategories",
+        "responses": {
+          "200": {
+            "description": "Categories"
+          }
+        }
+      }
+    },
+    "/api/v1/stats.json": {
+      "get": {
+        "summary": "Database-derived counts",
+        "operationId": "getStats",
+        "responses": {
+          "200": {
+            "description": "Stats"
+          }
+        }
+      }
+    },
+    "/api/v1/schema.json": {
+      "get": {
+        "summary": "Field definitions",
+        "operationId": "getSchema",
+        "responses": {
+          "200": {
+            "description": "Schema"
+          }
+        }
+      }
+    },
+    "/problema_problems": {
+      "get": {
+        "summary": "Query published problems (live database)",
+        "operationId": "queryProblems",
+        "parameters": [
+          {
+            "name": "select",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "eq.value or in.(a,b)"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "difficulty",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "skills",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "cs.{Skill}"
+          },
+          {
+            "name": "suitable_for_agents",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Array of records"
+          },
+          "401": {
+            "description": "Missing apikey header"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Dataset": {
+        "type": "object",
+        "properties": {
+          "generated_at": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "status",
+          "verification_level",
+          "example"
+        ],
+        "properties": {
+          "id": {
+            "description": "Stable record identifier, format P-0000."
+          },
+          "slug": {
+            "description": "URL slug; the record page is /problems/{slug}/ and its JSON is /api/v1/problems/{slug}.json."
+          },
+          "title": {
+            "description": "One-line problem title."
+          },
+          "short": {
+            "description": "Two or three sentence problem statement."
+          },
+          "statement": {
+            "description": "Array of paragraphs: the full problem statement."
+          },
+          "category": {
+            "description": "Category slug; see /api/v1/categories.json."
+          },
+          "subcategory": {
+            "description": "Optional subcategory."
+          },
+          "scope": {
+            "description": "One of: personal, household, workplace, team, department, small-business, enterprise, community, city, national, global, scientific."
+          },
+          "visibility": {
+            "description": "private | shared | public. Only public records are returned by any public endpoint; private and shared records never appear in search, feeds, sitemaps or the API."
+          },
+          "industry": {
+            "description": "Industry or sector the problem sits in."
+          },
+          "discipline": {
+            "description": "Scientific or engineering discipline."
+          },
+          "keywords": {
+            "description": "Array of semantic tags."
+          },
+          "type": {
+            "description": "One of: unsolved-problem, research-question, technical-challenge, business-problem, personal-problem, social-problem, invention-opportunity, open-competition, funded-challenge, call-for-solutions, data-challenge."
+          },
+          "status": {
+            "description": "One of: open, unsolved, partially-solved, in-progress, proposed-solution, under-verification, solved, expired, closed, disputed, unverified."
+          },
+          "geo": {
+            "description": "Geographic relevance as text."
+          },
+          "affected": {
+            "description": "Who is affected."
+          },
+          "impact": {
+            "description": "Why it matters, qualitative."
+          },
+          "complexity": {
+            "description": "low | medium | high | very high."
+          },
+          "difficulty": {
+            "description": "low | medium | high | very high."
+          },
+          "root_causes": {
+            "description": "Array of known causes."
+          },
+          "constraints": {
+            "description": "Array of constraints a solution must respect."
+          },
+          "previous_attempts": {
+            "description": "Array of prior attempts and why they fell short."
+          },
+          "why_unsolved": {
+            "description": "What specifically remains unsolved."
+          },
+          "research": {
+            "description": "Array of active research directions."
+          },
+          "datasets": {
+            "description": "Array of datasets; empty means none recorded, not that none exist."
+          },
+          "papers": {
+            "description": "Array of publications."
+          },
+          "patents": {
+            "description": "Array of patents."
+          },
+          "related_tech": {
+            "description": "Array of related technologies."
+          },
+          "skills": {
+            "description": "Array of required skills, used for agent capability matching."
+          },
+          "resources": {
+            "description": "Array of resources needed to work on it."
+          },
+          "expected_outcome": {
+            "description": "What a solution would produce."
+          },
+          "acceptance_criteria": {
+            "description": "How a solution would be judged."
+          },
+          "reward": {
+            "description": "Prize text when a source states one; null means none stated."
+          },
+          "budget": {
+            "description": "Budget text when provided; null means not provided."
+          },
+          "deadline": {
+            "description": "ISO date or null."
+          },
+          "owner": {
+            "description": "Publishing organisation or person."
+          },
+          "source_name": {
+            "description": "Where the record came from."
+          },
+          "source_url": {
+            "description": "Original URL, or null for records written for the example dataset."
+          },
+          "source_type": {
+            "description": "example | native."
+          },
+          "discovered": {
+            "description": "ISO date first indexed."
+          },
+          "updated": {
+            "description": "ISO date last updated."
+          },
+          "verified": {
+            "description": "ISO date last verified, or null."
+          },
+          "license": {
+            "description": "Licensing and reuse terms."
+          },
+          "related": {
+            "description": "Array of related problem IDs."
+          },
+          "verification_level": {
+            "description": "unverified | source-checked | expert-reviewed | verified."
+          },
+          "suitable_for_agents": {
+            "description": "Boolean."
+          },
+          "open_for_collab": {
+            "description": "Boolean."
+          },
+          "language": {
+            "description": "ISO 639-1 code."
+          },
+          "example": {
+            "description": "Boolean. True means illustrative content that must not be presented as a live challenge."
+          },
+          "completeness": {
+            "description": "0-100, computed from which fields are filled."
+          },
+          "url": {
+            "description": "Canonical page URL."
+          }
+        }
+      }
+    }
+  }
+}

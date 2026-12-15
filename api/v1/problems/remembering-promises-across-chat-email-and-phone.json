@@ -1,0 +1,82 @@
+{
+  "id": "P-0021",
+  "slug": "remembering-promises-across-chat-email-and-phone",
+  "title": "Remembering what I promised people across chat, email and phone",
+  "short": "Commitments are made in five places and none of them know about the others.",
+  "statement": [
+    "A promise made in a phone call, a deadline agreed in a chat thread and a request buried in an email all become obligations, but they live in separate places. The failure is not forgetting entirely: it is remembering late, or remembering the wrong version.",
+    "The problem is to capture commitments at the moment they are made, in whatever channel, and surface them where the person actually looks, without turning into another inbox to maintain."
+  ],
+  "category": "personal-productivity",
+  "category_name": "Personal Productivity",
+  "subcategory": null,
+  "scope": "personal",
+  "visibility": "public",
+  "industry": "Knowledge work",
+  "discipline": "Information management",
+  "keywords": [
+    "commitments",
+    "task capture",
+    "inbox",
+    "follow-up",
+    "personal knowledge"
+  ],
+  "type": "personal-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Anyone whose work arrives through several channels",
+  "impact": "Small missed commitments cost trust, and trust is expensive to rebuild.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Channels are siloed",
+    "Commitments are implicit in conversation",
+    "Every tracking tool adds its own upkeep"
+  ],
+  "constraints": [
+    "Must not require re-typing what was already said",
+    "Must survive channel switching",
+    "Must be quick enough to use mid-conversation"
+  ],
+  "previous_attempts": [
+    "Manual to-do lists",
+    "Email flags and stars",
+    "Chat search after the fact"
+  ],
+  "why_unsolved": "Capture is easy; deciding what is actually a commitment, and when it is due, is the hard part, and every tool adds maintenance work that people abandon.",
+  "research": [
+    "Commitment extraction from conversation",
+    "Personal information management"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Information retrieval",
+    "UX design",
+    "Language models"
+  ],
+  "resources": [],
+  "expected_outcome": "A capture flow that turns a passing promise into a dated, reviewable item without the person stopping to file it.",
+  "acceptance_criteria": "A measured reduction in missed commitments over a month of real use, with the false-positive rate reported.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/remembering-promises-across-chat-email-and-phone/"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "P-0027",
+  "slug": "reporting-a-broken-streetlight-goes-nowhere",
+  "title": "Reporting a broken streetlight goes nowhere",
+  "short": "The citizen reports it, hears nothing, and reports it again next month.",
+  "statement": [
+    "Public service reporting usually ends at submission. The person who reported a broken light, a blocked drain or a damaged pavement has no way to know whether it was received, assigned, scheduled or fixed, so they stop reporting and the agency loses its cheapest sensor.",
+    "The problem is a visible loop: acknowledgement, an owner, a status the citizen can check, and a closing confirmation, without asking the citizen to create an account or install anything."
+  ],
+  "category": "government-public",
+  "category_name": "Government and Public Services",
+  "subcategory": null,
+  "scope": "community",
+  "visibility": "public",
+  "industry": "Public services",
+  "discipline": "Public administration",
+  "keywords": [
+    "311",
+    "municipal services",
+    "ticketing",
+    "civic tech",
+    "transparency"
+  ],
+  "type": "social-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Residents and municipal maintenance teams",
+  "impact": "Unresponsive reporting erodes trust and delays small repairs that become expensive ones.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Internal systems with no citizen-facing status",
+    "No owner per report",
+    "Reports duplicated across departments"
+  ],
+  "constraints": [
+    "No app install required",
+    "Must work on a cheap phone",
+    "Must not expose reporter identity publicly"
+  ],
+  "previous_attempts": [
+    "Phone hotlines",
+    "Email inboxes",
+    "Municipal apps with low adoption"
+  ],
+  "why_unsolved": "Agencies run internal work orders that were never designed to talk back to the reporter.",
+  "research": [
+    "Civic reporting systems",
+    "Service-level transparency"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Public administration",
+    "Software engineering",
+    "Accessibility"
+  ],
+  "resources": [],
+  "expected_outcome": "A report the citizen can follow to a verified fix, with the agency's backlog visible in aggregate.",
+  "acceptance_criteria": "Closed-loop reporting demonstrated end to end with real repairs and a public status history.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/reporting-a-broken-streetlight-goes-nowhere/"
+}

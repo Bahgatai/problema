@@ -1,0 +1,95 @@
+{
+  "id": "P-0020",
+  "slug": "lithium-from-dilute-and-unconventional-brines",
+  "title": "Extracting lithium from dilute and unconventional sources",
+  "short": "Demand is rising faster than conventional brine and hard-rock supply can follow.",
+  "statement": [
+    "Lithium extraction today concentrates on a few brine aquifers and hard-rock deposits. Geothermal brines, oilfield produced water and other dilute streams contain lithium too, but at concentrations where selective recovery competes with every other dissolved ion.",
+    "The problem is selectivity at low concentration with low energy input: a material or process that picks lithium out of a mixture dominated by sodium, magnesium and calcium, and does it repeatedly without fouling."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Mining and chemicals",
+  "discipline": "Separation science",
+  "keywords": [
+    "lithium",
+    "direct extraction",
+    "selective sorption",
+    "brine",
+    "critical minerals"
+  ],
+  "type": "technical-challenge",
+  "status": "in-progress",
+  "geo": "Geothermal and oilfield regions worldwide",
+  "affected": "Battery supply chains and regions with unconventional resources",
+  "impact": "Broadens the supply base for a material central to electrification.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Lithium is present at low concentration relative to competing ions.",
+    "Selective sorbents degrade over cycles.",
+    "Evaporation-based routes need geography and time."
+  ],
+  "constraints": [
+    "Must not consume excessive fresh water.",
+    "Must handle variable feed composition.",
+    "Must produce a saleable grade of lithium."
+  ],
+  "previous_attempts": [
+    "Evaporative concentration ponds.",
+    "Inorganic sorbents such as layered metal oxides.",
+    "Membrane and electrochemical separation.",
+    "Byproduct recovery from geothermal plants."
+  ],
+  "why_unsolved": "Sorbents lose capacity and selectivity over cycles, and electrochemical approaches consume more energy than the value of the recovered lithium in dilute streams.",
+  "research": [
+    "Cycle-stable selective sorbents",
+    "Electrochemical intercalation",
+    "Membrane selectivity",
+    "Field trials on produced water"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Geothermal power plants"
+  ],
+  "skills": [
+    "Separation science",
+    "Materials chemistry",
+    "Process engineering",
+    "Field testing"
+  ],
+  "resources": [
+    "Brine samples",
+    "Pilot skid",
+    "Analytical lab"
+  ],
+  "expected_outcome": "A process that recovers lithium selectively from a dilute real-world stream with published cycle stability and energy use.",
+  "acceptance_criteria": "Continuous pilot operation on real feed with mass balance, cycle data and product purity.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0001",
+    "P-0006"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/lithium-from-dilute-and-unconventional-brines/"
+}

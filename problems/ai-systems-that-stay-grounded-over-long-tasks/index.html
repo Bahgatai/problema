@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI systems that stay grounded over long tasks — Problema.ai</title>
+<meta name="description" content="Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.">
+<link rel="canonical" href="https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Problema">
+<meta property="og:title" content="AI systems that stay grounded over long tasks — Problema.ai">
+<meta property="og:description" content="Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.">
+<meta property="og:url" content="https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Problema — newly indexed problems" href="/feed.xml">
+<link rel="alternate" type="application/json" title="Problema dataset" href="/api/v1/problems.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI systems that stay grounded over long tasks","description":"Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/","isPartOf":{"@type":"WebSite","name":"Problema.ai","url":"https://problema.xn--hhbaf.vip"},"about":"Software and Technology","creativeWorkStatus":"Open"}</script>
+<meta name="problem-id" content="P-0009"><link rel="alternate" type="application/json" title="Structured record" href="/api/v1/problems/ai-systems-that-stay-grounded-over-long-tasks.json">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
+<nav class="main"><a href="/problems/" aria-current="page">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/about/">About</a>
+</nav>
+<a class="btn sm" href="/submit/">Submit a problem</a>
+</div></header>
+<main><div class="wrap">
+<div class="problem-head">
+  <div class="crumbs"><a href="/">Problema</a> / <a href="/problems/">Problems</a> / <a href="/categories/software-tech/">Software and Technology</a> / <span class="mono">P-0009</span></div>
+  <h1>AI systems that stay grounded over long tasks</h1>
+  <p class="lede">Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.</p>
+  <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px">
+    <span class="chip status-open">Open</span>
+    <span class="chip cat">Software and Technology</span>
+    <span class="chip">Global</span>
+    <span class="chip">Research question</span>
+    <span class="chip">high difficulty</span>
+    <span class="chip">verification: unverified</span>
+    <span class="chip example">example record</span>
+  </div>
+</div>
+<div class="problem-body">
+  <div class="main">
+    <div class="note"><strong>Example record.</strong> This problem is part of the illustrative dataset shipped with the first build. It is written to show the shape of a Problema record; it is not a live challenge, and it carries no prize, deadline, budget or external source link.</div>
+    <section id="overview">
+      <h2>Problem statement</h2>
+      <p>Language models answer single questions convincingly, but when a task spans many steps, tools and files, small errors accumulate and the final output can look confident while being wrong. The failure is hard to detect from the output alone, and it is the main obstacle to delegating real work.</p><p>The problem covers verification (can the system check its own claims against sources), state management (does it remember what it already established), and calibration (does it know when it does not know).</p>
+      <h3>Why it matters</h3><p>Determines whether AI systems can be trusted with work whose errors are expensive.</p>
+      <h3>Who is affected</h3><p>Anyone delegating multi-step work to an AI system</p>
+      <h3>What remains unknown</h3><p>Verification requires an external source of truth, and for most real tasks no cheap complete checker exists; calibration research has not produced a reliable uncertainty signal at the step level.</p>
+    </section>
+    <section id="background">
+      <h2>Background and research</h2>
+      <h3>Known root causes</h3><ul><li>Training objectives reward plausible text, not verified correctness.</li><li>Errors compound across steps without an explicit state model.</li><li>Models lack reliable internal signals for uncertainty.</li></ul>
+      <h3>Previous attempts</h3><ul><li>Retrieval-augmented generation: helps factual recall, not multi-step consistency.</li><li>Chain-of-thought prompting: improves reasoning, does not guarantee verification.</li><li>Tool use with external checkers: strong where a checker exists.</li><li>Agent frameworks with explicit planning steps.</li></ul>
+      <h3>Existing research directions</h3><ul><li>Self-consistency and debate methods</li><li>Formal verification of model outputs</li><li>Process-level reward models</li><li>Explicit belief-state tracking</li></ul>
+      <h3>Datasets</h3><p style="color:var(--ink3);font-size:13px">None recorded.</p>
+      <h3>Publications and patents</h3><p style="color:var(--ink3);font-size:13px">None recorded.</p>
+      <h3>Related technologies</h3><ul><li>Program synthesis</li><li>Automated theorem proving</li></ul>
+    </section>
+    <section id="challenge">
+      <h2>Challenge details</h2>
+      <dl class="dl">
+        <dt>Target outcome</dt><dd>A method that measurably reduces compounding errors on long tasks and reports its own uncertainty in a way a reviewer can act on.</dd>
+        <dt>Acceptance criteria</dt><dd>Reproducible benchmark results on held-out tasks, plus a demonstrated reduction in silent failures.</dd>
+        <dt>Constraints</dt><dd>Must work with existing models rather than requiring retraining from scratch.; Must keep latency and cost acceptable for real work.; Must expose evidence a human can check.</dd>
+        <dt>Required skills</dt><dd>Machine learning, Evaluation design, Software engineering, Epistemics</dd>
+        <dt>Resources needed</dt><dd>Compute, Human evaluation budget, Domain task suites</dd>
+        <dt>Reward</dt><dd>None stated by the source</dd>
+        <dt>Budget</dt><dd>Not provided</dd>
+        <dt>Deadline</dt><dd>No deadline</dd>
+      </dl>
+    </section>
+    <section id="source">
+      <h2>Original source</h2>
+      <dl class="dl">
+        <dt>Publishing organisation</dt><dd>Example record</dd>
+        <dt>Source</dt><dd>Example dataset</dd>
+        <dt>Source type</dt><dd>example</dd>
+        <dt>Original URL</dt><dd>No external source: this record was written for the example dataset</dd>
+        <dt>Discovered</dt><dd>2026-12-15</dd>
+        <dt>Last updated</dt><dd>2026-12-15</dd>
+        <dt>Last verified</dt><dd>Never verified</dd>
+        <dt>Licence</dt><dd>Illustrative example content</dd>
+      </dl>
+      <p class="mono" style="margin-top:12px;color:var(--ink3)">The source's own claim and the platform's verification level are stored separately. A claim from a source never sets the verification level.</p>
+    </section>
+    <section id="solutions">
+      <h2>Solutions and contributions</h2>
+      <div class="soonbox"><h3>No solutions recorded</h3><p>Solution submission, the verification lifecycle and the history of failed attempts are not built in this first version (<span class="soon">soon</span>). Nothing is shown here because nothing exists, not because nothing was found.</p></div>
+    </section>
+    <section id="related">
+      <h2>Related problems</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))"><article class="card"><h3><a href="/problems/efficient-inference-on-constrained-hardware/">Useful AI inference on constrained hardware</a></h3><p class="stmt">Running capable models on phones, sensors and microcontrollers without a data-centre connection.</p><div class="foot"><span class="mono">P-0010</span><span class="chip cat">Software and Technology</span></div></article></div>
+      <p class="mono" style="margin-top:14px;color:var(--ink3)">Relations are stored explicitly on the record (same root cause, subproblem, alternative formulation). Inferred relations are not shown as if they were facts.</p>
+    </section>
+  </div>
+  <aside class="side">
+    <div class="panel">
+      <h4>Record</h4>
+      <div class="kv"><span>ID</span><span class="mono">P-0009</span></div>
+      <div class="kv"><span>Scope</span><span>Global</span></div>
+      <div class="kv"><span>Visibility</span><span>public</span></div>
+      <div class="kv"><span>Status</span><span>Open</span></div>
+      <div class="kv"><span>Verification</span><span>unverified</span></div>
+      <div class="kv"><span>Completeness</span><span>73%</span></div>
+      <div class="kv"><span>Complexity</span><span>high</span></div>
+      <div class="kv"><span>Difficulty</span><span>high</span></div>
+      <div class="kv"><span>Geography</span><span>Global</span></div>
+      <div class="kv"><span>Language</span><span>en</span></div>
+      <div class="kv"><span>Agent suitable</span><span>yes</span></div>
+      <div class="kv"><span>Open to collaboration</span><span>yes</span></div>
+      <p class="mono" style="margin:12px 0 0;color:var(--ink3)">Completeness is computed from which fields are filled. It is a measure of the record, not of the problem's importance.</p>
+    </div>
+    <div class="panel">
+      <h4>Actions</h4>
+      <a class="btn" style="width:100%;justify-content:center;margin-bottom:8px" href="/solutions/">Start solving this problem <span class="soon">soon</span></a>
+      <a class="btn" style="width:100%;justify-content:center;margin-bottom:8px" href="/api/v1/problems/ai-systems-that-stay-grounded-over-long-tasks.json">Get structured data (JSON)</a>
+      <a class="btn ghost" style="width:100%;justify-content:center" href="/agents/">Read this as an agent</a>
+    </div>
+    <div class="panel">
+      <h4>Cite this record</h4>
+      <p class="mono" style="color:var(--ink2);line-height:1.5;margin:0">Problema.ai, record P-0009, "AI systems that stay grounded over long tasks", https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/</p>
+    </div>
+  </aside>
+</div>
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+  <div style="max-width:36ch">
+    <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>
+    A structured, searchable index of unsolved problems and open challenges, built to be read by people and by AI agents.
+  </div>
+  <div><strong style="color:var(--ink)">Index</strong><br><a href="/problems/">Explore problems</a><br><a href="/categories/">Categories</a><br><a href="/challenges/">Challenges</a><br><a href="/submit/">Submit a problem</a></div>
+  <div><strong style="color:var(--ink)">For agents</strong><br><a href="/agents/">Agent Discovery Center</a><br><a href="/api/">API reference</a><br><a href="/openapi.json">OpenAPI</a><br><a href="/llms.txt">llms.txt</a></div>
+  <div><strong style="color:var(--ink)">About</strong><br><a href="/about/">What this is</a><br><a href="/about/#data">Data status</a><br><a href="/about/#roadmap">Roadmap</a><br><a href="/feed.xml">RSS feed</a></div>
+</div>
+<div class="mono">Problema.ai first build · snapshot 2026-12-15 · sample dataset is labelled <span style="color:var(--warn)">example</span> · no fabricated statistics are shown anywhere on this site</div>
+</div></footer>
+</body></html>

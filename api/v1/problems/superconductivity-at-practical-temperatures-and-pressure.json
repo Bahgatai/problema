@@ -1,0 +1,95 @@
+{
+  "id": "P-0015",
+  "slug": "superconductivity-at-practical-temperatures-and-pressure",
+  "title": "Superconductivity at practical temperatures and pressures",
+  "short": "Room-temperature claims keep arriving; reproducible, ambient-pressure superconductors have not.",
+  "statement": [
+    "Superconductors carry current with no resistance, which would transform power transmission, magnets and electronics. The materials known to work require extreme cooling, and the highest-temperature claims have mostly required enormous pressure or have not survived replication.",
+    "The problem is twofold: understanding enough about the mechanism to design materials deliberately rather than by trial, and building measurement practice that makes extraordinary claims independently verifiable."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "scientific",
+  "visibility": "public",
+  "industry": "Physics and materials",
+  "discipline": "Condensed matter physics",
+  "keywords": [
+    "superconductivity",
+    "high pressure",
+    "reproducibility",
+    "hydrides",
+    "cuprates"
+  ],
+  "type": "research-question",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Energy transmission, medical imaging, computing and research",
+  "impact": "A practical superconductor would change the efficiency of whole categories of equipment.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "The pairing mechanism in high-temperature superconductors is still not fully understood.",
+    "High-pressure phases are metastable and hard to characterise.",
+    "Extraordinary claims have often failed replication."
+  ],
+  "constraints": [
+    "Must be stable at ambient or near-ambient pressure.",
+    "Must be manufacturable in useful forms such as wire or tape.",
+    "Must carry useful current in a magnetic field."
+  ],
+  "previous_attempts": [
+    "Cuprate discovery and decades of materials variation.",
+    "Iron-based superconductors.",
+    "High-pressure hydride systems with extreme pressure requirements.",
+    "Several retracted ambient-condition claims."
+  ],
+  "why_unsolved": "Without a predictive theory of high-temperature pairing, discovery remains largely empirical, and metastable materials are difficult to stabilise and verify.",
+  "research": [
+    "Hydride systems",
+    "Machine-learning materials search",
+    "Standardised measurement protocols",
+    "Metastable phase stabilisation"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Cryogenic systems",
+    "Diamond anvil cells"
+  ],
+  "skills": [
+    "Condensed matter physics",
+    "Materials synthesis",
+    "Precision measurement",
+    "Crystallography"
+  ],
+  "resources": [
+    "Low-temperature lab",
+    "High-pressure equipment",
+    "Independent replication partners"
+  ],
+  "expected_outcome": "A material superconducting at a practically useful temperature and pressure, with a measurement package that survives independent replication.",
+  "acceptance_criteria": "Replication in at least two independent laboratories using a published protocol.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0016"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/superconductivity-at-practical-temperatures-and-pressure/"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "P-0013",
+  "slug": "removing-orbital-debris-economically",
+  "title": "Removing orbital debris before it removes the orbit",
+  "short": "Active debris removal is technically demonstrated and commercially unviable: nobody pays to clean up.",
+  "statement": [
+    "Collision fragments in low Earth orbit persist for decades, and each collision raises the probability of the next. Removal is technically possible: a servicing spacecraft can rendezvous, capture and deorbit a target. What does not exist is a paying customer for most objects.",
+    "The problem combines hard engineering (rendezvous with a non-cooperative, tumbling object) with an economic and legal one (who owns the object, who authorises its removal, and who bears the liability if the operation fails)."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Space",
+  "discipline": "Aerospace engineering",
+  "keywords": [
+    "active debris removal",
+    "rendezvous",
+    "space situational awareness",
+    "deorbit",
+    "space law"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Satellite operators, launch providers and future space users",
+  "impact": "Affects whether low Earth orbit stays usable for the next generation of satellites.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "No market mechanism pays for removing a derelict object.",
+    "Ownership and authorisation for removing another party's object are unresolved.",
+    "Non-cooperative targets are hard to capture safely."
+  ],
+  "constraints": [
+    "Must not create new debris during capture.",
+    "Must comply with national authorisation regimes.",
+    "Must be economically sustainable without subsidy."
+  ],
+  "previous_attempts": [
+    "Demonstration missions that removed a dedicated target.",
+    "Drag sails and tethers for self-deorbit.",
+    "Nets, harpoons and robotic arms for capture.",
+    "Debris-tracking improvements to avoid collisions."
+  ],
+  "why_unsolved": "The engineering is close to solved for cooperative targets; the blocker is that removal has no payer and no clear legal authority for most derelict objects.",
+  "research": [
+    "Non-cooperative rendezvous",
+    "Magnetic and electrostatic capture",
+    "In-orbit servicing economics",
+    "Debris removal liability frameworks"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Space situational awareness networks"
+  ],
+  "skills": [
+    "Astrodynamics",
+    "Spacecraft systems",
+    "Space law",
+    "Insurance"
+  ],
+  "resources": [
+    "Mission partner",
+    "Launch opportunity",
+    "Tracking data"
+  ],
+  "expected_outcome": "A removal service that closes economically for at least one customer class, with a documented legal route for authorisation.",
+  "acceptance_criteria": "A flown demonstration, a signed customer, and an authorised legal basis for the removal.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0014"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/removing-orbital-debris-economically/"
+}

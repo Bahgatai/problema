@@ -1,0 +1,95 @@
+{
+  "id": "P-0009",
+  "slug": "ai-systems-that-stay-grounded-over-long-tasks",
+  "title": "AI systems that stay grounded over long tasks",
+  "short": "Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.",
+  "statement": [
+    "Language models answer single questions convincingly, but when a task spans many steps, tools and files, small errors accumulate and the final output can look confident while being wrong. The failure is hard to detect from the output alone, and it is the main obstacle to delegating real work.",
+    "The problem covers verification (can the system check its own claims against sources), state management (does it remember what it already established), and calibration (does it know when it does not know)."
+  ],
+  "category": "software-tech",
+  "category_name": "Software and Technology",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Software and AI",
+  "discipline": "Computer science",
+  "keywords": [
+    "grounding",
+    "long-horizon tasks",
+    "self-verification",
+    "calibration",
+    "tool use"
+  ],
+  "type": "research-question",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Anyone delegating multi-step work to an AI system",
+  "impact": "Determines whether AI systems can be trusted with work whose errors are expensive.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Training objectives reward plausible text, not verified correctness.",
+    "Errors compound across steps without an explicit state model.",
+    "Models lack reliable internal signals for uncertainty."
+  ],
+  "constraints": [
+    "Must work with existing models rather than requiring retraining from scratch.",
+    "Must keep latency and cost acceptable for real work.",
+    "Must expose evidence a human can check."
+  ],
+  "previous_attempts": [
+    "Retrieval-augmented generation: helps factual recall, not multi-step consistency.",
+    "Chain-of-thought prompting: improves reasoning, does not guarantee verification.",
+    "Tool use with external checkers: strong where a checker exists.",
+    "Agent frameworks with explicit planning steps."
+  ],
+  "why_unsolved": "Verification requires an external source of truth, and for most real tasks no cheap complete checker exists; calibration research has not produced a reliable uncertainty signal at the step level.",
+  "research": [
+    "Self-consistency and debate methods",
+    "Formal verification of model outputs",
+    "Process-level reward models",
+    "Explicit belief-state tracking"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Program synthesis",
+    "Automated theorem proving"
+  ],
+  "skills": [
+    "Machine learning",
+    "Evaluation design",
+    "Software engineering",
+    "Epistemics"
+  ],
+  "resources": [
+    "Compute",
+    "Human evaluation budget",
+    "Domain task suites"
+  ],
+  "expected_outcome": "A method that measurably reduces compounding errors on long tasks and reports its own uncertainty in a way a reviewer can act on.",
+  "acceptance_criteria": "Reproducible benchmark results on held-out tasks, plus a demonstrated reduction in silent failures.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0010"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/"
+}

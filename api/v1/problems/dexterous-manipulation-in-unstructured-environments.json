@@ -1,0 +1,95 @@
+{
+  "id": "P-0011",
+  "slug": "dexterous-manipulation-in-unstructured-environments",
+  "title": "Robots that can handle objects they have never seen",
+  "short": "Grasping works in structured bins and fails in real rooms where every object is unfamiliar.",
+  "statement": [
+    "Industrial robots repeat a motion on a known part. Households, farms, warehouses and hospitals present an unbounded variety of objects, poses, weights and surfaces, where a policy trained on a fixed set fails on the next new item.",
+    "The hard parts are sensing under occlusion, contact-rich manipulation, and generalising a skill learned on one object to another without a full physical model of either."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Robotics",
+  "discipline": "Mechanical engineering",
+  "keywords": [
+    "dexterous manipulation",
+    "generalisation",
+    "tactile sensing",
+    "grasp planning",
+    "sim-to-real"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Warehousing, agriculture, healthcare and home assistance",
+  "impact": "Sets the boundary of which physical work can be automated outside controlled settings.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Contact physics is hard to simulate accurately at the speed control needs.",
+    "Tactile sensing is far less developed than vision.",
+    "Every new object class needs new data."
+  ],
+  "constraints": [
+    "Must be safe around people.",
+    "Must fail gracefully rather than damage objects.",
+    "Must work with affordable hardware to be economic."
+  ],
+  "previous_attempts": [
+    "Learning from demonstration with vision-only policies.",
+    "Massive simulation with domain randomisation.",
+    "Suction and parallel-jaw grippers specialised per task.",
+    "Teleoperation with human fallback."
+  ],
+  "why_unsolved": "Sim-to-real transfer still breaks on contact-rich tasks, and cheap tactile sensors do not yet give the resolution and durability that dexterous control needs.",
+  "research": [
+    "Tactile sensor arrays",
+    "Diffusion policies for manipulation",
+    "Differentiable physics",
+    "Cross-embodiment learning"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Visual SLAM",
+    "Compliant actuators"
+  ],
+  "skills": [
+    "Robotics",
+    "Control theory",
+    "Machine learning",
+    "Mechanical design"
+  ],
+  "resources": [
+    "Robot arms and hands",
+    "Simulation compute",
+    "A test environment"
+  ],
+  "expected_outcome": "A manipulation policy that generalises to unseen objects in an unstructured setting with a documented success rate and failure modes.",
+  "acceptance_criteria": "Independent evaluation on held-out objects, safety testing around people, and published failure analysis.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0012"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/dexterous-manipulation-in-unstructured-environments/"
+}

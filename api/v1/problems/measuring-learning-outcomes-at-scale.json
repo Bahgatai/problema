@@ -1,0 +1,94 @@
+{
+  "id": "P-0019",
+  "slug": "measuring-learning-outcomes-at-scale",
+  "title": "Measuring what students actually learned, at scale",
+  "short": "Grades measure compliance as much as learning; systems have no reliable way to know if teaching worked.",
+  "statement": [
+    "Education systems collect enormous amounts of data about attendance, assignments and test scores, and very little about durable learning. Assessments are infrequent, easy to game, and often measure test technique rather than understanding.",
+    "The problem is measurement design: instruments that are cheap to administer repeatedly, comparable across schools, resistant to coaching, and informative enough for a teacher to change what they do next week."
+  ],
+  "category": "education",
+  "category_name": "Education",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Education",
+  "discipline": "Education research",
+  "keywords": [
+    "assessment",
+    "learning outcomes",
+    "measurement",
+    "psychometrics",
+    "feedback loops"
+  ],
+  "type": "social-problem",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Students, teachers, parents and education ministries",
+  "impact": "Without honest measurement, resources flow to whatever is easiest to count.",
+  "complexity": "medium",
+  "difficulty": "high",
+  "root_causes": [
+    "Frequent high-stakes testing distorts teaching.",
+    "Comparability across contexts is hard to establish.",
+    "Item development is expensive and slow."
+  ],
+  "constraints": [
+    "Must not increase the burden on teachers.",
+    "Must protect student privacy.",
+    "Must be fair across languages and backgrounds."
+  ],
+  "previous_attempts": [
+    "Standardised national assessments: comparable but slow and high-stakes.",
+    "Adaptive computer testing: efficient, still summative.",
+    "Classroom formative assessment: useful, hard to aggregate.",
+    "Learning analytics on platform data: biased to platform users."
+  ],
+  "why_unsolved": "Measurement that is both frequent and trustworthy requires item banks and psychometric capacity that most systems do not have, and the incentives around testing push toward high-stakes use.",
+  "research": [
+    "Item response theory at scale",
+    "Automatic item generation with validation",
+    "Privacy-preserving analytics",
+    "Formative assessment design"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Adaptive testing platforms"
+  ],
+  "skills": [
+    "Psychometrics",
+    "Education research",
+    "Data privacy",
+    "Product design"
+  ],
+  "resources": [
+    "School partnerships",
+    "Item-writing expertise",
+    "Ethics review"
+  ],
+  "expected_outcome": "A measurement approach that produces frequent, comparable, low-stakes signals of learning and shows that teachers act on them.",
+  "acceptance_criteria": "Validity evidence, a fairness analysis across groups, and a field study showing changed teaching practice.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0009"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/measuring-learning-outcomes-at-scale/"
+}

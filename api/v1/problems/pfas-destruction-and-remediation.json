@@ -1,0 +1,95 @@
+{
+  "id": "P-0002",
+  "slug": "pfas-destruction-and-remediation",
+  "title": "Destroying PFAS instead of moving it around",
+  "short": "Per- and polyfluoroalkyl substances resist nearly every treatment we have; containment is not a solution.",
+  "statement": [
+    "PFAS compounds are used because the carbon-fluorine bond is extraordinarily strong, and that same strength is why they persist in soil and water. Conventional treatment concentrates them into spent media, sludge or air streams: the contamination is relocated, not destroyed.",
+    "A practical solution has to break the carbon-fluorine bond in real matrices (landfill leachate, contaminated groundwater, firefighting-foam sites) at a cost and energy intensity that a municipal utility can carry, without creating new hazardous by-products."
+  ],
+  "category": "water",
+  "category_name": "Water",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Water utilities and environmental remediation",
+  "discipline": "Environmental chemistry",
+  "keywords": [
+    "PFAS",
+    "C-F bond",
+    "leachate",
+    "soil remediation",
+    "destruction technology"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Communities near manufacturing sites, fire-training grounds and airports",
+  "impact": "Decides whether contaminated sites can ever be closed rather than monitored indefinitely.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "The carbon-fluorine bond is one of the strongest in organic chemistry.",
+    "Contamination occurs at low concentration in large volumes of water and soil.",
+    "Partial breakdown can produce shorter-chain PFAS that are also regulated."
+  ],
+  "constraints": [
+    "Must handle dilute concentrations in large volumes.",
+    "Must not create volatile fluorinated by-products.",
+    "Must be operable by existing utility staff."
+  ],
+  "previous_attempts": [
+    "Granular activated carbon and ion exchange: transfer, not destruction.",
+    "High-temperature incineration: energy intensive and contested on by-products.",
+    "Supercritical water oxidation: effective in pilots, expensive and hard to run continuously.",
+    "Plasma and electrochemical treatment: promising on concentrated waste streams."
+  ],
+  "why_unsolved": "Destruction works on concentrated streams; the hard case is dilute, high-volume water where the energy cost per unit of removed contaminant is prohibitive.",
+  "research": [
+    "Electrochemical oxidation",
+    "Sonochemical and plasma treatment",
+    "Hydrothermal alkaline treatment",
+    "Fluorine recovery"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Advanced oxidation processes",
+    "Membrane concentration"
+  ],
+  "skills": [
+    "Environmental chemistry",
+    "Process engineering",
+    "Analytical chemistry",
+    "Pilot plant operation"
+  ],
+  "resources": [
+    "Analytical lab with PFAS-grade protocols",
+    "Contaminated site access",
+    "Pilot skid"
+  ],
+  "expected_outcome": "A destruction train that reaches non-detect for regulated PFAS in a real water matrix with a published mass balance, including by-products.",
+  "acceptance_criteria": "Third-party analytical verification, a full mass balance, and operating cost per cubic metre published openly.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0006"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/pfas-destruction-and-remediation/"
+}

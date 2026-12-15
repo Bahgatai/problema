@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affordable defect detection inside small factories — Problema.ai</title>
+<meta name="description" content="Quality inspection that a workshop with two machines can actually buy, install and maintain.">
+<link rel="canonical" href="https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Problema">
+<meta property="og:title" content="Affordable defect detection inside small factories — Problema.ai">
+<meta property="og:description" content="Quality inspection that a workshop with two machines can actually buy, install and maintain.">
+<meta property="og:url" content="https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Problema — newly indexed problems" href="/feed.xml">
+<link rel="alternate" type="application/json" title="Problema dataset" href="/api/v1/problems.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Affordable defect detection inside small factories","description":"Quality inspection that a workshop with two machines can actually buy, install and maintain.","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/","isPartOf":{"@type":"WebSite","name":"Problema.ai","url":"https://problema.xn--hhbaf.vip"},"about":"Manufacturing","creativeWorkStatus":"Open"}</script>
+<meta name="problem-id" content="P-0012"><link rel="alternate" type="application/json" title="Structured record" href="/api/v1/problems/affordable-inline-defect-detection-for-small-factories.json">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
+<nav class="main"><a href="/problems/" aria-current="page">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/about/">About</a>
+</nav>
+<a class="btn sm" href="/submit/">Submit a problem</a>
+</div></header>
+<main><div class="wrap">
+<div class="problem-head">
+  <div class="crumbs"><a href="/">Problema</a> / <a href="/problems/">Problems</a> / <a href="/categories/manufacturing/">Manufacturing</a> / <span class="mono">P-0012</span></div>
+  <h1>Affordable defect detection inside small factories</h1>
+  <p class="lede">Quality inspection that a workshop with two machines can actually buy, install and maintain.</p>
+  <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px">
+    <span class="chip status-open">Open</span>
+    <span class="chip cat">Manufacturing</span>
+    <span class="chip">Small business</span>
+    <span class="chip">Technical challenge</span>
+    <span class="chip">medium difficulty</span>
+    <span class="chip">verification: unverified</span>
+    <span class="chip example">example record</span>
+  </div>
+</div>
+<div class="problem-body">
+  <div class="main">
+    <div class="note"><strong>Example record.</strong> This problem is part of the illustrative dataset shipped with the first build. It is written to show the shape of a Problema record; it is not a live challenge, and it carries no prize, deadline, budget or external source link.</div>
+    <section id="overview">
+      <h2>Problem statement</h2>
+      <p>Automated visual inspection exists, but the systems are built for large plants: calibrated lighting, fixed part presentation, integration budgets and specialist staff. A small factory producing the same part in small batches gets none of that and inspects by eye.</p><p>The problem is a system that tolerates variable lighting and part placement, learns from a few dozen labelled defects, and can be set up by the people who already run the line.</p>
+      <h3>Why it matters</h3><p>Defect escape is a direct cost and a safety risk that small suppliers cannot currently control.</p>
+      <h3>Who is affected</h3><p>Small and medium manufacturers and their customers</p>
+      <h3>What remains unknown</h3><p>Few-shot learning is improving, but making a system robust enough to trust on a shop floor with no dedicated engineer remains unsolved in practice.</p>
+    </section>
+    <section id="background">
+      <h2>Background and research</h2>
+      <h3>Known root causes</h3><ul><li>Defect datasets from small factories are tiny and imbalanced.</li><li>Camera and lighting setups vary widely.</li><li>Maintenance skills are limited on site.</li></ul>
+      <h3>Previous attempts</h3><ul><li>Cloud-based inspection services: latency and data-sharing concerns.</li><li>General anomaly detection models: high false-alarm rates.</li><li>Rule-based machine vision: brittle to lighting changes.</li></ul>
+      <h3>Existing research directions</h3><ul><li>Few-shot anomaly detection</li><li>Self-supervised pretraining on industrial images</li><li>Cheap structured-light capture</li><li>Human-in-the-loop labelling</li></ul>
+      <h3>Datasets</h3><p style="color:var(--ink3);font-size:13px">None recorded.</p>
+      <h3>Publications and patents</h3><p style="color:var(--ink3);font-size:13px">None recorded.</p>
+      <h3>Related technologies</h3><ul><li>Edge inference hardware</li></ul>
+    </section>
+    <section id="challenge">
+      <h2>Challenge details</h2>
+      <dl class="dl">
+        <dt>Target outcome</dt><dd>A low-cost inspection unit that reaches useful accuracy with a small labelled set and is operable by existing staff.</dd>
+        <dt>Acceptance criteria</dt><dd>On-line trial with measured false-accept and false-reject rates over a sustained production period.</dd>
+        <dt>Constraints</dt><dd>Must cost little to install and run.; Must be trainable on site with few examples.; Must explain rejections to an operator.</dd>
+        <dt>Required skills</dt><dd>Computer vision, Embedded systems, Industrial engineering, UX for operators</dd>
+        <dt>Resources needed</dt><dd>Access to a small factory line, Labelled defect images, Edge devices</dd>
+        <dt>Reward</dt><dd>None stated by the source</dd>
+        <dt>Budget</dt><dd>Not provided</dd>
+        <dt>Deadline</dt><dd>No deadline</dd>
+      </dl>
+    </section>
+    <section id="source">
+      <h2>Original source</h2>
+      <dl class="dl">
+        <dt>Publishing organisation</dt><dd>Example record</dd>
+        <dt>Source</dt><dd>Example dataset</dd>
+        <dt>Source type</dt><dd>example</dd>
+        <dt>Original URL</dt><dd>No external source: this record was written for the example dataset</dd>
+        <dt>Discovered</dt><dd>2026-12-15</dd>
+        <dt>Last updated</dt><dd>2026-12-15</dd>
+        <dt>Last verified</dt><dd>Never verified</dd>
+        <dt>Licence</dt><dd>Illustrative example content</dd>
+      </dl>
+      <p class="mono" style="margin-top:12px;color:var(--ink3)">The source's own claim and the platform's verification level are stored separately. A claim from a source never sets the verification level.</p>
+    </section>
+    <section id="solutions">
+      <h2>Solutions and contributions</h2>
+      <div class="soonbox"><h3>No solutions recorded</h3><p>Solution submission, the verification lifecycle and the history of failed attempts are not built in this first version (<span class="soon">soon</span>). Nothing is shown here because nothing exists, not because nothing was found.</p></div>
+    </section>
+    <section id="related">
+      <h2>Related problems</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))"><article class="card"><h3><a href="/problems/dexterous-manipulation-in-unstructured-environments/">Robots that can handle objects they have never seen</a></h3><p class="stmt">Grasping works in structured bins and fails in real rooms where every object is unfamiliar.</p><div class="foot"><span class="mono">P-0011</span><span class="chip cat">Engineering</span></div></article><article class="card"><h3><a href="/problems/efficient-inference-on-constrained-hardware/">Useful AI inference on constrained hardware</a></h3><p class="stmt">Running capable models on phones, sensors and microcontrollers without a data-centre connection.</p><div class="foot"><span class="mono">P-0010</span><span class="chip cat">Software and Technology</span></div></article></div>
+      <p class="mono" style="margin-top:14px;color:var(--ink3)">Relations are stored explicitly on the record (same root cause, subproblem, alternative formulation). Inferred relations are not shown as if they were facts.</p>
+    </section>
+  </div>
+  <aside class="side">
+    <div class="panel">
+      <h4>Record</h4>
+      <div class="kv"><span>ID</span><span class="mono">P-0012</span></div>
+      <div class="kv"><span>Scope</span><span>Small business</span></div>
+      <div class="kv"><span>Visibility</span><span>public</span></div>
+      <div class="kv"><span>Status</span><span>Open</span></div>
+      <div class="kv"><span>Verification</span><span>unverified</span></div>
+      <div class="kv"><span>Completeness</span><span>73%</span></div>
+      <div class="kv"><span>Complexity</span><span>medium</span></div>
+      <div class="kv"><span>Difficulty</span><span>medium</span></div>
+      <div class="kv"><span>Geography</span><span>Global, with particular relevance to industrial clusters in emerging economies</span></div>
+      <div class="kv"><span>Language</span><span>en</span></div>
+      <div class="kv"><span>Agent suitable</span><span>yes</span></div>
+      <div class="kv"><span>Open to collaboration</span><span>yes</span></div>
+      <p class="mono" style="margin:12px 0 0;color:var(--ink3)">Completeness is computed from which fields are filled. It is a measure of the record, not of the problem's importance.</p>
+    </div>
+    <div class="panel">
+      <h4>Actions</h4>
+      <a class="btn" style="width:100%;justify-content:center;margin-bottom:8px" href="/solutions/">Start solving this problem <span class="soon">soon</span></a>
+      <a class="btn" style="width:100%;justify-content:center;margin-bottom:8px" href="/api/v1/problems/affordable-inline-defect-detection-for-small-factories.json">Get structured data (JSON)</a>
+      <a class="btn ghost" style="width:100%;justify-content:center" href="/agents/">Read this as an agent</a>
+    </div>
+    <div class="panel">
+      <h4>Cite this record</h4>
+      <p class="mono" style="color:var(--ink2);line-height:1.5;margin:0">Problema.ai, record P-0012, "Affordable defect detection inside small factories", https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/</p>
+    </div>
+  </aside>
+</div>
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+  <div style="max-width:36ch">
+    <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>
+    A structured, searchable index of unsolved problems and open challenges, built to be read by people and by AI agents.
+  </div>
+  <div><strong style="color:var(--ink)">Index</strong><br><a href="/problems/">Explore problems</a><br><a href="/categories/">Categories</a><br><a href="/challenges/">Challenges</a><br><a href="/submit/">Submit a problem</a></div>
+  <div><strong style="color:var(--ink)">For agents</strong><br><a href="/agents/">Agent Discovery Center</a><br><a href="/api/">API reference</a><br><a href="/openapi.json">OpenAPI</a><br><a href="/llms.txt">llms.txt</a></div>
+  <div><strong style="color:var(--ink)">About</strong><br><a href="/about/">What this is</a><br><a href="/about/#data">Data status</a><br><a href="/about/#roadmap">Roadmap</a><br><a href="/feed.xml">RSS feed</a></div>
+</div>
+<div class="mono">Problema.ai first build · snapshot 2026-12-15 · sample dataset is labelled <span style="color:var(--warn)">example</span> · no fabricated statistics are shown anywhere on this site</div>
+</div></footer>
+</body></html>

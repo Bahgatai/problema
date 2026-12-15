@@ -1,0 +1,82 @@
+{
+  "id": "P-0028",
+  "slug": "new-hires-cannot-find-answers-that-already-exist",
+  "title": "New hires cannot find answers that already exist inside the company",
+  "short": "The knowledge is in old tickets, chats and people's heads, and searching it is faster done by asking a colleague.",
+  "statement": [
+    "Every organisation has answered the same questions many times. Those answers sit in closed tickets, chat threads and documents nobody maintains, so a new joiner interrupts a colleague instead of searching, and the interruption becomes the system.",
+    "The problem is retrieval that is good enough to trust: correct, current, attributable to a source, and honest when the answer is not there."
+  ],
+  "category": "education",
+  "category_name": "Education",
+  "subcategory": null,
+  "scope": "enterprise",
+  "visibility": "public",
+  "industry": "Any organisation",
+  "discipline": "Knowledge management",
+  "keywords": [
+    "knowledge base",
+    "onboarding",
+    "retrieval",
+    "internal search",
+    "documentation"
+  ],
+  "type": "business-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "New employees, support teams and the colleagues they interrupt",
+  "impact": "Slow onboarding and repeated answers are a direct drag on a company's capacity.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Knowledge is scattered",
+    "Nobody owns freshness",
+    "Search returns plausible but outdated pages"
+  ],
+  "constraints": [
+    "Must respect access permissions per document",
+    "Must cite its source",
+    "Must admit uncertainty"
+  ],
+  "previous_attempts": [
+    "Wikis",
+    "Chat search",
+    "Onboarding documents"
+  ],
+  "why_unsolved": "Documents go stale faster than they are written, and a wrong confident answer is worse than no answer.",
+  "research": [
+    "Retrieval-augmented generation",
+    "Answer freshness scoring"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Information retrieval",
+    "Knowledge management",
+    "Access control"
+  ],
+  "resources": [],
+  "expected_outcome": "An internal search that answers routine questions with citations and reports its own coverage gaps.",
+  "acceptance_criteria": "Answer accuracy and freshness measured against a reviewed question set, with permissions verified.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/new-hires-cannot-find-answers-that-already-exist/"
+}

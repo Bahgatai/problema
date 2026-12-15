@@ -1,0 +1,95 @@
+{
+  "id": "P-0003",
+  "slug": "new-antibiotic-classes-against-resistant-pathogens",
+  "title": "New antibiotic classes against resistant pathogens",
+  "short": "Resistance outruns our drug pipeline; most new approvals are variations on old scaffolds.",
+  "statement": [
+    "Bacterial resistance to existing antibiotics keeps eroding the treatments clinicians rely on, while genuinely new chemical classes reaching patients remain rare. Most candidates in development are derivatives of familiar scaffolds, so cross-resistance appears quickly.",
+    "The problem spans discovery (finding molecules that hit validated but unexploited targets), penetration (getting them into Gram-negative cells), and economics (a drug that must be used sparingly needs a business model that does not depend on volume)."
+  ],
+  "category": "healthcare",
+  "category_name": "Healthcare",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Pharmaceuticals",
+  "discipline": "Microbiology",
+  "keywords": [
+    "antimicrobial resistance",
+    "Gram-negative",
+    "novel scaffolds",
+    "drug discovery",
+    "target validation"
+  ],
+  "type": "research-question",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Patients with resistant infections, hospitals, and health systems",
+  "impact": "Determines whether common surgery and cancer treatment stay safe from untreatable infection.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Gram-negative outer membranes exclude most small molecules.",
+    "Discovery costs are high while expected revenue is deliberately limited.",
+    "Resistance emerges quickly when a new class is used widely."
+  ],
+  "constraints": [
+    "Must penetrate Gram-negative bacteria without broad toxicity.",
+    "Must survive existing resistance mechanisms long enough to be useful.",
+    "Needs a commercial model that does not reward overuse."
+  ],
+  "previous_attempts": [
+    "Screening natural products for new scaffolds.",
+    "Targeting novel bacterial pathways such as lipoprotein transport.",
+    "Bacteriophage therapy: promising, hard to regulate as a product.",
+    "Antimicrobial peptides: effective in vitro, unstable and toxic in vivo."
+  ],
+  "why_unsolved": "The chemistry of getting a new molecule through a Gram-negative envelope without harming human cells remains the central unsolved step, and the funding model discourages long discovery programmes.",
+  "research": [
+    "New bacterial target families",
+    "Siderophore-linked delivery",
+    "Machine-learning-guided scaffold search",
+    "Phage and lysin therapeutics"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "WGS-based resistance surveillance",
+    "Rapid diagnostics"
+  ],
+  "skills": [
+    "Medicinal chemistry",
+    "Microbiology",
+    "Pharmacokinetics",
+    "Clinical trial design"
+  ],
+  "resources": [
+    "BSL-2/3 lab",
+    "Compound libraries",
+    "Clinical partner"
+  ],
+  "expected_outcome": "A validated new class with in vivo efficacy against a priority resistant pathogen and a documented resistance liability assessment.",
+  "acceptance_criteria": "Reproducible in vitro and animal data, a resistance study, and independent replication.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0004"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/new-antibiotic-classes-against-resistant-pathogens/"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "P-0004",
+  "slug": "early-detection-of-pancreatic-cancer",
+  "title": "Detecting pancreatic cancer while it is still operable",
+  "short": "Most cases are found after the tumour has spread, when survival is poor and options are few.",
+  "statement": [
+    "Pancreatic cancer is typically silent until it obstructs something or spreads. Screening the whole population is not feasible, and the imaging and biomarker tools available are either too expensive, too insensitive, or too non-specific for general use.",
+    "A solution needs to identify a high-risk group that can be defined from ordinary clinical data, then apply a test cheap and reliable enough to be repeated over years without generating a cascade of unnecessary surgery."
+  ],
+  "category": "healthcare",
+  "category_name": "Healthcare",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Healthcare",
+  "discipline": "Oncology",
+  "keywords": [
+    "early detection",
+    "biomarkers",
+    "risk stratification",
+    "imaging",
+    "screening"
+  ],
+  "type": "research-question",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Adults at elevated risk, and health systems paying for late-stage care",
+  "impact": "Shifts the question from managing advanced disease to finding disease while surgery can still help.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Anatomical position produces no early symptoms.",
+    "Existing blood biomarkers lack specificity for early-stage disease.",
+    "Low prevalence makes any general screening test produce many false positives."
+  ],
+  "constraints": [
+    "Must have very high specificity to avoid harm from unnecessary procedures.",
+    "Must be affordable for repeated use.",
+    "Must fit into existing clinical workflows."
+  ],
+  "previous_attempts": [
+    "CA19-9 testing: useful for monitoring, weak for early detection.",
+    "Imaging of high-risk cohorts: expensive and operator dependent.",
+    "Multi-omic and liquid-biopsy approaches: strong research signal, unproven at population scale."
+  ],
+  "why_unsolved": "No test yet combines the specificity required at low prevalence with the cost required for repeated screening in a defined risk group.",
+  "research": [
+    "Liquid biopsy and cell-free DNA",
+    "Multi-omic risk models",
+    "AI-assisted imaging triage",
+    "Risk-stratified surveillance cohorts"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Electronic health record phenotyping"
+  ],
+  "skills": [
+    "Clinical epidemiology",
+    "Biostatistics",
+    "Radiology",
+    "Assay development"
+  ],
+  "resources": [
+    "Prospective cohort access",
+    "Biobank samples",
+    "Regulatory pathway expertise"
+  ],
+  "expected_outcome": "A screening strategy with a defined risk group and a published sensitivity and specificity that a health system could adopt without excessive false positives.",
+  "acceptance_criteria": "Prospective validation in an independent cohort, a harm assessment, and a cost-effectiveness analysis.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0003"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/early-detection-of-pancreatic-cancer/"
+}

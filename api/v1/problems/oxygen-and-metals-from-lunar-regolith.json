@@ -1,0 +1,94 @@
+{
+  "id": "P-0014",
+  "slug": "oxygen-and-metals-from-lunar-regolith",
+  "title": "Extracting oxygen and metals from lunar regolith at usable rates",
+  "short": "Living off the Moon means processing its dirt, in vacuum, with no spare parts and little power.",
+  "statement": [
+    "Every kilogram launched from Earth is expensive, so a sustained lunar presence depends on making oxygen, water and structural metals locally. Regolith contains oxygen bound in oxides, but extracting it requires high temperature or aggressive chemistry, in vacuum, with equipment that cannot be serviced easily.",
+    "The problem is a process that closes its mass balance (including reagents), tolerates abrasive dust, works with limited solar power through the lunar night, and can be validated on Earth with realistic simulants."
+  ],
+  "category": "engineering",
+  "category_name": "Engineering",
+  "subcategory": null,
+  "scope": "scientific",
+  "visibility": "public",
+  "industry": "Space resources",
+  "discipline": "Extractive metallurgy",
+  "keywords": [
+    "ISRU",
+    "regolith",
+    "molten oxide electrolysis",
+    "lunar night",
+    "dust tolerance"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Lunar surface",
+  "affected": "Future lunar missions and space agencies",
+  "impact": "Determines whether a lunar base can grow without resupply from Earth.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Oxygen is chemically bound and requires significant energy to release.",
+    "Regolith dust is abrasive and destructive to mechanisms.",
+    "The lunar night removes solar power for long periods."
+  ],
+  "constraints": [
+    "Mass and volume of equipment are tightly limited.",
+    "Reagents must be recycled or produced locally.",
+    "Operation must be autonomous."
+  ],
+  "previous_attempts": [
+    "Hydrogen reduction of ilmenite, limited by hydrogen supply.",
+    "Molten oxide electrolysis at high temperature.",
+    "Carbothermal reduction.",
+    "Terrestrial demonstrations with simulants."
+  ],
+  "why_unsolved": "Demonstrations are short and small-scale; durability over long operation with abrasive dust and repeated thermal cycling is unknown.",
+  "research": [
+    "Molten salt electrolysis",
+    "Solar furnace processing",
+    "Dust-tolerant mechanisms",
+    "Closed-loop reagent recycling"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "In-situ propellant production"
+  ],
+  "skills": [
+    "Metallurgy",
+    "Vacuum systems",
+    "Thermal engineering",
+    "Autonomy"
+  ],
+  "resources": [
+    "Regolith simulant",
+    "Vacuum chamber",
+    "Thermal vacuum testing"
+  ],
+  "expected_outcome": "A process demonstrated end to end on simulant at a scale that projects to useful output, with a closed mass balance.",
+  "acceptance_criteria": "Repeated runs with published mass and energy balances and a durability assessment.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0013"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/oxygen-and-metals-from-lunar-regolith/"
+}

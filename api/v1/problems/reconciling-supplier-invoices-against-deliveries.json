@@ -1,0 +1,82 @@
+{
+  "id": "P-0026",
+  "slug": "reconciling-supplier-invoices-against-deliveries",
+  "title": "Reconciling supplier invoices against deliveries by hand",
+  "short": "Every month someone matches paper against paper, and errors hide in the gap.",
+  "statement": [
+    "A business orders goods, receives them with a delivery note, and later gets an invoice. Prices change, quantities differ, items are substituted. Matching the three by hand is slow, and the mistakes that survive are usually in the supplier's favour.",
+    "The problem is reconciliation that tolerates messy documents, learns each supplier's habits, and flags the few lines a person genuinely needs to look at."
+  ],
+  "category": "finance-admin",
+  "category_name": "Finance and Administration",
+  "subcategory": null,
+  "scope": "small-business",
+  "visibility": "public",
+  "industry": "Retail and distribution",
+  "discipline": "Accounting operations",
+  "keywords": [
+    "reconciliation",
+    "invoices",
+    "delivery notes",
+    "accounts payable",
+    "documents"
+  ],
+  "type": "business-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Small businesses and bookkeepers",
+  "impact": "Overpayment and lost credit notes accumulate quietly.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Three documents per transaction",
+    "Inconsistent formats",
+    "No time to check line by line"
+  ],
+  "constraints": [
+    "Must handle scans and photos",
+    "Must not post entries without review",
+    "Must keep an audit trail"
+  ],
+  "previous_attempts": [
+    "Manual spreadsheet matching",
+    "Accounting software imports",
+    "Paying whatever the invoice says"
+  ],
+  "why_unsolved": "Documents arrive as photos, PDFs and paper, and each supplier formats them differently.",
+  "research": [
+    "Document understanding",
+    "Three-way match automation"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Accounting",
+    "Document AI",
+    "Process design"
+  ],
+  "resources": [],
+  "expected_outcome": "Most lines matched automatically, with exceptions presented with the evidence needed to decide in seconds.",
+  "acceptance_criteria": "Measured match rate and a review of every exception raised over a full month.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/reconciling-supplier-invoices-against-deliveries/"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "P-0016",
+  "slug": "does-p-equal-np",
+  "title": "Does P equal NP?",
+  "short": "One of the deepest open questions in mathematics, with enormous consequences for computation and cryptography.",
+  "statement": [
+    "P versus NP asks whether every problem whose solution can be checked quickly can also be solved quickly. Most researchers expect the answer is no, but no proof exists in either direction.",
+    "Beyond the mathematics, the question governs what we can assume about the difficulty of computation: much of modern cryptography rests on the belief that certain problems are genuinely hard."
+  ],
+  "category": "science-research",
+  "category_name": "Science and Research",
+  "subcategory": null,
+  "scope": "scientific",
+  "visibility": "public",
+  "industry": "Mathematics and computer science",
+  "discipline": "Complexity theory",
+  "keywords": [
+    "complexity theory",
+    "P vs NP",
+    "lower bounds",
+    "proof complexity",
+    "cryptography"
+  ],
+  "type": "research-question",
+  "status": "unsolved",
+  "geo": "Global",
+  "affected": "Computer science, cryptography and mathematics",
+  "impact": "Resolves a foundational assumption behind computational security and algorithm design.",
+  "complexity": "very high",
+  "difficulty": "very high",
+  "root_causes": [
+    "Proving lower bounds on computation has resisted every known technique.",
+    "Known barriers show why several natural proof strategies cannot work."
+  ],
+  "constraints": [
+    "Any proof must avoid the known relativisation and natural-proof barriers.",
+    "The result must survive the scrutiny of the complexity community."
+  ],
+  "previous_attempts": [
+    "Diagonalisation arguments, blocked by relativisation.",
+    "Circuit lower bounds for restricted models.",
+    "Algebraic and geometric approaches.",
+    "Many announced proofs that failed review."
+  ],
+  "why_unsolved": "The available mathematical tools are not strong enough to separate the classes, and known barriers rule out the obvious routes.",
+  "research": [
+    "Proof complexity",
+    "Circuit complexity",
+    "Geometric complexity theory",
+    "Fine-grained complexity"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Cryptographic hardness assumptions"
+  ],
+  "skills": [
+    "Mathematics",
+    "Complexity theory",
+    "Logic"
+  ],
+  "resources": [
+    "Access to the research literature",
+    "Peer review"
+  ],
+  "expected_outcome": "A proof resolving the question, or a proven barrier result that explains why current techniques cannot.",
+  "acceptance_criteria": "A proof accepted by peer review in the complexity community.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0015",
+    "P-0009"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/does-p-equal-np/"
+}

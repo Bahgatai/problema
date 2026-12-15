@@ -1,0 +1,96 @@
+{
+  "id": "P-0001",
+  "slug": "long-duration-grid-energy-storage",
+  "title": "Long-duration grid energy storage that pays for itself",
+  "short": "Store electricity for days rather than hours, at a cost that does not grow with duration.",
+  "statement": [
+    "Most electricity storage deployed today is sized for hours, not days. A grid that runs on variable wind and solar needs storage that can carry energy across several consecutive cloudy or windless days, and it needs that storage to be cheap enough that the cost of the stored energy stays roughly flat as the duration grows.",
+    "The technical problem is not inventing a battery. It is making a system whose marginal cost per additional hour of storage is small: cheap active material, low-cost containment, tolerance for slow charge and discharge, and predictable degradation over many thousands of cycles."
+  ],
+  "category": "energy",
+  "category_name": "Energy",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Power and utilities",
+  "discipline": "Electrochemistry",
+  "keywords": [
+    "long-duration storage",
+    "grid flexibility",
+    "iron-air",
+    "flow batteries",
+    "thermal storage"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Grid operators, utilities and regions with high renewable penetration",
+  "impact": "Determines whether a renewable-heavy grid can meet demand without large amounts of idle fossil capacity.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Cost of most chemistries scales with energy capacity, not power capacity.",
+    "Round-trip efficiency losses compound as storage duration increases.",
+    "Cycle life and calendar life of cheap materials are poorly characterised at grid scale."
+  ],
+  "constraints": [
+    "Must be sited safely near populated areas.",
+    "Must tolerate infrequent, slow cycling.",
+    "Must not depend on scarce or geographically limited materials."
+  ],
+  "previous_attempts": [
+    "Pumped hydro: mature and cheap, but limited by geography and permitting.",
+    "Lithium-ion stacking: works, but cost rises almost linearly with duration.",
+    "Flow batteries: decouple power from energy, but electrolyte cost and maintenance remain high.",
+    "Thermal and gravity storage pilots: promising, few long independent operating records."
+  ],
+  "why_unsolved": "No chemistry yet combines low material cost, long life and low maintenance in a system that banks, insurers and grid operators will accept at scale.",
+  "research": [
+    "Iron-air and zinc-halide systems",
+    "Aqueous organic flow chemistries",
+    "Subsurface thermal storage",
+    "Second-life and repurposed cells"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Electrolyser stack design",
+    "Grid frequency response software"
+  ],
+  "skills": [
+    "Electrochemistry",
+    "Materials scale-up",
+    "Power systems modelling",
+    "Manufacturing cost engineering"
+  ],
+  "resources": [
+    "Wet-lab access",
+    "Cycling test benches",
+    "A grid operator partner for field trials"
+  ],
+  "expected_outcome": "A storage system whose cost per unit of delivered energy stays flat as duration increases, with published multi-year cycling and degradation data.",
+  "acceptance_criteria": "Independent cycling data over at least several thousand cycles, a cost model open to review, and a field demonstration that a grid operator accepts.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0018",
+    "P-0008"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/long-duration-grid-energy-storage/"
+}

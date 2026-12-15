@@ -1,0 +1,21 @@
+# Problema.ai
+User-agent: *
+Allow: /
+Disallow: /api/v1/problems/$.json$
+
+# Search crawlers are welcome on public problem pages.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI crawlers: public search and retrieval are allowed.
+# Model training on this content is a separate decision and is not granted by this file.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://problema.xn--hhbaf.vip/sitemap.xml

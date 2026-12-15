@@ -1,0 +1,94 @@
+{
+  "id": "P-0012",
+  "slug": "affordable-inline-defect-detection-for-small-factories",
+  "title": "Affordable defect detection inside small factories",
+  "short": "Quality inspection that a workshop with two machines can actually buy, install and maintain.",
+  "statement": [
+    "Automated visual inspection exists, but the systems are built for large plants: calibrated lighting, fixed part presentation, integration budgets and specialist staff. A small factory producing the same part in small batches gets none of that and inspects by eye.",
+    "The problem is a system that tolerates variable lighting and part placement, learns from a few dozen labelled defects, and can be set up by the people who already run the line."
+  ],
+  "category": "manufacturing",
+  "category_name": "Manufacturing",
+  "subcategory": null,
+  "scope": "small-business",
+  "visibility": "public",
+  "industry": "Manufacturing",
+  "discipline": "Industrial engineering",
+  "keywords": [
+    "visual inspection",
+    "few-shot learning",
+    "edge deployment",
+    "quality control",
+    "small batch"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global, with particular relevance to industrial clusters in emerging economies",
+  "affected": "Small and medium manufacturers and their customers",
+  "impact": "Defect escape is a direct cost and a safety risk that small suppliers cannot currently control.",
+  "complexity": "medium",
+  "difficulty": "medium",
+  "root_causes": [
+    "Defect datasets from small factories are tiny and imbalanced.",
+    "Camera and lighting setups vary widely.",
+    "Maintenance skills are limited on site."
+  ],
+  "constraints": [
+    "Must cost little to install and run.",
+    "Must be trainable on site with few examples.",
+    "Must explain rejections to an operator."
+  ],
+  "previous_attempts": [
+    "Cloud-based inspection services: latency and data-sharing concerns.",
+    "General anomaly detection models: high false-alarm rates.",
+    "Rule-based machine vision: brittle to lighting changes."
+  ],
+  "why_unsolved": "Few-shot learning is improving, but making a system robust enough to trust on a shop floor with no dedicated engineer remains unsolved in practice.",
+  "research": [
+    "Few-shot anomaly detection",
+    "Self-supervised pretraining on industrial images",
+    "Cheap structured-light capture",
+    "Human-in-the-loop labelling"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Edge inference hardware"
+  ],
+  "skills": [
+    "Computer vision",
+    "Embedded systems",
+    "Industrial engineering",
+    "UX for operators"
+  ],
+  "resources": [
+    "Access to a small factory line",
+    "Labelled defect images",
+    "Edge devices"
+  ],
+  "expected_outcome": "A low-cost inspection unit that reaches useful accuracy with a small labelled set and is operable by existing staff.",
+  "acceptance_criteria": "On-line trial with measured false-accept and false-reject rates over a sustained production period.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0011",
+    "P-0010"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/"
+}

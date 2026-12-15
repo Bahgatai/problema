@@ -1,0 +1,95 @@
+{
+  "id": "P-0010",
+  "slug": "efficient-inference-on-constrained-hardware",
+  "title": "Useful AI inference on constrained hardware",
+  "short": "Running capable models on phones, sensors and microcontrollers without a data-centre connection.",
+  "statement": [
+    "A large share of the world's devices cannot rely on a fast, cheap, always-available connection to a data centre, and many use cases (privacy, latency, offline operation) rule it out entirely. Running capable models locally means fitting computation and memory into a tight power and thermal budget.",
+    "The problem spans model compression, hardware-aware architecture design, memory bandwidth limits, and tooling that lets developers actually deploy and update models on heterogeneous devices."
+  ],
+  "category": "software-tech",
+  "category_name": "Software and Technology",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Consumer electronics and embedded systems",
+  "discipline": "Computer engineering",
+  "keywords": [
+    "edge inference",
+    "quantisation",
+    "model compression",
+    "memory bandwidth",
+    "power budget"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Device makers, and users without reliable connectivity",
+  "impact": "Determines whether AI features reach devices that cannot stream data to a cloud.",
+  "complexity": "high",
+  "difficulty": "medium",
+  "root_causes": [
+    "Memory bandwidth, not raw compute, is often the binding constraint.",
+    "Quantisation degrades accuracy unevenly across tasks.",
+    "Device fragmentation makes optimisation work hard to reuse."
+  ],
+  "constraints": [
+    "Must fit within thermal and battery limits.",
+    "Must run with predictable latency.",
+    "Must support updates without breaking existing behaviour."
+  ],
+  "previous_attempts": [
+    "Post-training quantisation to low-bit formats.",
+    "Distillation into smaller task-specific models.",
+    "Dedicated neural accelerators in mobile silicon.",
+    "Speculative decoding and caching for latency."
+  ],
+  "why_unsolved": "Accuracy at very low precision still drops on reasoning-heavy tasks, and optimisation effort does not transfer cleanly across chips and frameworks.",
+  "research": [
+    "Mixed-precision schemes",
+    "Hardware-aware neural architecture search",
+    "On-device continual learning",
+    "Compiler-level optimisation"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Energy-efficient accelerators"
+  ],
+  "skills": [
+    "Systems engineering",
+    "ML optimisation",
+    "Compiler design",
+    "Hardware characterisation"
+  ],
+  "resources": [
+    "Device farm",
+    "Profiling tools",
+    "Power measurement rig"
+  ],
+  "expected_outcome": "A deployment recipe that runs a capable model within a fixed power budget with published accuracy, latency and memory figures on named hardware.",
+  "acceptance_criteria": "Reproducible benchmarks on at least two device classes, with accuracy and power data.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0009",
+    "P-0017"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/efficient-inference-on-constrained-hardware/"
+}

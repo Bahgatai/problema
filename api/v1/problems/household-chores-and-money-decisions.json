@@ -1,0 +1,82 @@
+{
+  "id": "P-0022",
+  "slug": "household-chores-and-money-decisions",
+  "title": "Household chores and money decisions keep turning into arguments",
+  "short": "The work of running a home is unevenly visible, and the conversation about it starts from a bad record.",
+  "statement": [
+    "Most households have no shared, factual picture of who does what, what it costs, and what is coming. Discussions about fairness then run on memory and mood, which is exactly the material arguments are made of.",
+    "The problem is a household record that is light enough that people keep it up, honest enough to be trusted in a disagreement, and private by default."
+  ],
+  "category": "family-household",
+  "category_name": "Family and Household",
+  "subcategory": null,
+  "scope": "household",
+  "visibility": "public",
+  "industry": "Consumer",
+  "discipline": "Human behaviour",
+  "keywords": [
+    "household",
+    "fairness",
+    "shared record",
+    "budget",
+    "chores"
+  ],
+  "type": "personal-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Households and families",
+  "impact": "Unspoken imbalance is a recurring source of conflict that a shared record can defuse.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Invisible labour",
+    "No agreed record",
+    "Tools designed for organisations, not families"
+  ],
+  "constraints": [
+    "Private by default",
+    "Low effort to maintain",
+    "Works for people who dislike apps"
+  ],
+  "previous_attempts": [
+    "Paper rotas",
+    "Shared spreadsheets",
+    "Chore apps abandoned after a week"
+  ],
+  "why_unsolved": "Tracking tools feel like surveillance when imposed and like homework when voluntary, and the person doing most of the work usually has least time to maintain them.",
+  "research": [
+    "Household time-use research",
+    "Consentful shared tracking"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Product design",
+    "Behavioural research",
+    "Data privacy"
+  ],
+  "resources": [],
+  "expected_outcome": "A household record that both parties trust and actually keep current, with visible agreement on who does what next.",
+  "acceptance_criteria": "Sustained use by more than one household over several weeks, with an honest report of drop-off.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/household-chores-and-money-decisions/"
+}

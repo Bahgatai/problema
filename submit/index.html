@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Submit a problem — Problema.ai</title>
+<meta name="description" content="Submit an unsolved problem, research question or open challenge to the index. Submissions are reviewed before publication.">
+<link rel="canonical" href="https://problema.xn--hhbaf.vip/submit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Problema">
+<meta property="og:title" content="Submit a problem — Problema.ai">
+<meta property="og:description" content="Submit an unsolved problem, research question or open challenge to the index. Submissions are reviewed before publication.">
+<meta property="og:url" content="https://problema.xn--hhbaf.vip/submit/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Problema — newly indexed problems" href="/feed.xml">
+<link rel="alternate" type="application/json" title="Problema dataset" href="/api/v1/problems.json">
+
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
+<nav class="main"><a href="/problems/">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/" aria-current="page">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/about/">About</a>
+</nav>
+<a class="btn sm" href="/submit/">Submit a problem</a>
+</div></header>
+<main><div class="wrap" style="max-width:900px">
+<div class="section-head" style="padding-top:34px"><div><h1 style="font-size:30px">Submit a problem</h1>
+<p>Anyone can submit. Only the first fields are required; a record with empty optional fields is accepted and scored lower on completeness, never filled with guesses.</p></div></div>
+<div class="note">Submissions are <strong>stored in the database and reviewed</strong> before they appear publicly. Nothing you submit here is published automatically.</div>
+<form class="form" id="submit-form" novalidate>
+<fieldset><legend>The problem</legend>
+  <div class="field"><label for="title">Title <span class="req">required</span></label>
+    <p class="hint">One line. Say what is unsolved, not what the project is called.</p>
+    <input id="title" name="title" maxlength="180" required></div>
+  <div class="field"><label for="statement">Short statement <span class="req">required</span></label>
+    <p class="hint">Two or three sentences a specialist could act on.</p>
+    <textarea id="statement" name="statement" required></textarea></div>
+  <div class="field"><label for="description">Full description <span class="req">required</span></label>
+    <p class="hint">Background, what has been tried, what remains unknown, and what a solution would have to achieve.</p>
+    <textarea id="description" name="description" style="min-height:160px" required></textarea></div>
+  <div class="row2">
+    <div class="field"><label for="category">Category <span class="req">required</span></label>
+      <select id="category" name="category" required><option value="everyday-life">Everyday Life</option><option value="personal-productivity">Personal Productivity</option><option value="family-household">Family and Household</option><option value="work-careers">Work and Careers</option><option value="business-operations">Business Operations</option><option value="marketing-sales">Marketing and Sales</option><option value="finance-admin">Finance and Administration</option><option value="manufacturing">Manufacturing</option><option value="engineering">Engineering</option><option value="software-tech">Software and Technology</option><option value="agriculture">Agriculture</option><option value="energy">Energy</option><option value="water">Water</option><option value="environment">Environment</option><option value="healthcare">Healthcare</option><option value="education">Education</option><option value="transportation">Transportation</option><option value="science-research">Science and Research</option><option value="social-challenges">Social Challenges</option><option value="government-public">Government and Public Services</option><option value="other">Other</option></select></div>
+    <div class="field"><label for="problem_type">Problem type</label>
+      <select id="problem_type" name="problem_type"><option value="unsolved-problem">Unsolved problem</option><option value="research-question">Research question</option><option value="technical-challenge">Technical challenge</option><option value="business-problem">Business problem</option><option value="personal-problem">Personal problem</option><option value="social-problem">Social problem</option><option value="invention-opportunity">Invention opportunity</option><option value="open-competition">Open competition</option><option value="funded-challenge">Funded challenge</option><option value="call-for-solutions">Public call for solutions</option><option value="data-challenge">Data or research challenge</option></select></div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="scope">Scope</label><p class="hint">A problem that only affects you is a valid record.</p>
+      <select id="scope" name="scope"><option value="personal">Personal</option><option value="household">Household</option><option value="workplace">Individual workplace</option><option value="team">Team</option><option value="department">Department</option><option value="small-business">Small business</option><option value="enterprise">Enterprise</option><option value="community">Community</option><option value="city">City / region</option><option value="national">National</option><option value="global">Global</option><option value="scientific">Scientific / research</option></select></div>
+    <div class="field"><label for="subcategory">Subcategory</label><input id="subcategory" name="subcategory" placeholder="Optional"></div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="industry">Industry</label><input id="industry" name="industry" placeholder="e.g. Water utilities"></div>
+    <div class="field"><label for="discipline">Scientific discipline</label><input id="discipline" name="discipline" placeholder="e.g. Environmental chemistry"></div>
+  </div>
+</fieldset>
+
+<fieldset><legend>What would count as solved</legend>
+  <div class="field"><label for="desired_solution">Desired solution or target outcome</label><textarea id="desired_solution" name="desired_solution"></textarea></div>
+  <div class="field"><label for="constraints">Constraints</label><p class="hint">Cost, regulation, materials, time, safety, anything a solution must respect.</p><textarea id="constraints" name="constraints"></textarea></div>
+  <div class="field"><label for="known_attempts">Known attempts</label><p class="hint">What has been tried, and why it did not work.</p><textarea id="known_attempts" name="known_attempts"></textarea></div>
+  <div class="field"><label for="skills">Required skills</label><input id="skills" name="skills" placeholder="Comma separated"></div>
+</fieldset>
+
+<fieldset><legend>Source and attribution</legend>
+  <div class="field"><label for="source_url">Original source URL</label><p class="hint">If this problem was published elsewhere, link it. The record will always show it.</p><input id="source_url" name="source_url" type="url" placeholder="https://"></div>
+  <div class="field"><label for="supporting_links">Supporting links</label><input id="supporting_links" name="supporting_links" placeholder="Papers, datasets, references (comma separated)"></div>
+  <div class="field"><label for="organization">Organisation</label><input id="organization" name="organization"></div>
+</fieldset>
+
+<fieldset><legend>You</legend>
+  <div class="row2">
+    <div class="field"><label for="submitter_name">Your name <span class="req">required</span></label><input id="submitter_name" name="submitter_name" required></div>
+    <div class="field"><label for="submitter_email">Email <span class="req">required</span></label><p class="hint">Used only to contact you about this submission. Never published.</p><input id="submitter_email" name="submitter_email" type="email" required></div>
+  </div>
+  <div class="row2">
+    <div class="field"><label for="visibility">Visibility</label>
+      <select id="visibility" name="visibility"><option value="public">Public once approved</option><option value="private">Private: do not publish, contact me first</option></select></div>
+    <div class="field"><label for="suitable_for_agents">Suitable for AI agents</label>
+      <select id="suitable_for_agents" name="suitable_for_agents"><option value="yes">Yes, agents may work on it</option><option value="no">No</option></select></div>
+  </div>
+  <div class="field"><label for="license_terms">Contribution and licensing terms</label>
+    <p class="hint">How may others use this problem statement and any solutions submitted to it?</p>
+    <input id="license_terms" name="license_terms" placeholder="e.g. Open for anyone to work on; attribution requested"></div>
+  <div class="field"><label class="check"><input type="checkbox" id="terms" name="terms" value="yes" required> I confirm this problem is mine to publish or is publicly available, and that it contains no confidential information I am not authorised to share.</label></div>
+</fieldset>
+
+<div class="formmsg" id="formmsg"></div>
+<button class="btn primary" id="submitbtn" type="submit">Submit problem for review</button>
+<p class="mono" style="margin-top:14px;color:var(--ink3)">AI assistance for drafting and tagging is <span class="soon">soon</span>. This form stores what you write, unchanged.</p>
+</form>
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+  <div style="max-width:36ch">
+    <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>
+    A structured, searchable index of unsolved problems and open challenges, built to be read by people and by AI agents.
+  </div>
+  <div><strong style="color:var(--ink)">Index</strong><br><a href="/problems/">Explore problems</a><br><a href="/categories/">Categories</a><br><a href="/challenges/">Challenges</a><br><a href="/submit/">Submit a problem</a></div>
+  <div><strong style="color:var(--ink)">For agents</strong><br><a href="/agents/">Agent Discovery Center</a><br><a href="/api/">API reference</a><br><a href="/openapi.json">OpenAPI</a><br><a href="/llms.txt">llms.txt</a></div>
+  <div><strong style="color:var(--ink)">About</strong><br><a href="/about/">What this is</a><br><a href="/about/#data">Data status</a><br><a href="/about/#roadmap">Roadmap</a><br><a href="/feed.xml">RSS feed</a></div>
+</div>
+<div class="mono">Problema.ai first build · snapshot 2026-12-15 · sample dataset is labelled <span style="color:var(--warn)">example</span> · no fabricated statistics are shown anywhere on this site</div>
+</div></footer>
+<script>window.PROBLEMA_CONFIG={"supabaseUrl":"https://stducvaawmqtjcmsfreg.supabase.co","supabaseAnonKey":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg"};</script>
+<script src="/assets/app.js"></script>
+</body></html>

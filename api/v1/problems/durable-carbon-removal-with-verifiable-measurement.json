@@ -1,0 +1,95 @@
+{
+  "id": "P-0007",
+  "slug": "durable-carbon-removal-with-verifiable-measurement",
+  "title": "Durable carbon removal with measurement you can audit",
+  "short": "Removal that lasts centuries is rare; proving how much was removed and for how long is rarer still.",
+  "statement": [
+    "Carbon removal claims are limited less by ambition than by verification. Storage durability, additionality and the measurement of what actually left the atmosphere are all contested, and the same tonne is sometimes counted by more than one party.",
+    "The problem is to build removal pathways where both the physical storage and the accounting survive independent scrutiny over decades, including a credible answer to what happens if the storage fails."
+  ],
+  "category": "environment",
+  "category_name": "Environment",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Climate and energy",
+  "discipline": "Earth science",
+  "keywords": [
+    "carbon removal",
+    "MRV",
+    "durability",
+    "additionality",
+    "geological storage"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Buyers of removal credits, regulators and the climate itself",
+  "impact": "Determines whether carbon markets can be trusted as a real removal instrument.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Atmospheric removal is hard to attribute to a specific project.",
+    "Storage durability is difficult to monitor over long timescales.",
+    "Accounting rules vary between registries and jurisdictions."
+  ],
+  "constraints": [
+    "Measurement must be reproducible by a third party.",
+    "Liability for reversal must sit somewhere real.",
+    "Cost per tonne must fall enough to matter at scale."
+  ],
+  "previous_attempts": [
+    "Afforestation and soil-carbon programmes with contested permanence.",
+    "Biochar with variable stability.",
+    "Direct air capture pilots with high energy demand.",
+    "Mineralisation and enhanced weathering field trials."
+  ],
+  "why_unsolved": "The physics of some pathways is sound; the unsolved part is durable, auditable measurement and a liability structure that survives the lifetime of the storage.",
+  "research": [
+    "Open measurement protocols",
+    "Isotopic and tracer verification",
+    "Mineralisation monitoring",
+    "Reversal insurance models"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Remote methane detection",
+    "Geological monitoring networks"
+  ],
+  "skills": [
+    "Geochemistry",
+    "Measurement science",
+    "Remote sensing",
+    "Policy design"
+  ],
+  "resources": [
+    "Field site",
+    "Instrumented monitoring",
+    "Independent auditor"
+  ],
+  "expected_outcome": "A removal pathway with an open measurement protocol that a third party can reproduce, plus a funded reversal liability.",
+  "acceptance_criteria": "Independent audit, published protocol and data, and a documented durability claim with its uncertainty.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0008"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/durable-carbon-removal-with-verifiable-measurement/"
+}

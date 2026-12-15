@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Problema.ai — newly indexed problems</title>
+  <link>https://problema.xn--hhbaf.vip/problems/</link>
+  <description>Structured records of unsolved problems and open challenges.</description>
+  <language>en</language>
+  <lastBuildDate>Tue, 15 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Long-duration grid energy storage that pays for itself</title>
+      <link>https://problema.xn--hhbaf.vip/problems/long-duration-grid-energy-storage/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/long-duration-grid-energy-storage/</guid>
+      <description>Store electricity for days rather than hours, at a cost that does not grow with duration.</description>
+      <category>Energy</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Destroying PFAS instead of moving it around</title>
+      <link>https://problema.xn--hhbaf.vip/problems/pfas-destruction-and-remediation/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/pfas-destruction-and-remediation/</guid>
+      <description>Per- and polyfluoroalkyl substances resist nearly every treatment we have; containment is not a solution.</description>
+      <category>Water</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>New antibiotic classes against resistant pathogens</title>
+      <link>https://problema.xn--hhbaf.vip/problems/new-antibiotic-classes-against-resistant-pathogens/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/new-antibiotic-classes-against-resistant-pathogens/</guid>
+      <description>Resistance outruns our drug pipeline; most new approvals are variations on old scaffolds.</description>
+      <category>Healthcare</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Detecting pancreatic cancer while it is still operable</title>
+      <link>https://problema.xn--hhbaf.vip/problems/early-detection-of-pancreatic-cancer/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/early-detection-of-pancreatic-cancer/</guid>
+      <description>Most cases are found after the tumour has spread, when survival is poor and options are few.</description>
+      <category>Healthcare</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Staple crops that hold yield under heat and salinity together</title>
+      <link>https://problema.xn--hhbaf.vip/problems/crops-that-hold-yield-under-heat-and-salinity/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/crops-that-hold-yield-under-heat-and-salinity/</guid>
+      <description>Fields are getting hotter and saltier at the same time, and most breeding targets one stress at a time.</description>
+      <category>Agriculture</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Desalination that does not trade water for brine</title>
+      <link>https://problema.xn--hhbaf.vip/problems/low-energy-desalination-without-brine-damage/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/low-energy-desalination-without-brine-damage/</guid>
+      <description>Desalting water produces a concentrated waste stream that coastal and inland sites cannot keep discharging.</description>
+      <category>Water</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Durable carbon removal with measurement you can audit</title>
+      <link>https://problema.xn--hhbaf.vip/problems/durable-carbon-removal-with-verifiable-measurement/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/durable-carbon-removal-with-verifiable-measurement/</guid>
+      <description>Removal that lasts centuries is rare; proving how much was removed and for how long is rarer still.</description>
+      <category>Environment</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cement without the process emissions</title>
+      <link>https://problema.xn--hhbaf.vip/problems/cement-without-process-emissions/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/cement-without-process-emissions/</guid>
+      <description>Most cement emissions come from the chemistry of making clinker, not from the fuel used to heat it.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI systems that stay grounded over long tasks</title>
+      <link>https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/ai-systems-that-stay-grounded-over-long-tasks/</guid>
+      <description>Models are fluent at short answers and unreliable across multi-step work where errors compound quietly.</description>
+      <category>Software and Technology</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Useful AI inference on constrained hardware</title>
+      <link>https://problema.xn--hhbaf.vip/problems/efficient-inference-on-constrained-hardware/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/efficient-inference-on-constrained-hardware/</guid>
+      <description>Running capable models on phones, sensors and microcontrollers without a data-centre connection.</description>
+      <category>Software and Technology</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Robots that can handle objects they have never seen</title>
+      <link>https://problema.xn--hhbaf.vip/problems/dexterous-manipulation-in-unstructured-environments/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/dexterous-manipulation-in-unstructured-environments/</guid>
+      <description>Grasping works in structured bins and fails in real rooms where every object is unfamiliar.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Affordable defect detection inside small factories</title>
+      <link>https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/affordable-inline-defect-detection-for-small-factories/</guid>
+      <description>Quality inspection that a workshop with two machines can actually buy, install and maintain.</description>
+      <category>Manufacturing</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Removing orbital debris before it removes the orbit</title>
+      <link>https://problema.xn--hhbaf.vip/problems/removing-orbital-debris-economically/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/removing-orbital-debris-economically/</guid>
+      <description>Active debris removal is technically demonstrated and commercially unviable: nobody pays to clean up.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Extracting oxygen and metals from lunar regolith at usable rates</title>
+      <link>https://problema.xn--hhbaf.vip/problems/oxygen-and-metals-from-lunar-regolith/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/oxygen-and-metals-from-lunar-regolith/</guid>
+      <description>Living off the Moon means processing its dirt, in vacuum, with no spare parts and little power.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Superconductivity at practical temperatures and pressures</title>
+      <link>https://problema.xn--hhbaf.vip/problems/superconductivity-at-practical-temperatures-and-pressure/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/superconductivity-at-practical-temperatures-and-pressure/</guid>
+      <description>Room-temperature claims keep arriving; reproducible, ambient-pressure superconductors have not.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Does P equal NP?</title>
+      <link>https://problema.xn--hhbaf.vip/problems/does-p-equal-np/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/does-p-equal-np/</guid>
+      <description>One of the deepest open questions in mathematics, with enormous consequences for computation and cryptography.</description>
+      <category>Science and Research</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Getting heat out of densely packaged chips</title>
+      <link>https://problema.xn--hhbaf.vip/problems/thermal-management-in-advanced-chip-packaging/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/thermal-management-in-advanced-chip-packaging/</guid>
+      <description>Stacking chips improves speed and costs; it also traps heat where it cannot escape.</description>
+      <category>semiconductors</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fast charging that does not cost battery life</title>
+      <link>https://problema.xn--hhbaf.vip/problems/fast-charging-without-battery-degradation/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/fast-charging-without-battery-degradation/</guid>
+      <description>Charging quickly accelerates the very degradation that makes a battery cheap or expensive to own.</description>
+      <category>Transportation</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Measuring what students actually learned, at scale</title>
+      <link>https://problema.xn--hhbaf.vip/problems/measuring-learning-outcomes-at-scale/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/measuring-learning-outcomes-at-scale/</guid>
+      <description>Grades measure compliance as much as learning; systems have no reliable way to know if teaching worked.</description>
+      <category>Education</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Extracting lithium from dilute and unconventional sources</title>
+      <link>https://problema.xn--hhbaf.vip/problems/lithium-from-dilute-and-unconventional-brines/</link>
+      <guid isPermaLink="true">https://problema.xn--hhbaf.vip/problems/lithium-from-dilute-and-unconventional-brines/</guid>
+      <description>Demand is rising faster than conventional brine and hard-rock supply can follow.</description>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+</channel></rss>

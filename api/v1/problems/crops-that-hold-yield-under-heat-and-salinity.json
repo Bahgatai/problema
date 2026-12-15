@@ -1,0 +1,94 @@
+{
+  "id": "P-0005",
+  "slug": "crops-that-hold-yield-under-heat-and-salinity",
+  "title": "Staple crops that hold yield under heat and salinity together",
+  "short": "Fields are getting hotter and saltier at the same time, and most breeding targets one stress at a time.",
+  "statement": [
+    "Irrigated land accumulates salt as water evaporates, and heat waves arrive on the same fields. Breeding programmes usually optimise for one stress in controlled conditions, then release varieties whose advantage disappears in a real field where drought, salinity, heat and pathogens overlap.",
+    "The problem is both biological and methodological: identifying traits that hold under combined stress, and building trial designs that measure them without confounding environment with genotype."
+  ],
+  "category": "agriculture",
+  "category_name": "Agriculture",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Agriculture",
+  "discipline": "Plant science",
+  "keywords": [
+    "salinity tolerance",
+    "heat stress",
+    "combined stress",
+    "phenotyping",
+    "breeding"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Arid and semi-arid regions",
+  "affected": "Smallholder and commercial farms on irrigated land",
+  "impact": "Determines whether irrigated farmland stays productive as water quality declines.",
+  "complexity": "medium",
+  "difficulty": "high",
+  "root_causes": [
+    "Trait responses to combined stress are not additive.",
+    "Field phenotyping is slow and expensive.",
+    "Yield stability is harder to select for than peak yield."
+  ],
+  "constraints": [
+    "Varieties must be acceptable to farmers and markets.",
+    "Trial results must hold across soil types and seasons.",
+    "Seed systems must be able to multiply and distribute the result."
+  ],
+  "previous_attempts": [
+    "Marker-assisted selection for single-stress tolerance.",
+    "Mutation breeding and landrace screening.",
+    "Transgenic approaches with strong lab results and weak field translation.",
+    "Soil amendments and drainage to manage salinity directly."
+  ],
+  "why_unsolved": "Combined stress produces interactions that single-stress selection cannot predict, and multi-season multi-site trials are expensive to run at the scale needed.",
+  "research": [
+    "High-throughput field phenotyping",
+    "Root-architecture traits",
+    "Genomic prediction across environments",
+    "Microbiome-assisted tolerance"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Remote sensing for stress detection"
+  ],
+  "skills": [
+    "Plant breeding",
+    "Statistics",
+    "Agronomy",
+    "Remote sensing"
+  ],
+  "resources": [
+    "Multi-site trial network",
+    "Saline field sites",
+    "Genotyping capacity"
+  ],
+  "expected_outcome": "A variety or trait package whose yield advantage holds across at least three environments under combined heat and salinity stress.",
+  "acceptance_criteria": "Multi-season, multi-site trial data published with the trial protocol and statistical model.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0006"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/crops-that-hold-yield-under-heat-and-salinity/"
+}

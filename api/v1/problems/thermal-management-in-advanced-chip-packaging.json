@@ -1,0 +1,95 @@
+{
+  "id": "P-0017",
+  "slug": "thermal-management-in-advanced-chip-packaging",
+  "title": "Getting heat out of densely packaged chips",
+  "short": "Stacking chips improves speed and costs; it also traps heat where it cannot escape.",
+  "statement": [
+    "Advanced packaging stacks logic, memory and interposers to shorten connections and improve bandwidth. The same stacking raises power density and puts hot dies next to temperature-sensitive ones, and the interfaces between layers resist heat flow.",
+    "The problem covers materials (thermal interface materials that survive cycling), architecture (where to place hot blocks) and test (measuring temperature inside a package without disturbing it)."
+  ],
+  "category": "semiconductors",
+  "category_name": "semiconductors",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Semiconductors",
+  "discipline": "Thermal engineering",
+  "keywords": [
+    "advanced packaging",
+    "chiplets",
+    "thermal interface materials",
+    "power density",
+    "reliability"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Global",
+  "affected": "Chip designers, data centres and device makers",
+  "impact": "Constrains how far performance can be pushed in the most advanced packages.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Heat must cross many interfaces with imperfect contact.",
+    "Stacking reduces the surface area available to spread heat.",
+    "Thermal expansion mismatch causes fatigue over cycles."
+  ],
+  "constraints": [
+    "Must fit within package height and cost budgets.",
+    "Must survive repeated thermal cycling in the field.",
+    "Must be compatible with high-volume manufacturing."
+  ],
+  "previous_attempts": [
+    "Liquid cooling at the package or rack level.",
+    "Soldered and sintered thermal interfaces.",
+    "Microfluidic channels etched into silicon.",
+    "Power management that shifts work away from hot blocks."
+  ],
+  "why_unsolved": "Each approach trades cost, reliability or manufacturability; no solution yet handles the power densities of the most aggressive stacks in volume production.",
+  "research": [
+    "Embedded microfluidics",
+    "Diamond and GaN heat spreaders",
+    "In-package temperature sensing",
+    "Thermal-aware floorplanning"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Heterogeneous integration"
+  ],
+  "skills": [
+    "Thermal engineering",
+    "Materials science",
+    "Packaging processes",
+    "Reliability testing"
+  ],
+  "resources": [
+    "Thermal test bench",
+    "Packaging partner",
+    "Simulation tools"
+  ],
+  "expected_outcome": "A packaging approach that removes heat from a dense stack within reliability limits and can be manufactured at volume.",
+  "acceptance_criteria": "Measured junction temperatures under realistic workloads, cycling reliability data, and a manufacturability assessment.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0010",
+    "P-0018"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/thermal-management-in-advanced-chip-packaging/"
+}

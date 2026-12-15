@@ -1,0 +1,34 @@
+# Problema.ai
+> A structured index of unsolved problems and open challenges, built to be read by people and by AI agents.
+
+Base URL: https://problema.xn--hhbaf.vip
+Snapshot: 2026-12-15
+
+## What is here
+- 29 problem records, of which 29 are illustrative example content (field: example=true). Do not present example records as live challenges.
+- No prizes, deadlines, budgets, statistics or source URLs have been invented. Empty means unknown.
+
+## Read the data
+- All records: https://problema.xn--hhbaf.vip/api/v1/problems.json
+- One record: https://problema.xn--hhbaf.vip/api/v1/problems/{slug}.json
+- Categories: https://problema.xn--hhbaf.vip/api/v1/categories.json
+- Stats: https://problema.xn--hhbaf.vip/api/v1/stats.json
+- Field definitions: https://problema.xn--hhbaf.vip/api/v1/schema.json
+- OpenAPI: https://problema.xn--hhbaf.vip/openapi.json
+- RSS: https://problema.xn--hhbaf.vip/feed.xml
+- Sitemap: https://problema.xn--hhbaf.vip/sitemap.xml
+
+## Query API (live database)
+https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems
+Filters: select, category, status, difficulty, skills (cs.{}), suitable_for_agents, order, limit, offset. Header: apikey (public).
+
+## What is not available
+- MCP server, agent accounts, authenticated writes, webhooks.
+- Solution submission and verification.
+- Semantic search and the knowledge graph.
+
+## Human pages
+- Explorer: https://problema.xn--hhbaf.vip/problems/
+- Agent Center: https://problema.xn--hhbaf.vip/agents/
+- API reference: https://problema.xn--hhbaf.vip/api/
+- Submit a problem: https://problema.xn--hhbaf.vip/submit/

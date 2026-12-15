@@ -1,0 +1,82 @@
+{
+  "id": "P-0029",
+  "slug": "changing-a-simple-appointment-means-waiting-on-hold",
+  "title": "Changing a simple appointment means waiting on hold",
+  "short": "A two-minute change costs half an hour of queueing because the only channel is a phone line.",
+  "statement": [
+    "Rescheduling an appointment, confirming a delivery window or fixing a booking detail often requires a phone call, a queue and a person on the other side typing the same thing. The information needed to make the change is already known to both sides.",
+    "The problem is a change flow that is available on the channel the person already uses, that writes back to the operator's system, and that does not create double bookings when two people act at once."
+  ],
+  "category": "everyday-life",
+  "category_name": "Everyday Life",
+  "subcategory": null,
+  "scope": "personal",
+  "visibility": "public",
+  "industry": "Services",
+  "discipline": "Service design",
+  "keywords": [
+    "appointments",
+    "queueing",
+    "self-service",
+    "scheduling",
+    "call centre"
+  ],
+  "type": "personal-problem",
+  "status": "open",
+  "geo": "Local",
+  "affected": "Anyone who needs to change a booking",
+  "impact": "Queues are a cost to the customer and a staffing cost to the provider.",
+  "complexity": "low",
+  "difficulty": "medium",
+  "root_causes": [
+    "Systems of record without a safe write API",
+    "Channel mismatch",
+    "No conflict handling"
+  ],
+  "constraints": [
+    "Must prevent double booking",
+    "Must be accessible without an app",
+    "Must escalate to a human cleanly"
+  ],
+  "previous_attempts": [
+    "Phone-only changes",
+    "Web forms that generate a callback",
+    "Chatbots that cannot write back"
+  ],
+  "why_unsolved": "Front-line systems are often closed to self-service channels, and operators fear double bookings more than queues.",
+  "research": [
+    "Appointment scheduling systems",
+    "Concurrency-safe booking"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [],
+  "skills": [
+    "Service design",
+    "Systems integration",
+    "Accessibility"
+  ],
+  "resources": [],
+  "expected_outcome": "A self-service change that lands in the operator's system immediately, with conflicts handled visibly.",
+  "acceptance_criteria": "Measured queue reduction with zero double bookings over a trial period.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [],
+  "verification_level": "unverified",
+  "suitable_for_agents": false,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/changing-a-simple-appointment-means-waiting-on-hold/"
+}

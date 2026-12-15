@@ -1,0 +1,96 @@
+{
+  "id": "P-0006",
+  "slug": "low-energy-desalination-without-brine-damage",
+  "title": "Desalination that does not trade water for brine",
+  "short": "Desalting water produces a concentrated waste stream that coastal and inland sites cannot keep discharging.",
+  "statement": [
+    "Desalination supplies drinking water to growing coastal populations, but every cubic metre of fresh water leaves behind a brine stream that is denser, saltier and often warmer than the receiving water. Inland plants have no sea to discharge into at all.",
+    "A real solution reduces the energy per cubic metre while also dealing with the concentrate: recovering salts and minerals, reducing volume, or designing discharge that demonstrably does not damage the receiving ecosystem."
+  ],
+  "category": "water",
+  "category_name": "Water",
+  "subcategory": null,
+  "scope": "global",
+  "visibility": "public",
+  "industry": "Water utilities",
+  "discipline": "Process engineering",
+  "keywords": [
+    "desalination",
+    "brine",
+    "reverse osmosis",
+    "energy recovery",
+    "zero liquid discharge"
+  ],
+  "type": "technical-challenge",
+  "status": "open",
+  "geo": "Coastal and arid regions",
+  "affected": "Cities and farms dependent on desalinated supply",
+  "impact": "Sets the environmental cost of securing water supply for water-scarce regions.",
+  "complexity": "high",
+  "difficulty": "high",
+  "root_causes": [
+    "Osmotic pressure rises steeply as concentration increases.",
+    "Brine disposal costs are externalised in many jurisdictions.",
+    "Mineral recovery from mixed brine is thermodynamically expensive."
+  ],
+  "constraints": [
+    "Must meet drinking-water standards reliably.",
+    "Must be operable with intermittent renewable power.",
+    "Must avoid membrane fouling at high recovery rates."
+  ],
+  "previous_attempts": [
+    "Energy-recovery devices on reverse osmosis trains.",
+    "Forward osmosis and membrane distillation pilots.",
+    "Brine concentration with crystallisers.",
+    "Discharge diffuser design to improve mixing."
+  ],
+  "why_unsolved": "High-recovery operation pushes membranes and energy demand to their limits, and the economics of mineral recovery from dilute mixed brine rarely close.",
+  "research": [
+    "Membrane distillation",
+    "Capacitive deionisation",
+    "Selective salt recovery",
+    "Renewable-powered intermittent operation"
+  ],
+  "datasets": [],
+  "papers": [],
+  "patents": [],
+  "related_tech": [
+    "Electrodialysis",
+    "Solar thermal collectors"
+  ],
+  "skills": [
+    "Membrane science",
+    "Process design",
+    "Marine biology",
+    "Cost modelling"
+  ],
+  "resources": [
+    "Pilot plant",
+    "Coastal test site",
+    "Marine monitoring"
+  ],
+  "expected_outcome": "A desalination configuration that raises recovery substantially while keeping energy per cubic metre flat and producing a managed, monitored concentrate stream.",
+  "acceptance_criteria": "Long-duration pilot data, an independent environmental assessment of discharge, and a published cost model.",
+  "reward": null,
+  "budget": null,
+  "deadline": null,
+  "owner": "Example record",
+  "source_name": "Example dataset",
+  "source_url": null,
+  "source_type": "example",
+  "discovered": "2026-12-15",
+  "updated": "2026-12-15",
+  "verified": null,
+  "license": "Illustrative example content",
+  "related": [
+    "P-0002",
+    "P-0005"
+  ],
+  "verification_level": "unverified",
+  "suitable_for_agents": true,
+  "open_for_collab": true,
+  "language": "en",
+  "example": true,
+  "completeness": 73,
+  "url": "https://problema.xn--hhbaf.vip/problems/low-energy-desalination-without-brine-damage/"
+}
