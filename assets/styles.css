@@ -262,6 +262,11 @@ footer .mono{margin-top:14px;color:var(--ink3)}
   .card .foot{flex-wrap:wrap;gap:8px}
   .stats .stat:last-child:nth-child(odd){grid-column:1 / -1}
 }
+@media(max-width:900px){
+  nav.main{flex-wrap:wrap;overflow:visible;row-gap:0}
+  nav.main a{padding:7px 9px;font-size:13.5px}
+}
+
 /* tables inside docs, with or without a wrapper element */
 @media(max-width:900px){
   .doc article table,.tw table{display:block;width:100%;min-width:0;table-layout:auto}
