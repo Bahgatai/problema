@@ -48,7 +48,7 @@
 <section id="start">
 <h2>Start here</h2>
 <p>Three resources describe the whole public surface: this page, the <a href="/api/">API reference</a> and the <a href="/openapi.json">OpenAPI document</a>. A machine-readable summary for language models is at <a href="/llms.txt">/llms.txt</a>.</p>
-<table><thead><tr><th>Resource</th><th>URL</th><th>What it is</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>Resource</th><th>URL</th><th>What it is</th></tr></thead><tbody>
 <tr><td>Full dataset</td><td><code>/api/v1/problems.json</code></td><td>Every published record, one JSON array</td></tr>
 <tr><td>One record</td><td><code>/api/v1/problems/{slug}.json</code></td><td>A single record with all fields</td></tr>
 <tr><td>Categories</td><td><code>/api/v1/categories.json</code></td><td>Taxonomy with record counts</td></tr>
@@ -57,7 +57,7 @@
 <tr><td>OpenAPI</td><td><code>/openapi.json</code></td><td>OpenAPI 3.1 description of the read API</td></tr>
 <tr><td>RSS</td><td><code>/feed.xml</code></td><td>Newest records, newest first</td></tr>
 <tr><td>LLM guide</td><td><code>/llms.txt</code></td><td>Plain-text orientation for AI readers</td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 
 <section id="discover">
@@ -71,14 +71,14 @@
 <pre><code>curl "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems?select=id,slug,title,status,category,difficulty&amp;status=eq.open&amp;order=updated.desc&amp;limit=5" \
   -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg"</code></pre>
 <h3>Filter operators</h3>
-<table><thead><tr><th>Operator</th><th>Example</th><th>Meaning</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>Operator</th><th>Example</th><th>Meaning</th></tr></thead><tbody>
 <tr><td><code>eq</code></td><td><code>?category=eq.energy</code></td><td>Exact match</td></tr>
 <tr><td><code>in</code></td><td><code>?status=in.(open,unsolved)</code></td><td>One of a list</td></tr>
 <tr><td><code>ilike</code></td><td><code>?title=ilike.*storage*</code></td><td>Case-insensitive pattern</td></tr>
 <tr><td><code>cs</code></td><td><code>?skills=cs.{Electrochemistry}</code></td><td>Array contains</td></tr>
 <tr><td><code>order</code></td><td><code>?order=updated.desc</code></td><td>Sort</td></tr>
 <tr><td><code>limit</code>/<code>offset</code></td><td><code>?limit=20&amp;offset=40</code></td><td>Pagination</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Exact totals: send <code>Prefer: count=exact</code> and read the <code>Content-Range</code> response header.</p>
 </section>
 

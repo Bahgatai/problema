@@ -28,6 +28,7 @@
 
   /* ---------- explore ---------- */
   var explore = $("#explore-app");
+  if (explore && window.matchMedia && window.matchMedia("(max-width:900px)").matches) { explore.open = false; }
   if (explore) {
     var state = { q: "", sort: "relevance", view: "grid", filters: {} };
     var params = new URLSearchParams(location.search);

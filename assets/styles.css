@@ -181,3 +181,95 @@ footer .mono{margin-top:14px;color:var(--ink3)}
   nav.main{order:3;width:100%;overflow:auto;padding-bottom:6px}
   .top .wrap{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;gap:12px}
 }
+
+/* ---------- mobile ---------- */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}
+.tw table{margin:0;min-width:520px}
+.ep code{word-break:break-all;min-width:0}
+.filters summary{display:none}
+@media(max-width:900px){
+  body{font-size:15px}
+  .wrap{padding:0 16px}
+  .top .wrap{height:auto;padding:10px 16px;gap:10px;row-gap:6px;align-items:center}
+  .brand{order:1}
+  .top .btn.sm{order:2;margin-left:auto}
+  nav.main{order:3;flex:1 0 100%;width:100%;overflow-x:auto;flex-wrap:nowrap;gap:0;padding:2px 0 4px;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{flex:0 0 auto;padding:8px 11px;font-size:14px}
+  .hero{padding:34px 0 26px}
+  .hero h1{font-size:30px;max-width:none}
+  .hero .sub{font-size:15.5px}
+  .searchbar{flex-wrap:wrap;gap:8px}
+  .searchbar input{flex:1 1 100%;font-size:16px;padding:12px 14px}
+  .searchbar .btn{width:100%;justify-content:center}
+  .actions .btn{flex:1 1 auto;justify-content:center}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat{padding:13px 14px}
+  .stat b{font-size:23px}
+  section{padding:34px 0}
+  .section-head{gap:10px}
+  .section-head h1,.section-head h2{font-size:22px}
+  .grid{grid-template-columns:1fr}
+  .grid.list .card{display:flex;flex-direction:column;align-items:flex-start}
+  .grid.list .card .foot{flex-direction:row;align-items:center;width:100%;justify-content:space-between}
+  .filters{max-height:none;padding:0;overflow:visible}
+  .filters summary{display:block;cursor:pointer;padding:14px 16px;font-weight:600;font-size:15px;border-radius:10px;background:var(--panel);border:1px solid var(--line2)}
+  .filters[open] summary{border-radius:10px 10px 0 0}
+  .filters > *:not(summary){padding-left:16px;padding-right:16px}
+  .filters h4:first-of-type{margin-top:16px}
+  .filters label{padding:5px 0;font-size:14px}
+  .filters input[type=checkbox]{width:17px;height:17px}
+  .toolbar{gap:8px}
+  .toolbar input[type=search]{font-size:16px;flex:1 1 100%}
+  .toolbar select{flex:1 1 auto}
+  .problem-head{padding:22px 0 18px}
+  .problem-head h1{font-size:26px}
+  .problem-head .lede{font-size:15px}
+  .problem-body{padding:22px 0 40px;gap:22px}
+  .problem-body h2{font-size:18px}
+  .dl{grid-template-columns:1fr;gap:2px}
+  .dl dt{margin-top:9px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .dl dd{font-size:15px}
+  .panel{padding:14px}
+  .doc{padding:20px 0 40px;gap:18px}
+  .doc nav{flex-direction:row;flex-wrap:wrap;gap:6px;font-size:13px}
+  .doc nav a{border:1px solid var(--line);border-radius:20px;padding:4px 11px}
+  .doc h1,.doc h2{font-size:22px}
+  .ep{font-size:12px;padding:10px 12px}
+  .ep .desc{flex:1 1 100%}
+  pre{font-size:11.5px;padding:12px}
+  .chip{font-size:11px}
+  .mono{font-size:12px}
+  .field input,.field textarea,.field select{font-size:16px}
+  footer .cols{flex-direction:column;gap:18px}
+}
+@media(max-width:420px){
+  .brand{font-size:15px}
+  .top .btn.sm{padding:7px 11px;font-size:12.5px}
+  .stat b{font-size:21px}
+  .problem-head h1{font-size:24px}
+}
+@media(max-width:900px){
+  .tw{overflow:visible}
+  .tw table{min-width:0;width:100%}
+  .tw thead{display:none}
+  .tw tbody,.tw tr{display:block}
+  .tw tr{border-bottom:1px solid var(--line);padding:10px 0}
+  .tw tr:last-child{border-bottom:0}
+  .tw td{display:block;border:0;padding:1px 0;font-size:13.5px}
+  .tw td:first-child{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);margin-bottom:3px}
+  .tw td code{font-size:12px}
+  .card .foot{flex-wrap:wrap;gap:8px}
+  .stats .stat:last-child:nth-child(odd){grid-column:1 / -1}
+}
+/* tables inside docs, with or without a wrapper element */
+@media(max-width:900px){
+  .doc article table,.tw table{display:block;width:100%;min-width:0;table-layout:auto}
+  .doc article thead,.tw thead{display:none}
+  .doc article tbody,.tw tbody,.doc article tr,.tw tr{display:block}
+  .doc article tr,.tw tr{border-bottom:1px solid var(--line);padding:10px 0}
+  .doc article tr:last-child,.tw tr:last-child{border-bottom:0}
+  .doc article td,.tw td{display:block;border:0;padding:1px 0;font-size:13.5px}
+  .doc article td:first-child,.tw td:first-child{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);margin-bottom:3px}
+  .filters{max-height:46vh;overflow:auto}
+}

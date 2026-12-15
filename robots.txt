@@ -1,7 +1,6 @@
 # Problema.ai
 User-agent: *
 Allow: /
-Disallow: /api/v1/problems/$.json$
 
 # Search crawlers are welcome on public problem pages.
 User-agent: Googlebot

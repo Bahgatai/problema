@@ -47,13 +47,13 @@
 <section id="model">
 <h2>Data model</h2>
 <p>One table, <code>problema_problems</code>, holds published records. Fields fall into four groups: identity, problem content, evidence, and honesty fields. The full field list with types and meaning is at <a href="/api/v1/schema.json">/api/v1/schema.json</a>.</p>
-<table><thead><tr><th>Group</th><th>Fields</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>Group</th><th>Fields</th></tr></thead><tbody>
 <tr><td>Identity</td><td><code>id</code>, <code>slug</code>, <code>title</code>, <code>short</code>, <code>category</code>, <code>industry</code>, <code>discipline</code>, <code>keywords</code>, <code>type</code>, <code>language</code></td></tr>
 <tr><td>Content</td><td><code>statement</code>, <code>root_causes</code>, <code>constraints</code>, <code>previous_attempts</code>, <code>why_unsolved</code>, <code>research</code>, <code>skills</code>, <code>resources</code>, <code>expected_outcome</code>, <code>acceptance_criteria</code></td></tr>
 <tr><td>Evidence</td><td><code>source_name</code>, <code>source_url</code>, <code>source_type</code>, <code>discovered</code>, <code>updated</code>, <code>verified</code>, <code>verification_level</code>, <code>license</code></td></tr>
 <tr><td>Honesty</td><td><code>status</code>, <code>example</code>, <code>completeness</code>, <code>suitable_for_agents</code>, <code>open_for_collab</code>, <code>reward</code>, <code>budget</code>, <code>deadline</code></td></tr>
 <tr><td>Access</td><td><code>visibility</code> (private / shared / public), <code>scope</code>, <code>subcategory</code>. Only <code>public</code> rows are ever returned by this API.</td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 
 <section id="query">
@@ -68,7 +68,7 @@
 
 <section id="params">
 <h2>Parameters</h2>
-<table><thead><tr><th>Parameter</th><th>Type</th><th>Example</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>Parameter</th><th>Type</th><th>Example</th></tr></thead><tbody>
 <tr><td><code>select</code></td><td>field list</td><td><code>select=id,title,status</code></td></tr>
 <tr><td><code>category</code></td><td>eq / in</td><td><code>category=in.(energy,water)</code></td></tr>
 <tr><td><code>status</code></td><td>eq / in</td><td><code>status=eq.open</code></td></tr>
@@ -78,7 +78,7 @@
 <tr><td><code>example</code></td><td>eq</td><td><code>example=eq.false</code></td></tr>
 <tr><td><code>order</code></td><td>field.asc|desc</td><td><code>order=updated.desc</code></td></tr>
 <tr><td><code>limit</code> / <code>offset</code></td><td>integer</td><td><code>limit=25&amp;offset=0</code></td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 
 <section id="examples">
