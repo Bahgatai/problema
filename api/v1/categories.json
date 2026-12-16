@@ -6,147 +6,147 @@
       "name": "Everyday Life",
       "description": "The friction of ordinary days: errands, access, waiting, small recurring failures.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/everyday-life/"
+      "url": "https://problema.ai/categories/everyday-life/"
     },
     {
       "slug": "personal-productivity",
       "name": "Personal Productivity",
       "description": "Keeping track of commitments, time, attention and one's own work.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/personal-productivity/"
+      "url": "https://problema.ai/categories/personal-productivity/"
     },
     {
       "slug": "family-household",
       "name": "Family and Household",
       "description": "Running a home and the relationships inside it.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/family-household/"
+      "url": "https://problema.ai/categories/family-household/"
     },
     {
       "slug": "work-careers",
       "name": "Work and Careers",
       "description": "Finding work, changing work, and the conditions of work.",
       "problem_count": 0,
-      "url": "https://problema.xn--hhbaf.vip/categories/work-careers/"
+      "url": "https://problema.ai/categories/work-careers/"
     },
     {
       "slug": "business-operations",
       "name": "Business Operations",
       "description": "How a business actually runs day to day: handovers, quoting, delivery.",
       "problem_count": 2,
-      "url": "https://problema.xn--hhbaf.vip/categories/business-operations/"
+      "url": "https://problema.ai/categories/business-operations/"
     },
     {
       "slug": "marketing-sales",
       "name": "Marketing and Sales",
       "description": "Reaching customers, and knowing which effort produced them.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/marketing-sales/"
+      "url": "https://problema.ai/categories/marketing-sales/"
     },
     {
       "slug": "finance-admin",
       "name": "Finance and Administration",
       "description": "Money records, paperwork, compliance and the cost of keeping them straight.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/finance-admin/"
+      "url": "https://problema.ai/categories/finance-admin/"
     },
     {
       "slug": "manufacturing",
       "name": "Manufacturing",
       "description": "Making things faster, cheaper and with fewer defects.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/manufacturing/"
+      "url": "https://problema.ai/categories/manufacturing/"
     },
     {
       "slug": "engineering",
       "name": "Engineering",
       "description": "Physical systems, materials, packaging, machines and the physics they fight.",
       "problem_count": 6,
-      "url": "https://problema.xn--hhbaf.vip/categories/engineering/"
+      "url": "https://problema.ai/categories/engineering/"
     },
     {
       "slug": "software-tech",
       "name": "Software and Technology",
       "description": "Software, AI systems and the reliability of computation.",
       "problem_count": 2,
-      "url": "https://problema.xn--hhbaf.vip/categories/software-tech/"
+      "url": "https://problema.ai/categories/software-tech/"
     },
     {
       "slug": "agriculture",
       "name": "Agriculture",
       "description": "Growing food on land and water that are getting harder.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/agriculture/"
+      "url": "https://problema.ai/categories/agriculture/"
     },
     {
       "slug": "energy",
       "name": "Energy",
       "description": "Storage, generation, grids and the cost of keeping power available.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/energy/"
+      "url": "https://problema.ai/categories/energy/"
     },
     {
       "slug": "water",
       "name": "Water",
       "description": "Supply, treatment, desalination and the concentrate left behind.",
       "problem_count": 2,
-      "url": "https://problema.xn--hhbaf.vip/categories/water/"
+      "url": "https://problema.ai/categories/water/"
     },
     {
       "slug": "environment",
       "name": "Environment",
       "description": "Pollution, waste, carbon and the chemistry of cleaning up.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/environment/"
+      "url": "https://problema.ai/categories/environment/"
     },
     {
       "slug": "healthcare",
       "name": "Healthcare",
       "description": "Diagnosis, treatment, access and the biology that still resists us.",
       "problem_count": 2,
-      "url": "https://problema.xn--hhbaf.vip/categories/healthcare/"
+      "url": "https://problema.ai/categories/healthcare/"
     },
     {
       "slug": "education",
       "name": "Education",
       "description": "Teaching, learning, and knowing whether either happened.",
       "problem_count": 2,
-      "url": "https://problema.xn--hhbaf.vip/categories/education/"
+      "url": "https://problema.ai/categories/education/"
     },
     {
       "slug": "transportation",
       "name": "Transportation",
       "description": "Moving people and goods without the current costs.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/transportation/"
+      "url": "https://problema.ai/categories/transportation/"
     },
     {
       "slug": "science-research",
       "name": "Science and Research",
       "description": "Open questions that are simple to state and still unanswered.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/science-research/"
+      "url": "https://problema.ai/categories/science-research/"
     },
     {
       "slug": "social-challenges",
       "name": "Social Challenges",
       "description": "Problems where the hard part is people, institutions and incentives.",
       "problem_count": 0,
-      "url": "https://problema.xn--hhbaf.vip/categories/social-challenges/"
+      "url": "https://problema.ai/categories/social-challenges/"
     },
     {
       "slug": "government-public",
       "name": "Government and Public Services",
       "description": "Services the public depends on and the loop back to the citizen.",
       "problem_count": 1,
-      "url": "https://problema.xn--hhbaf.vip/categories/government-public/"
+      "url": "https://problema.ai/categories/government-public/"
     },
     {
       "slug": "other",
       "name": "Other",
       "description": "Records that do not fit a category yet, kept rather than discarded.",
       "problem_count": 0,
-      "url": "https://problema.xn--hhbaf.vip/categories/other/"
+      "url": "https://problema.ai/categories/other/"
     }
   ]
 }

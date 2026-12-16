@@ -1,7 +1,7 @@
 # Problema.ai
 > A structured index of unsolved problems and open challenges, built to be read by people and by AI agents.
 
-Base URL: https://problema.xn--hhbaf.vip
+Base URL: https://problema.ai
 Snapshot: 2026-12-15
 
 ## What is here
@@ -9,14 +9,14 @@ Snapshot: 2026-12-15
 - No prizes, deadlines, budgets, statistics or source URLs have been invented. Empty means unknown.
 
 ## Read the data
-- All records: https://problema.xn--hhbaf.vip/api/v1/problems.json
-- One record: https://problema.xn--hhbaf.vip/api/v1/problems/{slug}.json
-- Categories: https://problema.xn--hhbaf.vip/api/v1/categories.json
-- Stats: https://problema.xn--hhbaf.vip/api/v1/stats.json
-- Field definitions: https://problema.xn--hhbaf.vip/api/v1/schema.json
-- OpenAPI: https://problema.xn--hhbaf.vip/openapi.json
-- RSS: https://problema.xn--hhbaf.vip/feed.xml
-- Sitemap: https://problema.xn--hhbaf.vip/sitemap.xml
+- All records: https://problema.ai/api/v1/problems.json
+- One record: https://problema.ai/api/v1/problems/{slug}.json
+- Categories: https://problema.ai/api/v1/categories.json
+- Stats: https://problema.ai/api/v1/stats.json
+- Field definitions: https://problema.ai/api/v1/schema.json
+- OpenAPI: https://problema.ai/openapi.json
+- RSS: https://problema.ai/feed.xml
+- Sitemap: https://problema.ai/sitemap.xml
 
 ## Query API (live database)
 https://stducvaawmqtjcmsfreg.supabase.co/rest/v1/problema_problems
@@ -28,7 +28,7 @@ Filters: select, category, status, difficulty, skills (cs.{}), suitable_for_agen
 - Semantic search and the knowledge graph.
 
 ## Human pages
-- Explorer: https://problema.xn--hhbaf.vip/problems/
-- Agent Center: https://problema.xn--hhbaf.vip/agents/
-- API reference: https://problema.xn--hhbaf.vip/api/
-- Submit a problem: https://problema.xn--hhbaf.vip/submit/
+- Explorer: https://problema.ai/problems/
+- Agent Center: https://problema.ai/agents/
+- API reference: https://problema.ai/api/
+- Submit a problem: https://problema.ai/submit/

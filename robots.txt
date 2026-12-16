@@ -17,4 +17,4 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
-Sitemap: https://problema.xn--hhbaf.vip/sitemap.xml
+Sitemap: https://problema.ai/sitemap.xml

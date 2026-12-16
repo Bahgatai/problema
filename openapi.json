@@ -6,12 +6,12 @@
     "description": "Read access to published problem records. Static endpoints are served from the site; the query endpoint is the live PostgREST interface over the same records.",
     "contact": {
       "name": "Problema",
-      "url": "https://problema.xn--hhbaf.vip"
+      "url": "https://problema.ai"
     }
   },
   "servers": [
     {
-      "url": "https://problema.xn--hhbaf.vip"
+      "url": "https://problema.ai"
     },
     {
       "url": "https://stducvaawmqtjcmsfreg.supabase.co/rest/v1",
