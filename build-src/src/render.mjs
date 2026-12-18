@@ -73,7 +73,8 @@ export function header(current) {
 }
 
 export function footer() {
-  return `<footer><div class="wrap">
+  return `<script>if(location.hash.indexOf("type=recovery")>-1&&location.pathname!=="/account/"){location.replace("/account/"+location.hash)}</script>
+<footer><div class="wrap">
 <div class="cols">
   <div style="max-width:36ch">
     <div class="brand" style="font-size:14px;margin-bottom:8px"><span class="dot"></span>Problema<span class="tld">.ai</span></div>

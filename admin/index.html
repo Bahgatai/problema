@@ -34,6 +34,7 @@
 <div id="admin-app"><p class="mono" style="color:var(--ink3)">Checking access…</p></div>
 <p class="mono" style="margin-top:24px;color:var(--ink3)">Moderators are listed in <code>problema_admins</code>. Publishing writes a record into <code>problema_problems</code> and flips the submission to <code>published</code>; the database enforces both, not this page.</p>
 </div></main>
+<script>if(location.hash.indexOf("type=recovery")>-1&&location.pathname!=="/account/"){location.replace("/account/"+location.hash)}</script>
 <footer><div class="wrap">
 <div class="cols">
   <div style="max-width:36ch">
