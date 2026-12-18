@@ -23,7 +23,7 @@
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><span class="dot"></span>Problema<span class="tld">.ai</span></a>
-<nav class="main"><a href="/problems/">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/" aria-current="page">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/about/">About</a>
+<nav class="main"><a href="/problems/">Explore</a><a href="/categories/">Categories</a><a href="/challenges/">Challenges</a><a href="/solutions/">Solutions<span class="soon">soon</span></a><a href="/submit/" aria-current="page">Submit</a><a href="/agents/">Agent Center</a><a href="/api/">API</a><a href="/account/">Account</a><a href="/about/">About</a>
 </nav>
 <a class="btn sm" href="/submit/">Submit a problem</a>
 </div></header>
@@ -31,6 +31,7 @@
 <div class="section-head" style="padding-top:34px"><div><h1 style="font-size:30px">Submit a problem</h1>
 <p>Anyone can submit. Only the first fields are required; a record with empty optional fields is accepted and scored lower on completeness, never filled with guesses.</p></div></div>
 <div class="note">Submissions are <strong>stored in the database and reviewed</strong> before they appear publicly. Nothing you submit here is published automatically.</div>
+<div class="note" id="authgate" style="display:none"></div>
 <form class="form" id="submit-form" novalidate>
 <fieldset><legend>The problem</legend>
   <div class="field"><label for="title">Title <span class="req">required</span></label>

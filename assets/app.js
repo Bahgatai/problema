@@ -173,9 +173,12 @@
       };
       var ref = "SUB-" + new Date().toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 8).toUpperCase();
       payload.public_ref = ref;
+      var S = (window.PROBLEMA_AUTH && window.PROBLEMA_AUTH.session()) || null;
+      if (!S) { show("err", 'You need to be signed in to submit. <a href="/account/?next=/submit/">Sign in or create an account</a>, then come back: your text stays in this form only until you leave the page.'); btn.disabled = false; btn.textContent = "Submit problem for review"; return; }
+      payload.user_id = S.user_id;
       fetch(CFG.supabaseUrl.replace(/\/$/, "") + "/rest/v1/problema_submissions", {
         method: "POST",
-        headers: { "Content-Type": "application/json", apikey: CFG.supabaseAnonKey, Authorization: "Bearer " + CFG.supabaseAnonKey, Prefer: "return=minimal" },
+        headers: { "Content-Type": "application/json", apikey: CFG.supabaseAnonKey, Authorization: "Bearer " + S.access_token, Prefer: "return=minimal" },
         body: JSON.stringify(payload)
       }).then(function (r) {
         if (!r.ok) return r.text().then(function (t) { throw new Error(t.slice(0, 300)); });
@@ -197,4 +200,89 @@
       if (p) window.location.href = "/api/v1/problems/" + p.slug + ".json";
     });
   });
+})();
+
+/* ---------- auth (Supabase Auth over REST, no SDK) ---------- */
+(function () {
+  var CFG = window.PROBLEMA_CONFIG || {};
+  if (!CFG.supabaseUrl || !CFG.supabaseAnonKey) { window.PROBLEMA_AUTH = { session: function () { return null; } }; return; }
+  var URL_ = CFG.supabaseUrl.replace(/\/$/, "");
+  var KEY = CFG.supabaseAnonKey;
+  var KEY_S = "problema_session";
+  function load() { try { return JSON.parse(localStorage.getItem(KEY_S) || "null"); } catch (e) { return null; } }
+  function save(s) { localStorage.setItem(KEY_S, JSON.stringify(s)); }
+  function clear() { localStorage.removeItem(KEY_S); }
+  function headers(tok, json) {
+    var h = { apikey: KEY, Authorization: "Bearer " + (tok || KEY) };
+    if (json) h["Content-Type"] = "application/json";
+    return h;
+  }
+  function pack(j) {
+    return { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: Date.now() + ((j.expires_in || 3600) * 1000), user_id: j.user && j.user.id, email: j.user && j.user.email };
+  }
+  function session() { return load(); }
+  function ensure() {
+    var s = load();
+    if (!s) return Promise.resolve(null);
+    if (!s.expires_at || Date.now() < s.expires_at - 60000) return Promise.resolve(s);
+    return fetch(URL_ + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: headers(null, true), body: JSON.stringify({ refresh_token: s.refresh_token }) })
+      .then(function (r) { if (!r.ok) { clear(); return null; } return r.json().then(function (j) { var n = pack(j); save(n); return n; }); })
+      .catch(function () { return s; });
+  }
+  window.PROBLEMA_AUTH = { session: session, ensure: ensure, headers: headers, url: URL_, key: KEY, clear: clear };
+
+  var account = document.getElementById("signed-out");
+  if (account) {
+    var msg = document.getElementById("authmsg");
+    var outBox = document.getElementById("signed-out"), inBox = document.getElementById("signed-in");
+    function show(kind, html) { msg.className = "formmsg " + kind; msg.innerHTML = html; msg.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    function renderSignedIn(s) {
+      outBox.style.display = "none"; inBox.style.display = "block";
+      document.getElementById("me-email").textContent = s.email || "—";
+      document.getElementById("me-id").textContent = s.user_id || "—";
+      var box = document.getElementById("my-subs");
+      box.innerHTML = '<p class="mono" style="color:var(--ink3)">Loading…</p>';
+      fetch(URL_ + "/rest/v1/problema_submissions?select=public_ref,title,status,created_at&order=created_at.desc&limit=50", { headers: headers(s.access_token) })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)); })
+        .then(function (rows) {
+          if (!rows.length) { box.innerHTML = '<p style="color:var(--ink2);font-size:13.5px;margin:0">No submissions yet. <a href="/submit/">Submit your first problem</a>.</p>'; return; }
+          box.innerHTML = '<div class="tw"><table><thead><tr><th>Reference</th><th>Title</th><th>Status</th><th>Submitted</th></tr></thead><tbody>' +
+            rows.map(function (r) { return "<tr><td><code>" + r.public_ref + "</code></td><td>" + (r.title || "").replace(/[<>&]/g, "") + "</td><td>" + r.status + "</td><td>" + String(r.created_at).slice(0, 10) + "</td></tr>"; }).join("") +
+            "</tbody></table></div><p class='mono' style='color:var(--ink3)'>Only your own submissions are returned. Status stays <code>pending_review</code> until a moderator publishes the record.</p>";
+        })
+        .catch(function (e) { box.innerHTML = '<p class="mono" style="color:#ffb3b3">Could not load submissions: ' + e.message + "</p>"; });
+    }
+    function renderSignedOut() { outBox.style.display = "block"; inBox.style.display = "none"; }
+    document.getElementById("signout").addEventListener("click", function () { clear(); renderSignedOut(); show("ok", "Signed out."); });
+    document.getElementById("signin-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = document.getElementById("si-email").value.trim(), pw = document.getElementById("si-password").value;
+      fetch(URL_ + "/auth/v1/token?grant_type=password", { method: "POST", headers: headers(null, true), body: JSON.stringify({ email: email, password: pw }) })
+        .then(function (r) { return r.ok ? r.json() : r.json().then(function (j) { throw new Error(j.error_description || j.msg || "Sign-in failed"); }); })
+        .then(function (j) { var s = pack(j); save(s); show("ok", "Signed in as <strong>" + (s.email || email) + "</strong>."); renderSignedIn(s); })
+        .catch(function (err) { show("err", "Could not sign in: " + err.message); });
+    });
+    document.getElementById("signup-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = document.getElementById("su-email").value.trim(), pw = document.getElementById("su-password").value;
+      if (pw.length < 8) { show("err", "Password must be at least 8 characters."); return; }
+      fetch(URL_ + "/auth/v1/signup", { method: "POST", headers: headers(null, true), body: JSON.stringify({ email: email, password: pw }) })
+        .then(function (r) { return r.ok ? r.json() : r.json().then(function (j) { throw new Error(j.msg || j.error_description || "Sign-up failed"); }); })
+        .then(function (j) {
+          if (j.access_token) { var s = pack(j); save(s); show("ok", "Account created. You are signed in as <strong>" + (s.email || email) + "</strong>."); renderSignedIn(s); }
+          else { show("ok", "Account created. Check your email to confirm it, then sign in."); }
+        })
+        .catch(function (err) { show("err", "Could not create the account: " + err.message); });
+    });
+    ensure().then(function (s) { if (s) renderSignedIn(s); else renderSignedOut(); });
+  }
+
+  var gate = document.getElementById("authgate");
+  if (gate) {
+    ensure().then(function (s) {
+      if (s) { gate.style.display = "none"; return; }
+      gate.style.display = "block";
+      gate.innerHTML = '<strong>Sign in required.</strong> You can fill this form now, but it can only be submitted from an account so you can follow its status. <a href="/account/?next=/submit/">Sign in or create an account</a>.';
+    });
+  }
 })();
