@@ -145,50 +145,149 @@
   /* ---------- submit form ---------- */
   var form = $("#submit-form");
   if (form) {
-    var msg = $("#formmsg");
-    var btn = $("#submitbtn");
+    var msg = $("#formmsg"), btn = $("#submitbtn"), review = $("#review"), assist = $("#assist");
+    var pending = null, submitting = false;
     function show(kind, text) { msg.className = "formmsg " + kind; msg.innerHTML = text; msg.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    function clearMsg() { msg.className = "formmsg"; msg.innerHTML = ""; }
+
+    /* --- heuristic assistance: no model is configured, so this is transparent text analysis --- */
+    var STOP = ("the a an and or of to in for on with that this from by as at is are be it its into than then which who whom whose what when where why how not no nor but if while about across after before between during over under such can could should would may might must will shall do does did done have has had we you they he she i our your their there here also more most other some any all both each few many much own same so only very just".split(" "));
+    var CAT_HINTS = {
+      energy: ["energy", "battery", "storage", "grid", "power", "solar", "wind", "electric"],
+      water: ["water", "desalination", "brine", "wastewater", "irrigation"],
+      environment: ["pollution", "waste", "emissions", "carbon", "chemical", "plastic", "pfas", "recycl"],
+      healthcare: ["patient", "clinical", "diagnos", "treatment", "hospital", "disease", "cancer", "drug"],
+      agriculture: ["crop", "farm", "soil", "harvest", "livestock", "seed"],
+      "software-tech": ["software", "api", "code", "model", "ai", "data", "algorithm", "system"],
+      engineering: ["material", "design", "mechanical", "thermal", "structure", "chip", "sensor"],
+      manufacturing: ["factory", "production", "assembly", "defect", "inspection", "machine"],
+      "business-operations": ["handover", "shift", "supplier", "quote", "invoice", "process", "customer"],
+      "marketing-sales": ["marketing", "sales", "channel", "advertis", "customer", "lead"],
+      "finance-admin": ["invoice", "payment", "accounting", "reconcil", "tax", "budget"],
+      education: ["student", "teach", "learn", "school", "course", "training"],
+      transportation: ["transport", "traffic", "vehicle", "logistics", "delivery", "freight"],
+      "government-public": ["municipal", "citizen", "public service", "permit", "street", "agency"],
+      "everyday-life": ["appointment", "queue", "waiting", "booking", "household"],
+      "family-household": ["family", "household", "chores", "home", "children"],
+      "personal-productivity": ["reminder", "task", "focus", "commitment", "schedule"],
+      "work-careers": ["hiring", "career", "job", "workplace", "manager", "team"],
+      "social-challenges": ["community", "inequality", "access", "inclusion", "social"],
+      "science-research": ["theory", "proof", "experiment", "physics", "mathemat", "research"]
+    };
+    function terms(text) {
+      return (text.toLowerCase().match(/[a-z\u0600-\u06FF][a-z\u0600-\u06FF\-]{3,}/g) || [])
+        .filter(function (w) { return STOP.indexOf(w) === -1; });
+    }
+    function topTerms(text, n) {
+      var f = {}, t = terms(text);
+      t.forEach(function (w) { f[w] = (f[w] || 0) + 1; });
+      return Object.keys(f).sort(function (a, b) { return f[b] - f[a] || a.localeCompare(b); }).slice(0, n);
+    }
+    function suggestCategory(text) {
+      var low = text.toLowerCase(), best = null, bestScore = 0;
+      Object.keys(CAT_HINTS).forEach(function (cat) {
+        var score = 0;
+        CAT_HINTS[cat].forEach(function (h) { if (low.indexOf(h) > -1) score += 1; });
+        if (score > bestScore) { bestScore = score; best = cat; }
+      });
+      return bestScore >= 2 ? best : null;
+    }
+    function relatedProblems(text, n) {
+      var mine = terms(text), idx = window.PROBLEMA_INDEX || [], out = [];
+      idx.forEach(function (p) {
+        var theirs = (p.keywords || []).join(" ").toLowerCase() + " " + p.title.toLowerCase();
+        var score = 0;
+        mine.forEach(function (w) { if (theirs.indexOf(w) > -1) score += 1; });
+        if (score >= 3) out.push({ p: p, score: score });
+      });
+      return out.sort(function (a, b) { return b.score - a.score; }).slice(0, n).map(function (x) { return x.p; });
+    }
+    var IMPORTANT = [["industry", "Industry"], ["discipline", "Scientific discipline"], ["skills", "Required skills"], ["desired_solution", "What would count as solved"], ["constraints", "Constraints"], ["known_attempts", "Known attempts"], ["source_url", "Original source URL"]];
+    function assistRender() {
+      if (!assist) return;
+      var text = (form.title.value || "") + " " + (form.statement.value || "") + " " + (form.description.value || "");
+      if (text.trim().length < 40) { assist.style.display = "none"; return; }
+      var words = (form.statement.value + " " + form.description.value).trim().split(/\s+/).filter(Boolean).length;
+      var missing = IMPORTANT.filter(function (f) { return !String(form[f[0]].value || "").trim(); }).map(function (f) { return f[1]; });
+      var tags = topTerms(text, 8);
+      var cat = suggestCategory(text);
+      var rel = relatedProblems(text, 3);
+      var html = '<h4 style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:0 0 10px">Record check — rule-based, no model configured</h4>';
+      html += '<div class="kv"><span>Description length</span><span>' + words + " words</span></div>";
+      if (cat) html += '<div class="kv"><span>Suggested category</span><span>' + esc2(cat) + " (from your wording)</span></div>";
+      if (tags.length) html += '<div class="kv"><span>Suggested tags</span><span>' + tags.map(esc2).join(", ") + "</span></div>";
+      html += '<div class="kv"><span>Empty fields</span><span>' + (missing.length ? missing.map(esc2).join(", ") : "none — the record is complete") + "</span></div>";
+      if (rel.length) html += '<div class="kv" style="display:block"><span>Possibly related records</span><div style="margin-top:6px">' + rel.map(function (p) { return '<a class="chip cat" style="margin:2px 4px 2px 0;display:inline-block" href="/problems/' + p.slug + '/">' + esc2(p.title) + "</a>"; }).join("") + "</div></div>";
+      html += '<p class="mono" style="margin:10px 0 0;color:var(--ink3)">These are suggestions from your own text: word frequency for tags, keyword hints for category, shared words for related records. Model-powered drafting is not configured, so nothing here invents content.</p>';
+      assist.innerHTML = html; assist.style.display = "block";
+      return tags;
+    }
+    function esc2(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+    var at; form.addEventListener("input", function () { clearTimeout(at); at = setTimeout(assistRender, 400); });
+
+    function reviewRender(rec, tags) {
+      var rows = [["Title", rec.title], ["Short statement", rec.statement], ["Full description", rec.description], ["Category", rec.category], ["Scope", rec.scope], ["Problem type", rec.problem_type], ["Industry", rec.industry], ["Discipline", rec.discipline], ["Target outcome", rec.desired_solution], ["Constraints", rec.constraints], ["Known attempts", rec.known_attempts], ["Skills", rec.skills], ["Source URL", rec.source_url], ["Organisation", rec.organization], ["Visibility", rec.visibility], ["Licence terms", rec.license_terms], ["Submitter", rec.submitter_name + " <" + rec.submitter_email + ">"], ["Suggested tags", (tags || []).join(", ")]];
+      review.innerHTML = '<div class="panel"><h4 style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:0 0 12px">Step 2 of 2 — review the record</h4>' +
+        '<div class="tw"><table><tbody>' + rows.map(function (r) { return "<tr><td>" + esc2(r[0]) + "</td><td>" + (String(r[1] || "").trim() ? esc2(r[1]) : '<span style="color:var(--ink3)">empty</span>') + "</td></tr>"; }).join("") + "</tbody></table></div>" +
+        '<label class="check" style="margin:14px 0"><input type="checkbox" id="approve"><span>I have read this record and I approve it exactly as shown. It goes to moderation, not to the public site.</span></label>' +
+        '<div class="actions"><button class="btn primary" id="confirm-submit" type="button">Confirm and submit</button><button class="btn ghost" id="edit-record" type="button">Back to edit</button></div></div>';
+      review.style.display = "block";
+      btn.style.display = "none";
+      review.scrollIntoView({ behavior: "smooth", block: "start" });
+      $("#edit-record").addEventListener("click", function () { review.style.display = "none"; btn.style.display = ""; });
+      $("#confirm-submit").addEventListener("click", function () {
+        if (!$("#approve").checked) { show("err", "Tick the approval box first: the record is published only in the form you just reviewed."); return; }
+        if (submitting) return;
+        submitting = true;
+        submitRecord(rec, tags);
+      });
+    }
+
+    function submitRecord(rec, tags) {
+      var S = (window.PROBLEMA_AUTH && window.PROBLEMA_AUTH.session()) || null;
+      if (!S) { show("err", 'You need to be signed in to submit. <a href="/account/?next=/submit/">Sign in or create an account</a>.'); submitting = false; return; }
+      var ref = "SUB-" + new Date().toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 8).toUpperCase();
+      var payload = {
+        public_ref: ref, title: rec.title, short: rec.short || rec.statement.slice(0, 180), statement: rec.statement,
+        description: rec.description, category: rec.category, industry: rec.industry || null, discipline: rec.discipline || null,
+        problem_type: rec.problem_type || null, organization: rec.organization || null, submitter_name: rec.submitter_name,
+        submitter_email: rec.submitter_email, source_url: rec.source_url || null, supporting_links: rec.supporting_links || null,
+        skills: rec.skills || null, constraints: rec.constraints || null, known_attempts: rec.known_attempts || null,
+        desired_solution: rec.desired_solution || null, visibility: rec.visibility || "public", license_terms: rec.license_terms || null,
+        suitable_for_agents: rec.suitable_for_agents === "yes", status: "pending_review", source: "native",
+        scope: rec.scope || null, subcategory: rec.subcategory || null, tags: tags || [],
+        submitter_approved: true, user_id: S.user_id
+      };
+      var b = $("#confirm-submit"); if (b) { b.disabled = true; b.textContent = "Submitting…"; }
+      fetch(CFG.supabaseUrl.replace(/\/$/, "") + "/rest/v1/problema_submissions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: CFG.supabaseAnonKey, Authorization: "Bearer " + S.access_token, Prefer: "return=minimal" },
+        body: JSON.stringify(payload)
+      }).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error(t.slice(0, 300)); }); return true; })
+        .then(function () {
+          form.reset(); review.style.display = "none"; btn.style.display = ""; assist.style.display = "none"; submitting = false;
+          show("ok", "<strong>Stored.</strong> Your submission was saved with reference <code>" + esc2(ref) + "</code> and is waiting for moderation. It is not public yet.");
+        })
+        .catch(function (err) {
+          submitting = false;
+          var b2 = $("#confirm-submit"); if (b2) { b2.disabled = false; b2.textContent = "Confirm and submit"; }
+          show("err", "<strong>Not stored.</strong> " + esc2(String(err.message || err)));
+        });
+    }
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var fd = new FormData(form);
-      var rec = {};
+      clearMsg();
+      var fd = new FormData(form), rec = {};
       fd.forEach(function (v, k) { rec[k] = typeof v === "string" ? v.trim() : v; });
       var required = ["title", "statement", "description", "category", "submitter_name", "submitter_email", "terms"];
       var missing = required.filter(function (k) { return !rec[k]; });
       if (missing.length) { show("err", "Please complete the required fields: " + missing.map(function (m) { return m.replace(/_/g, " "); }).join(", ") + "."); return; }
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(rec.submitter_email)) { show("err", "That email address does not look valid."); return; }
-      if (!CFG.supabaseUrl || !CFG.supabaseAnonKey) { show("err", "The submission endpoint is not configured in this build, so nothing was stored. Nothing was lost: copy your text and try again once the database is connected."); return; }
-      btn.disabled = true; btn.textContent = "Submitting…";
-      var payload = {
-        title: rec.title, short: rec.short || rec.statement.slice(0, 180), statement: rec.statement,
-        description: rec.description, category: rec.category, industry: rec.industry || null,
-        discipline: rec.discipline || null, problem_type: rec.problem_type || null,
-        organization: rec.organization || null, submitter_name: rec.submitter_name,
-        submitter_email: rec.submitter_email, source_url: rec.source_url || null,
-        supporting_links: rec.supporting_links || null, skills: rec.skills || null,
-        constraints: rec.constraints || null, known_attempts: rec.known_attempts || null,
-        desired_solution: rec.desired_solution || null, visibility: rec.visibility || "public",
-        license_terms: rec.license_terms || null, suitable_for_agents: rec.suitable_for_agents === "yes",
-        status: "pending_review", source: "native"
-      };
-      var ref = "SUB-" + new Date().toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 8).toUpperCase();
-      payload.public_ref = ref;
-      var S = (window.PROBLEMA_AUTH && window.PROBLEMA_AUTH.session()) || null;
-      if (!S) { show("err", 'You need to be signed in to submit. <a href="/account/?next=/submit/">Sign in or create an account</a>, then come back: your text stays in this form only until you leave the page.'); btn.disabled = false; btn.textContent = "Submit problem for review"; return; }
-      payload.user_id = S.user_id;
-      fetch(CFG.supabaseUrl.replace(/\/$/, "") + "/rest/v1/problema_submissions", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", apikey: CFG.supabaseAnonKey, Authorization: "Bearer " + S.access_token, Prefer: "return=minimal" },
-        body: JSON.stringify(payload)
-      }).then(function (r) {
-        if (!r.ok) return r.text().then(function (t) { throw new Error(t.slice(0, 300)); });
-        return true;
-      }).then(function () {
-        form.reset();
-        show("ok", "<strong>Stored.</strong> Your submission was saved with reference <code>" + esc(ref) + "</code>. It is <strong>not public yet</strong>: it sits in the review queue until a moderator publishes it. Nothing is published automatically.");
-      }).catch(function (err) {
-        show("err", "<strong>Not stored.</strong> The submission endpoint returned an error: <code>" + esc(String(err.message || err)) + "</code>. Your text is still in the form.");
-      }).then(function () { btn.disabled = false; btn.textContent = "Submit problem for review"; });
+      if (!CFG.supabaseUrl || !CFG.supabaseAnonKey) { show("err", "The submission endpoint is not configured in this build."); return; }
+      var tags = assistRender() || [];
+      pending = rec;
+      reviewRender(rec, tags);
     });
   }
 
@@ -286,3 +385,90 @@
     });
   }
 })();
+
+  /* ---------- moderation queue ---------- */
+  var adminApp = document.getElementById("admin-app");
+  if (adminApp) {
+    var AMSG = document.getElementById("adminmsg");
+    function amsg(kind, html) { AMSG.className = "formmsg " + kind; AMSG.innerHTML = html; }
+    var A = window.PROBLEMA_AUTH;
+    A.ensure().then(function (s) {
+      if (!s) { adminApp.innerHTML = '<p>Sign in with a moderator account. <a href="/account/?next=/admin/">Go to sign in</a>.</p>'; return; }
+      fetch(A.url + "/rest/v1/problema_admins?select=user_id", { headers: A.headers(s.access_token) })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (rows) {
+          if (!rows.length) { adminApp.innerHTML = '<p>Signed in as <strong>' + (s.email || "") + '</strong>, but this account is not a moderator. Ask for the role to be added in <code>problema_admins</code>.</p>'; return; }
+          loadQueue(s);
+        });
+    });
+    function loadQueue(s) {
+      adminApp.innerHTML = '<p class="mono" style="color:var(--ink3)">Loading queue…</p>';
+      fetch(A.url + "/rest/v1/problema_submissions?select=public_ref,title,statement,description,category,scope,problem_type,industry,discipline,skills,constraints,known_attempts,desired_solution,submitter_name,submitter_email,source_url,visibility,license_terms,tags,created_at&status=eq.pending_review&order=created_at.asc&limit=50", { headers: A.headers(s.access_token) })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)); })
+        .then(function (rows) {
+          if (!rows.length) { adminApp.innerHTML = '<p>Queue is empty. Nothing is waiting for review.</p>'; return; }
+          adminApp.innerHTML = '<p class="mono" style="color:var(--ink3)">' + rows.length + " submission(s) waiting.</p>" + rows.map(function (r, i) {
+            return '<div class="panel" style="margin-bottom:14px" data-i="' + i + '">' +
+              "<h3 style=\"font-size:16px;margin-bottom:6px\">" + escA(r.title) + "</h3>" +
+              '<div class="mono" style="color:var(--ink3);margin-bottom:10px">' + escA(r.public_ref) + " · " + escA(r.category || "no category") + " · " + escA(r.scope || "no scope") + " · " + escA(r.submitter_email) + " · " + String(r.created_at).slice(0, 16).replace("T", " ") + "</div>" +
+              '<p style="font-size:13.5px">' + escA(r.statement) + "</p>" +
+              '<details style="margin:10px 0"><summary class="mono" style="cursor:pointer;color:var(--ink3)">Full submission</summary><pre style="white-space:pre-wrap">' + escA(JSON.stringify(r, null, 1)) + "</pre></details>" +
+              '<div class="actions"><button class="btn primary" data-publish="' + i + '">Publish as a public record</button><button class="btn ghost" data-reject="' + i + '">Reject</button></div>' +
+              "</div>";
+          }).join("");
+          Array.prototype.forEach.call(adminApp.querySelectorAll("[data-publish]"), function (b) {
+            b.addEventListener("click", function () { publish(s, rows[+b.dataset.publish], b); });
+          });
+          Array.prototype.forEach.call(adminApp.querySelectorAll("[data-reject]"), function (b) {
+            b.addEventListener("click", function () { reject(s, rows[+b.dataset.reject], b); });
+          });
+        })
+        .catch(function (e) { adminApp.innerHTML = '<p class="mono" style="color:#ffb3b3">Could not load the queue: ' + escA(e.message) + "</p>"; });
+    }
+    function escA(x) { return String(x == null ? "" : x).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+    function slugify(t) { return String(t).toLowerCase().replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-").slice(0, 70); }
+    function publish(s, r, btnEl) {
+      btnEl.disabled = true; btnEl.textContent = "Publishing…";
+      var today = new Date().toISOString().slice(0, 10);
+      fetch(A.url + "/rest/v1/problema_problems?select=id&order=id.desc&limit=1", { headers: A.headers(s.access_token) })
+        .then(function (x) { return x.json(); })
+        .then(function (last) {
+          var n = last && last[0] && /^P-(\d+)$/.test(last[0].id) ? parseInt(last[0].id.slice(2), 10) + 1 : 1;
+          var id = "P-" + String(n).padStart(4, "0");
+          var rec = {
+            id: id, slug: slugify(r.title) || ("problem-" + Date.now()), title: r.title,
+            short: r.statement, statement: [r.statement, r.description].filter(Boolean),
+            category: r.category || "other", scope: r.scope || "global", subcategory: null,
+            industry: r.industry || null, discipline: r.discipline || null, keywords: r.tags || [],
+            type: r.problem_type || "unsolved-problem", status: "open", geo: "Not specified",
+            affected: null, impact: null, complexity: "medium", difficulty: "medium",
+            root_causes: [], constraints: r.constraints ? [r.constraints] : [],
+            previous_attempts: r.known_attempts ? [r.known_attempts] : [], why_unsolved: null,
+            research: [], datasets: [], papers: [], patents: [], related_tech: [],
+            skills: r.skills ? r.skills.split(",").map(function (x) { return x.trim(); }).filter(Boolean) : [],
+            resources: [], expected_outcome: r.desired_solution || null, acceptance_criteria: null,
+            reward: null, budget: null, deadline: null, owner: r.submitter_name,
+            source_name: "Native submission " + r.public_ref, source_url: r.source_url || null,
+            source_type: "native", discovered: today, updated: today, verified: null,
+            license: r.license_terms || null, related: [], verification_level: "unverified",
+            suitable_for_agents: false, open_for_collab: true, language: "en", example: false,
+            visibility: r.visibility === "private" ? "private" : "public", completeness: null
+          };
+          return fetch(A.url + "/rest/v1/problema_problems", { method: "POST", headers: Object.assign({ Prefer: "return=minimal", "Content-Type": "application/json" }, A.headers(s.access_token)), body: JSON.stringify(rec) })
+            .then(function (p) { if (!p.ok) return p.text().then(function (t) { throw new Error(t.slice(0, 200)); }); return id; });
+        })
+        .then(function (id) {
+          return fetch(A.url + "/rest/v1/problema_submissions?public_ref=eq." + encodeURIComponent(r.public_ref), { method: "PATCH", headers: Object.assign({ Prefer: "return=minimal", "Content-Type": "application/json" }, A.headers(s.access_token)), body: JSON.stringify({ status: "published", review_note: "Published as " + id }) })
+            .then(function (p) { if (!p.ok) return p.text().then(function (t) { throw new Error(t.slice(0, 200)); }); return id; });
+        })
+        .then(function (id) { amsg("ok", "Published as <strong>" + id + "</strong>. The public pages are a static build, so the record appears in the API immediately and on the site at the next publish."); loadQueue(s); })
+        .catch(function (e) { amsg("err", "Publish failed: " + escA(e.message)); btnEl.disabled = false; btnEl.textContent = "Publish as a public record"; });
+    }
+    function reject(s, r, btnEl) {
+      btnEl.disabled = true; btnEl.textContent = "Rejecting…";
+      fetch(A.url + "/rest/v1/problema_submissions?public_ref=eq." + encodeURIComponent(r.public_ref), { method: "PATCH", headers: Object.assign({ Prefer: "return=minimal", "Content-Type": "application/json" }, A.headers(s.access_token)), body: JSON.stringify({ status: "rejected", review_note: "Rejected in moderation" }) })
+        .then(function (p) { if (!p.ok) return p.text().then(function (t) { throw new Error(t.slice(0, 200)); }); amsg("ok", "Rejected " + escA(r.public_ref) + "."); loadQueue(s); })
+        .catch(function (e) { amsg("err", "Reject failed: " + escA(e.message)); btnEl.disabled = false; btnEl.textContent = "Reject"; });
+    }
+  }
+
