@@ -1,4 +1,12 @@
 (function () {
+  /* a recovery link can land on any page; move it to the account page, which owns the form */
+  if (location.hash && location.hash.indexOf("type=recovery") > -1 && location.pathname !== "/account/") {
+    location.replace("/account/" + location.hash);
+    return;
+  }
+})();
+
+(function () {
   var CFG = window.PROBLEMA_CONFIG || {};
   var DATA = window.PROBLEMA_DATA || { problems: [], categories: [], statuses: [], types: [] };
   var P = DATA.problems || [];
