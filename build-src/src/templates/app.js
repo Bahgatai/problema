@@ -373,7 +373,48 @@
         })
         .catch(function (err) { show("err", "Could not create the account: " + err.message); });
     });
-    ensure().then(function (s) { if (s) renderSignedIn(s); else renderSignedOut(); });
+    /* ---- password reset: request a link ---- */
+    var forgotBtn = document.getElementById("forgot-btn"), forgotForm = document.getElementById("forgot-form");
+    if (forgotBtn && forgotForm) {
+      forgotBtn.addEventListener("click", function () {
+        forgotForm.style.display = forgotForm.style.display === "none" ? "block" : "none";
+        if (forgotForm.style.display === "block") { document.getElementById("fp-email").focus(); }
+      });
+      forgotForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var em = document.getElementById("fp-email").value.trim();
+        fetch(URL_ + "/auth/v1/recover", { method: "POST", headers: headers(null, true), body: JSON.stringify({ email: em, redirect_to: location.origin + "/account/" }) })
+          .then(function () { show("ok", "If <strong>" + em.replace(/[<>&]/g, "") + "</strong> has an account here, a reset link is on its way. It is valid for one hour. Check the spam folder if it does not arrive."); forgotForm.reset(); forgotForm.style.display = "none"; })
+          .catch(function (err) { show("err", "Could not send the reset email: " + err.message); });
+      });
+    }
+
+    /* ---- password reset: the link lands here with a recovery token in the hash ---- */
+    var resetPanel = document.getElementById("reset-panel");
+    function showReset(tok, refresh) {
+      if (!resetPanel) return;
+      outBox.style.display = "none"; inBox.style.display = "none"; resetPanel.style.display = "block";
+      save({ access_token: tok, refresh_token: refresh || null, expires_at: Date.now() + 3500000, user_id: null, email: null });
+      var rf = document.getElementById("reset-form");
+      rf.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var a = document.getElementById("rp-pw").value, b = document.getElementById("rp-pw2").value;
+        if (a.length < 8) { show("err", "The new password must be at least 8 characters."); return; }
+        if (a !== b) { show("err", "The two passwords do not match."); return; }
+        fetch(URL_ + "/auth/v1/user", { method: "PUT", headers: headers(tok, true), body: JSON.stringify({ password: a }) })
+          .then(function (r) { return r.ok ? r.json() : r.json().then(function (j) { throw new Error(j.msg || j.error_description || "Could not save the password"); }); })
+          .then(function () { history.replaceState(null, "", location.pathname); resetPanel.style.display = "none"; show("ok", "Password saved. Sign in with the new password."); clear(); renderSignedOut(); })
+          .catch(function (err) { show("err", "Could not save the new password: " + err.message); });
+      });
+    }
+    var h = window.location.hash || "";
+    if (h.indexOf("type=recovery") > -1) {
+      var q = {};
+      h.replace(/^#/, "").split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) q[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1)); });
+      if (q.access_token) { showReset(q.access_token, q.refresh_token); }
+    } else {
+      ensure().then(function (s) { if (s) renderSignedIn(s); else renderSignedOut(); });
+    }
   }
 
   var gate = document.getElementById("authgate");

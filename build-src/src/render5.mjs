@@ -18,7 +18,11 @@ ${header("/account/")}
       <div class="field"><label for="si-email">Email</label><input id="si-email" name="email" type="email" autocomplete="email" required></div>
       <div class="field"><label for="si-password">Password</label><input id="si-password" name="password" type="password" autocomplete="current-password" required></div>
       <button class="btn primary" style="width:100%;justify-content:center" type="submit">Sign in</button>
-      <p class="mono" style="margin:12px 0 0;color:var(--ink3)">Password reset by email is <span class="soon">soon</span>. If you lose your password, create a new account.</p>
+      <p style="margin:14px 0 0"><button class="btn" type="button" id="forgot-btn" style="width:100%;justify-content:center">Forgot your password?</button></p>
+      <form id="forgot-form" style="display:none;margin-top:12px">
+        <div class="field"><label for="fp-email">Email on the account</label><input id="fp-email" name="email" type="email" autocomplete="email" required></div>
+        <button class="btn primary" style="width:100%;justify-content:center" type="submit">Email me a reset link</button>
+      </form>
     </form>
     <form class="panel" id="signup-form">
       <h4>Create account</h4>
@@ -26,9 +30,19 @@ ${header("/account/")}
       <div class="field"><label for="su-password">Password</label><input id="su-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
         <p class="hint">At least 8 characters. Stored hashed by Supabase Auth, never in this site's code.</p></div>
       <button class="btn" style="width:100%;justify-content:center" type="submit">Create account</button>
-      <p class="mono" style="margin:12px 0 0;color:var(--ink3)">Email confirmation is currently switched off in this build, so the account works immediately. That is a deliberate Phase 1 trade-off, not a finished signup flow.</p>
+      <p class="mono" style="margin:12px 0 0;color:var(--ink3)">A confirmation email goes to the address you enter. Open the link in it, then sign in. If nothing arrives within a minute, look in the spam folder.</p>
     </form>
   </div>
+</div>
+
+<div id="reset-panel" class="panel" style="display:none">
+  <h4>Set a new password</h4>
+  <p class="hint" style="margin-top:-6px">You opened a reset link. Choose a new password for this account.</p>
+  <form id="reset-form">
+    <div class="field"><label for="rp-pw">New password</label><input id="rp-pw" type="password" autocomplete="new-password" minlength="8" required></div>
+    <div class="field"><label for="rp-pw2">Repeat the new password</label><input id="rp-pw2" type="password" autocomplete="new-password" minlength="8" required></div>
+    <button class="btn primary" style="width:100%;justify-content:center" type="submit">Save the new password</button>
+  </form>
 </div>
 
 <div id="signed-in" style="display:none">
