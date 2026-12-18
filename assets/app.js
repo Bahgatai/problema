@@ -461,7 +461,7 @@
           return fetch(A.url + "/rest/v1/problema_submissions?public_ref=eq." + encodeURIComponent(r.public_ref), { method: "PATCH", headers: Object.assign({ Prefer: "return=minimal", "Content-Type": "application/json" }, A.headers(s.access_token)), body: JSON.stringify({ status: "published", review_note: "Published as " + id }) })
             .then(function (p) { if (!p.ok) return p.text().then(function (t) { throw new Error(t.slice(0, 200)); }); return id; });
         })
-        .then(function (id) { amsg("ok", "Published as <strong>" + id + "</strong>. The public pages are a static build, so the record appears in the API immediately and on the site at the next publish."); loadQueue(s); })
+        .then(function (id) { amsg("ok", "Published as <strong>" + id + "</strong>. The record is in the API immediately; the public pages are rebuilt from the database every 15 minutes, so it appears on the site within that window."); loadQueue(s); })
         .catch(function (e) { amsg("err", "Publish failed: " + escA(e.message)); btnEl.disabled = false; btnEl.textContent = "Publish as a public record"; });
     }
     function reject(s, r, btnEl) {

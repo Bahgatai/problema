@@ -1,0 +1,48 @@
+name: Rebuild public site from the database
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build the site from published records
+        working-directory: build-src
+        env:
+          SUPABASE_URL: https://stducvaawmqtjcmsfreg.supabase.co
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0ZHVjdmFhd21xdGpjbXNmcmVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MjMyODQsImV4cCI6MjExMTE5OTI4NH0.kWsYA4m1dWzyAC9gou1HO1oVqobkMg1LBA6JZl7MoBg
+        run: node build.mjs
+
+      - name: Publish into the site root
+        run: |
+          rsync -a --delete \
+            --exclude '.git' --exclude '.github' --exclude 'build-src' --exclude 'site' \
+            build-src/site/ ./
+
+      - name: Commit when anything changed
+        run: |
+          git config user.name "problema-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed since the last build."
+            exit 0
+          fi
+          git commit -m "Rebuild from the database ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push
